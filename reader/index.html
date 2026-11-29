@@ -151,7 +151,7 @@
       }
 
       .reader-menu {
-        padding-top: 28px;
+        padding-top: 6px;
       }
 
       .reader-menu h2 {
@@ -727,7 +727,7 @@
   <body>
     <main class="reader-shell">
       <section id="library-view" class="reader-view">
-        <header class="reader-header">
+        <header class="reader-header" hidden>
           <p class="reader-eyebrow">JConte 小說庫</p>
           <h1 id="library-title">小說庫</h1>
           <p>選擇作品後查看章節目錄與內容。</p>
@@ -1160,25 +1160,40 @@
           return item;
         }
 
+        function getNovelCategory(novel) {
+          if (novel.category) return novel.category;
+          const genreMap = {
+            '恐怖驚悚': '恐怖驚悚',
+            '心理超自然恐怖': '恐怖驚悚',
+            '恐怖靈異': '靈異怪談',
+            '異世界無俚頭': '奇幻異世界'
+          };
+          return genreMap[novel.genre] || novel.genre;
+        }
+
         function renderNovelList() {
           novelList.replaceChildren();
-          library.novels
-            .filter(function (novel) {
-              return activeGenre === '全部' || novel.genre === activeGenre;
-            })
-            .forEach(function (novel, index) {
-              const card = createNovelCard(novel);
-              card.style.setProperty('--card-index', String(index));
-              novelList.appendChild(card);
-            });
+          const filtered = library.novels.filter(function (novel) {
+            return activeGenre === '全部' || getNovelCategory(novel) === activeGenre;
+          });
+          if (filtered.length === 0) {
+            const empty = document.createElement('li');
+            empty.className = 'novel-empty';
+            empty.textContent = '此分類目前尚無作品。';
+            novelList.appendChild(empty);
+            return;
+          }
+          filtered.forEach(function (novel, index) {
+            const card = createNovelCard(novel);
+            card.style.setProperty('--card-index', String(index));
+            novelList.appendChild(card);
+          });
         }
 
         function renderGenreFilters() {
-          const genres = ['全部'].concat(Array.from(new Set(library.novels.map(function (novel) {
-            return novel.genre;
-          }))));
+          const fixedGenres = ['全部', '恐怖驚悚', '靈異怪談', '奇幻異世界'];
           genreFilters.replaceChildren();
-          genres.forEach(function (genre) {
+          fixedGenres.forEach(function (genre) {
             const button = document.createElement('button');
             button.type = 'button';
             button.className = 'filter-tag';
