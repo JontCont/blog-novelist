@@ -508,53 +508,6 @@
         line-height: 1.35;
       }
 
-      .novel-list.novel-list--list {
-        grid-template-columns: 1fr;
-        gap: 12px;
-      }
-
-      .novel-list--list .novel-card__link {
-        flex-direction: row;
-        align-items: center;
-        gap: 16px;
-        padding: 10px 14px;
-      }
-
-      .novel-list--list .novel-card__link:hover {
-        transform: translateX(4px);
-      }
-
-      .novel-list--list .novel-card__cover {
-        width: 72px;
-        flex-shrink: 0;
-        border-radius: 8px;
-      }
-
-      .novel-list--list .novel-card__cover-title {
-        display: none;
-      }
-
-      .novel-list--list .novel-card__new {
-        top: 5px;
-        right: 5px;
-        padding: 2px 5px;
-        font-size: 0.62rem;
-      }
-
-      .novel-list--list .novel-card__body {
-        padding: 2px 0;
-        min-width: 0;
-      }
-
-      .novel-list--list .novel-card__title {
-        display: block;
-      }
-
-      .novel-list--list .novel-card__description {
-        margin-top: 4px;
-        -webkit-line-clamp: 2;
-      }
-
       .novel-card {
         animation: cardEnter 520ms var(--ease-out-expo) both;
         animation-delay: calc(var(--card-index, 0) * 65ms);
@@ -700,8 +653,55 @@
         line-height: 1.62;
       }
 
-      .reader-menu a {
+      .novel-list.novel-list--list {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .novel-list--list .novel-card__link {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 16px;
+        padding: 10px 14px;
+      }
+
+      .novel-list--list .novel-card__link:hover {
+        transform: translateX(4px);
+      }
+
+      .novel-list--list .novel-card__cover {
+        width: 72px;
+        flex-shrink: 0;
+        border-radius: 8px;
+      }
+
+      .novel-list--list .novel-card__cover-title {
+        display: none;
+      }
+
+      .novel-list--list .novel-card__new {
+        top: 5px;
+        right: 5px;
+        padding: 2px 5px;
+        font-size: 0.62rem;
+      }
+
+      .novel-list--list .novel-card__body {
+        padding: 2px 0;
+        min-width: 0;
+      }
+
+      .novel-list--list .novel-card__title {
         display: block;
+      }
+
+      .novel-list--list .novel-card__description {
+        margin-top: 4px;
+        -webkit-line-clamp: 2;
+      }
+
+      .reader-menu a {
         color: var(--reader-ink);
         font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
         text-decoration: none;
