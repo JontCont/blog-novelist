@@ -1162,13 +1162,13 @@
 
         function getNovelCategory(novel) {
           if (novel.category) return novel.category;
-          const genreMap = {
-            '恐怖驚悚': '恐怖驚悚',
-            '心理超自然恐怖': '恐怖驚悚',
-            '恐怖靈異': '靈異怪談',
-            '異世界無俚頭': '奇幻異世界'
-          };
-          return genreMap[novel.genre] || novel.genre;
+          const genre = novel.genre || '';
+          if (/恐怖|靈異|驚悚|鬼|怪談|超自然/.test(genre)) return '恐怖';
+          if (/奇幻|異世界|魔法|修仙|玄幻|無俚頭/.test(genre)) return '奇幻';
+          if (/愛情|戀愛|言情|浪漫|甜寵/.test(genre)) return '愛情';
+          if (/動作|武俠|格鬥|冒險|熱血|戰鬥/.test(genre)) return '動作';
+          if (/懸疑|推理|偵探|犯罪|燒腦/.test(genre)) return '懸疑';
+          return genre;
         }
 
         function renderNovelList() {
@@ -1191,7 +1191,7 @@
         }
 
         function renderGenreFilters() {
-          const fixedGenres = ['全部', '恐怖驚悚', '靈異怪談', '奇幻異世界'];
+          const fixedGenres = ['全部', '恐怖', '奇幻', '愛情', '動作', '懸疑'];
           genreFilters.replaceChildren();
           fixedGenres.forEach(function (genre) {
             const button = document.createElement('button');
