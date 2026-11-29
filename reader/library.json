@@ -37,7 +37,8 @@
           }
         ],
         "timeline": [
-          { "chapter": 1, "period": "未知高樓的頂樓", "event": "四人醒來後面對三段玻璃橋與三道賭局題目；阿佑推理出答案，眾人抵達對面大樓的門，新的倒數卻再次亮起。" }
+          { "chapter": 1, "period": "未知高樓的頂樓", "event": "四人醒來後面對三段玻璃橋與三道賭局題目；阿佑推理出答案，眾人抵達對面大樓的門，新的倒數卻再次亮起。" },
+          { "chapter": 2, "period": "封閉磁磚室", "event": "第二局以「容器」為題，四人須以自身血液注滿不同容量的量筒。阿釘與白鴉因過量失血暈眩昏厥而遭淘汰，阿佑與小滿完成注滿並進入下一道門。" }
         ]
       },
       "chapters": [
@@ -45,6 +46,11 @@
           "number": 1,
           "title": "賭徒",
           "source": "../novels/gambler/chapters/drafts/01.md"
+        },
+        {
+          "number": 2,
+          "title": "容器",
+          "source": "../novels/gambler/chapters/drafts/02.md"
         }
       ]
     },
