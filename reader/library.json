@@ -14,21 +14,25 @@
           {
             "name": "阿佑",
             "role": "主角，17 歲",
+            "avatar": "images/characters/gambler-ayou.jpg",
             "description": "擅長推算機率，習慣把危機當成賭局處理。表面冷靜，內心害怕失去控制，也必須面對自己把人命化成數字的習慣。"
           },
           {
             "name": "阿釘",
             "role": "同行者，18 歲",
+            "avatar": "images/characters/gambler-ading.jpg",
             "description": "嘴硬、愛用玩笑遮掩恐懼；其實有懼高症，最抗拒成為第一個踏上玻璃板的人。"
           },
           {
             "name": "白鴉",
             "role": "同行者，17 歲",
+            "avatar": "images/characters/gambler-baiya.jpg",
             "description": "寡言、記憶精確且觀察敏銳。她隱瞞自己曾點擊匿名賭局邀請，因此成為眾人懷疑的對象。"
           },
           {
             "name": "小滿",
             "role": "同行者，16 歲",
+            "avatar": "images/characters/gambler-xiaoman.jpg",
             "description": "安靜敏感，最早注意到頂樓燈光節奏中的線索；到了關鍵時刻，她比其他人更能下定決心。"
           }
         ],
@@ -57,16 +61,19 @@
           {
             "name": "煒",
             "role": "主角，28 歲夜班警衛",
+            "avatar": "images/characters/room-4104-wei.jpg",
             "description": "長期失業又遭詐騙，因經濟壓力接受德安大樓的工作。他敏感、自我否定，卻能注意物件、聲音與環境的不一致，並用可重複驗證的痕跡尋找出口。"
           },
           {
             "name": "離職前輩警衛",
             "role": "煒的工作前輩",
+            "avatar": "images/characters/room-4104-senior.jpg",
             "description": "熟悉大樓正常格局，第一天帶煒巡看樓層並留下辨認異常的參照；交接後便離開大樓。"
           },
           {
             "name": "4104 的惡魔",
             "role": "非人力量",
+            "avatar": "images/characters/room-4104-demon.jpg",
             "description": "透過模仿聲音、扭曲空間和錯誤指令引導煒，並利用他的孤立感與自我否定。"
           },
           {
@@ -250,21 +257,25 @@
           {
             "name": "陳雨",
             "role": "主角",
+            "avatar": "images/characters/midnight-knock-chenyu.jpg",
             "description": "剛搬進新公寓的年輕女子。她試著用理性解釋怪事，最後選擇正面回應那個一直等待的孩子。"
           },
           {
             "name": "媽媽",
             "role": "陳雨的母親",
+            "avatar": "images/characters/midnight-knock-mom.jpg",
             "description": "住在外縣市。她與消失的房間有一段不願回想的過去，也一直保護著女兒。"
           },
           {
             "name": "小安",
             "role": "房間裡的孩子",
+            "avatar": "images/characters/midnight-knock-xiaoan.jpg",
             "description": "留在 03 號房的靈異存在。她以敲門和電話尋找家人，真正想要的是有人記得她。"
           },
           {
             "name": "老周",
             "role": "前管理員",
+            "avatar": "images/characters/midnight-knock-laozhou.jpg",
             "description": "知道舊房客失聯的管理員。他的身分與出現時間，直到最後才顯出異樣。"
           }
         ],
@@ -378,16 +389,19 @@
           {
             "name": "林小滿",
             "role": "勇者",
+            "avatar": "images/characters/hero-off-duty-xiaoman.jpg",
             "description": "被命運選中的上班族型勇者。比起打怪，他更在意休息、合理排班，以及大家有沒有吃飽。"
           },
           {
             "name": "精靈法師",
             "role": "旅途夥伴",
+            "avatar": "images/characters/hero-off-duty-elf.jpg",
             "description": "擅長魔法，常試著把冒險拉回正軌，卻也逐漸接受先溝通再出手的做法。"
           },
           {
             "name": "史萊姆",
             "role": "隊友／城堡管理員",
+            "avatar": "images/characters/hero-off-duty-slime.jpg",
             "description": "愛吃洋芋片、擅長黏合木板，後來接手魔王城，第一件事就是替魔物安排週休二日。"
           },
           {

@@ -251,6 +251,43 @@
         box-shadow: 0 12px 24px rgba(23, 32, 51, 0.08);
       }
 
+      .character-card__header {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 12px;
+      }
+
+      .character-card__avatar {
+        width: 60px;
+        height: 60px;
+        flex-shrink: 0;
+        border-radius: 14px;
+        border: 1px solid var(--reader-rule);
+        object-fit: cover;
+        background: #f1f5f9;
+        transition: transform 280ms var(--ease-out-expo);
+      }
+
+      .character-card__avatar--fallback {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--reader-accent-soft);
+        color: var(--reader-accent);
+        font-family: "Noto Serif TC", "Source Han Serif TC", "PMingLiU", Georgia, serif;
+        font-size: 1.35rem;
+        font-weight: 700;
+      }
+
+      .character-card:hover .character-card__avatar {
+        transform: scale(1.06);
+      }
+
+      .character-card__meta {
+        min-width: 0;
+      }
+
       .character-card h3 {
         margin: 0 0 4px;
         font-size: 1.02rem;
@@ -258,7 +295,6 @@
 
       .character-card__role {
         display: inline-block;
-        margin-bottom: 10px;
         padding: 2px 8px;
         border-radius: 6px;
         background: var(--reader-accent-soft);
@@ -1177,15 +1213,36 @@
             details.characters.forEach(function (character) {
               const item = document.createElement('li');
               const card = document.createElement('article');
+              const header = document.createElement('div');
+              const meta = document.createElement('div');
               const name = document.createElement('h3');
               const role = document.createElement('span');
               const description = document.createElement('p');
+              const avatarUrl = character.avatar || character.image;
               card.className = 'character-card';
+              header.className = 'character-card__header';
+              meta.className = 'character-card__meta';
               name.textContent = character.name;
               role.className = 'character-card__role';
               role.textContent = character.role;
               description.textContent = character.description;
-              card.append(name, role, description);
+              meta.append(name, role);
+              if (avatarUrl) {
+                const avatar = document.createElement('img');
+                avatar.className = 'character-card__avatar';
+                avatar.src = avatarUrl;
+                avatar.alt = character.name;
+                avatar.loading = 'lazy';
+                header.append(avatar);
+              } else {
+                const fallback = document.createElement('div');
+                fallback.className = 'character-card__avatar character-card__avatar--fallback';
+                fallback.textContent = (character.name || '?').slice(0, 1);
+                fallback.setAttribute('aria-hidden', 'true');
+                header.append(fallback);
+              }
+              header.append(meta);
+              card.append(header, description);
               item.appendChild(card);
               list.appendChild(item);
             });
