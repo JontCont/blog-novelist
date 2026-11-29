@@ -562,7 +562,8 @@
           { "chapter": 1, "period": "October 14 深夜 → October 4", "event": "伊森在研究園區外的美式餐車遭遇爆炸，醒來卻回到十天前跨河高架橋的連環車禍現場。" },
           { "chapter": 2, "period": "October 4 午後", "event": "伊森在腦波掃描時發現私人記憶區段被清零，並在隔離備份找到「Claire Duval」與沾血戒指盒。" },
           { "chapter": 3, "period": "October 4 傍晚", "event": "伊森拒絕鎮靜針劑並回到餐車試探，目睹馬可切傷手指卻無痛覺與雜訊血液；匿名者「Silent」傳來警告，要他追查高架橋車禍的原始紀錄。" },
-          { "chapter": 4, "period": "October 4 深夜", "event": "伊森在公寓發現殘留的石膏粉痕跡，並還原行車紀錄被覆寫的十七秒，看見車禍撞擊時後座流血的克萊兒；掌心同步出現割傷，並接到盧卡斯的來電質問。" }
+          { "chapter": 4, "period": "October 4 深夜", "event": "伊森在公寓發現殘留的石膏粉痕跡，並還原行車紀錄被覆寫的十七秒，看見車禍撞擊時後座流血的克萊兒；掌心同步出現割傷，並接到盧卡斯的來電質問。" },
+          { "chapter": 5, "period": "October 4 凌晨前", "event": "伊森與盧卡斯電話周旋後刻意不帶手機外出，用舊黃銅鑰匙打開教堂旁的修復工作間；他在玻璃倒影看見克萊兒的殘影警告，並從合照背面發現聖猶大醫院加護病房編號，此時門外突然停下一輛車。" }
         ]
       },
       "chapters": [
@@ -585,6 +586,11 @@
           "number": 4,
           "title": "高架橋的盲區",
           "source": "../novels/mirage/chapters/drafts/04.md"
+        },
+        {
+          "number": 5,
+          "title": "未婚妻的鑰匙",
+          "source": "../novels/mirage/chapters/drafts/05.md"
         }
       ]
     }
