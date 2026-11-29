@@ -445,6 +445,116 @@
         list-style: none;
       }
 
+      .library-toolbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 14px;
+      }
+
+      .library-toolbar h2 {
+        margin: 0;
+      }
+
+      .view-toggle {
+        display: inline-flex;
+        padding: 3px;
+        border: 1px solid var(--reader-rule);
+        border-radius: 10px;
+        background: var(--reader-surface);
+        box-shadow: 0 1px 4px rgba(23, 32, 51, 0.04);
+      }
+
+      .view-toggle__btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        min-height: 30px;
+        padding: 4px 10px;
+        color: var(--reader-muted);
+        border: 0;
+        border-radius: 7px;
+        background: transparent;
+        font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+        font-size: 0.8rem;
+        font-weight: 700;
+        cursor: pointer;
+        transition: color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+      }
+
+      .view-toggle__btn:hover {
+        color: var(--reader-ink);
+      }
+
+      .view-toggle__btn[aria-pressed="true"] {
+        color: #fff;
+        background: var(--reader-accent);
+        box-shadow: 0 2px 8px var(--reader-accent-glow);
+      }
+
+      .view-toggle__btn:focus-visible {
+        outline: 2px solid var(--reader-accent);
+        outline-offset: 2px;
+      }
+
+      .novel-card__title {
+        display: none;
+        margin-top: 6px;
+        color: var(--reader-ink);
+        font-family: "Noto Serif TC", "Source Han Serif TC", "PMingLiU", Georgia, serif;
+        font-size: 1.12rem;
+        font-weight: 700;
+        line-height: 1.35;
+      }
+
+      .novel-list.novel-list--list {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .novel-list--list .novel-card__link {
+        flex-direction: row;
+        align-items: center;
+        gap: 16px;
+        padding: 10px 14px;
+      }
+
+      .novel-list--list .novel-card__link:hover {
+        transform: translateX(4px);
+      }
+
+      .novel-list--list .novel-card__cover {
+        width: 72px;
+        flex-shrink: 0;
+        border-radius: 8px;
+      }
+
+      .novel-list--list .novel-card__cover-title {
+        display: none;
+      }
+
+      .novel-list--list .novel-card__new {
+        top: 5px;
+        right: 5px;
+        padding: 2px 5px;
+        font-size: 0.62rem;
+      }
+
+      .novel-list--list .novel-card__body {
+        padding: 2px 0;
+        min-width: 0;
+      }
+
+      .novel-list--list .novel-card__title {
+        display: block;
+      }
+
+      .novel-list--list .novel-card__description {
+        margin-top: 4px;
+        -webkit-line-clamp: 2;
+      }
+
       .novel-card {
         animation: cardEnter 520ms var(--ease-out-expo) both;
         animation-delay: calc(var(--card-index, 0) * 65ms);
@@ -734,7 +844,19 @@
         </header>
 
         <nav class="reader-menu" aria-label="作品清單">
-          <h2>作品</h2>
+          <div class="library-toolbar">
+            <h2>作品</h2>
+            <div id="view-toggle" class="view-toggle" role="group" aria-label="顯示模式">
+              <button type="button" class="view-toggle__btn" data-view-mode="card" aria-pressed="true">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 2.5A1.5 1.5 0 0 1 2.5 1h3A1.5 1.5 0 0 1 7 2.5v3A1.5 1.5 0 0 1 5.5 7h-3A1.5 1.5 0 0 1 1 5.5v-3zm8 0A1.5 1.5 0 0 1 10.5 1h3A1.5 1.5 0 0 1 15 2.5v3A1.5 1.5 0 0 1 13.5 7h-3A1.5 1.5 0 0 1 9 5.5v-3zm-8 8A1.5 1.5 0 0 1 2.5 9h3A1.5 1.5 0 0 1 7 10.5v3A1.5 1.5 0 0 1 5.5 15h-3A1.5 1.5 0 0 1 1 13.5v-3zm8 0A1.5 1.5 0 0 1 10.5 9h3a1.5 1.5 0 0 1 1.5 1.5v3a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 9 13.5v-3z"/></svg>
+                <span>卡片</span>
+              </button>
+              <button type="button" class="view-toggle__btn" data-view-mode="list" aria-pressed="false">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/></svg>
+                <span>列表</span>
+              </button>
+            </div>
+          </div>
           <div id="genre-filters" class="filter-tags" role="group" aria-label="快速查詢"></div>
           <ul id="novel-list" class="novel-list"></ul>
         </nav>
@@ -1129,6 +1251,7 @@
           const newTag = document.createElement('span');
           const body = document.createElement('span');
           const genre = document.createElement('span');
+          const listTitle = document.createElement('span');
           const description = document.createElement('span');
           item.className = 'novel-card';
           link.href = '#' + novel.slug;
@@ -1147,12 +1270,15 @@
           body.className = 'novel-card__body';
           genre.className = 'novel-card__genre';
           genre.textContent = novel.genre;
+          listTitle.className = 'novel-card__title';
+          listTitle.textContent = novel.title;
           description.className = 'novel-card__description';
           description.textContent = novel.description;
           cover.appendChild(image);
           if (isNewNovel(novel)) cover.appendChild(newTag);
           cover.appendChild(coverTitle);
           body.appendChild(genre);
+          body.appendChild(listTitle);
           body.appendChild(description);
           link.appendChild(cover);
           link.appendChild(body);
@@ -1217,6 +1343,40 @@
             chaptersById.set(chapterId, { novel: novel, chapter: chapter });
           });
         });
+        const viewModeCookieName = 'novelist-view-mode';
+        const viewToggleButtons = Array.from(document.querySelectorAll('[data-view-mode]'));
+
+        function getViewModeCookie() {
+          const prefix = viewModeCookieName + '=';
+          const match = document.cookie.split('; ').find(function (entry) {
+            return entry.indexOf(prefix) === 0;
+          });
+          const value = match ? decodeURIComponent(match.slice(prefix.length)) : '';
+          return value === 'list' ? 'list' : 'card';
+        }
+
+        function setViewModeCookie(mode) {
+          const sameSite = isEmbedded && location.protocol === 'https:' ? '; SameSite=None; Secure' : '; SameSite=Lax';
+          document.cookie = viewModeCookieName + '=' + encodeURIComponent(mode) + '; path=/; max-age=31536000' + sameSite;
+        }
+
+        function applyViewMode(mode, shouldSave) {
+          const normalized = mode === 'list' ? 'list' : 'card';
+          novelList.classList.toggle('novel-list--list', normalized === 'list');
+          viewToggleButtons.forEach(function (button) {
+            button.setAttribute('aria-pressed', String(button.dataset.viewMode === normalized));
+          });
+          if (shouldSave) setViewModeCookie(normalized);
+        }
+
+        viewToggleButtons.forEach(function (button) {
+          button.addEventListener('click', function () {
+            applyViewMode(button.dataset.viewMode, true);
+            renderNovelList();
+          });
+        });
+
+        applyViewMode(getViewModeCookie(), false);
         renderGenreFilters();
         renderNovelList();
 
