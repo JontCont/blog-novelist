@@ -530,31 +530,37 @@
           {
             "name": "伊森·凡斯 (Ethan Vance)",
             "role": "主角，28 歲 AI 專家",
+            "avatar": "images/characters/mirage-ethan.jpg",
             "description": "Morpheus Lab 首席工程師。專業知識完整保留，私人記憶卻被刻意清空；在餐車爆炸與十日回溯中，開始看見假象世界的裂縫。"
           },
           {
             "name": "克萊兒·杜瓦 (Claire Duval)",
             "role": "未婚妻，27 歲建築修復師",
+            "avatar": "images/characters/mirage-claire.jpg",
             "description": "法裔古蹟修復師，伊森原本即將結婚的對象。在假象循環裡被抹除存在，只在損毀的隔離檔案、沾血戒指盒照片與耳鳴殘響中浮現。"
           },
           {
             "name": "盧卡斯·梅爾 (Lucas Meyer)",
             "role": "合夥人，29 歲系統架構師",
+            "avatar": "images/characters/mirage-lucas.jpg",
             "description": "伊森的摯友兼計畫共同創辦人。表面維持日常秩序，實則隱瞞腦波寫入不全與現實車禍的真相。"
           },
           {
             "name": "艾琳娜·沃爾科娃 (Dr. Elena Volkova)",
             "role": "神經醫學顧問，31 歲",
+            "avatar": "images/characters/mirage-elena.jpg",
             "description": "負責腦波同步與鎮靜監測的醫療總監。每次伊森出現流鼻血或記憶錯亂時便冷靜介入，暗中控管他的意識穩定度。"
           },
           {
             "name": "馬可 (Marco)",
             "role": "餐車老闆，40 多歲",
+            "avatar": "images/characters/mirage-marco.jpg",
             "description": "在研究園區巷口經營美式餐車的義大利裔大叔。看似熱情親切，卻在迴圈重複時出現固定語氣、割傷無痛覺與系統警告等異狀。"
           },
           {
             "name": "Silent",
             "role": "匿名聯絡人",
+            "avatar": "images/characters/mirage-silent.jpg",
             "description": "只在回溯裂縫中透過黑色終端機現身的神秘觀測者，向伊森揭露維生艙真相並指引他打破十日循環。"
           }
         ],
@@ -591,6 +597,100 @@
           "number": 5,
           "title": "未婚妻的鑰匙",
           "source": "../novels/mirage/chapters/drafts/05.md"
+        }
+      ]
+    },
+    {
+      "slug": "tide-city",
+      "title": "倒潮之城",
+      "genre": "異世界奇幻冒險",
+      "publishedAt": "2026-11-27",
+      "description": "少女知遙墜入雨水逆流、海面懸空的霧港，與海圖測量員祁望及碼頭守望者賀臨一同追查第七聲潮鐘的秘密。",
+      "details": {
+        "about": "一場天文館停電後，知遙來到潮汐倒流的霧港。王國海圖署封鎖城市地圖，碼頭守望隊則拒絕把居民交給權力機構。知遙必須在變動的潮向、被抹去的街道與自己的來歷之間，找出第七座潮鐘存在的理由。這是一部原創異世界奇幻冒險，主題包含選擇、信任與權力如何改寫記憶。",
+        "characters": [
+          {
+            "name": "林知遙",
+            "role": "主角，來自異世界的學生",
+            "avatar": "images/characters/tide-city-zhiyao.jpg",
+            "description": "冷靜觀察、習慣先問清楚再行動。她不接受別人替自己決定去留，並試著用手機裡留下的星圖理解霧港的異常。"
+          },
+          {
+            "name": "祁望",
+            "role": "海圖署測量員",
+            "avatar": "images/characters/tide-city-qiwang.jpg",
+            "description": "精準克制，擅長以刻度尺測量潮流與記錄被隱藏的地形。他認為掌握資訊能避免災難，卻不確定哪些真相公開後會傷害更多人。"
+          },
+          {
+            "name": "賀臨",
+            "role": "碼頭守望隊成員",
+            "avatar": "images/characters/tide-city-helin.jpg",
+            "description": "直接、警覺，使用能共鳴的環形刀柄守護港區。他不信任王國機構，重視居民能否自己選擇風險與出路。"
+          }
+        ],
+        "timeline": [
+          {
+            "chapter": 1,
+            "period": "霧港的第七聲潮鐘響起時",
+            "event": "知遙在雨水逆流的舊城醒來，遇見祁望與賀臨，並決定前往地圖上不存在的舊天文台。"
+          },
+          {
+            "chapter": 2,
+            "period": "雲下街市",
+            "event": "知遙從修鐘匠手中取得星形齒輪，發現海圖署正在尋找她。"
+          },
+          {
+            "chapter": 3,
+            "period": "舊天文台檔案室",
+            "event": "祁望坦承曾刪改地圖；三人找到通往失落街區的升降井。"
+          },
+          {
+            "chapter": 4,
+            "period": "被封存的街區",
+            "event": "三人發現定潮術式將居民困在井底，必須設法在解封前帶所有人離開。"
+          },
+          {
+            "chapter": 5,
+            "period": "黑海下墜之際",
+            "event": "知遙、祁望與賀臨分頭行動，試圖解除術式並守住港城。"
+          },
+          {
+            "chapter": 6,
+            "period": "霧港潮向恢復之後",
+            "event": "居民共同把失落街區畫回地圖；知遙面對回家之門，為自己保留選擇。"
+          }
+        ]
+      },
+      "chapters": [
+        {
+          "number": 1,
+          "title": "第一章　倒著流的雨",
+          "source": "../novels/tide-city/chapters/drafts/01.md"
+        },
+        {
+          "number": 2,
+          "title": "第二章　雲下街市與鐘匠",
+          "source": "../novels/tide-city/chapters/drafts/02.md"
+        },
+        {
+          "number": 3,
+          "title": "第三章　被擦掉的海圖",
+          "source": "../novels/tide-city/chapters/drafts/03.md"
+        },
+        {
+          "number": 4,
+          "title": "第四章　井底沒有出口",
+          "source": "../novels/tide-city/chapters/drafts/04.md"
+        },
+        {
+          "number": 5,
+          "title": "第五章　黑海落下之前",
+          "source": "../novels/tide-city/chapters/drafts/05.md"
+        },
+        {
+          "number": 6,
+          "title": "第六章　把路畫回來",
+          "source": "../novels/tide-city/chapters/drafts/06.md"
         }
       ]
     }
