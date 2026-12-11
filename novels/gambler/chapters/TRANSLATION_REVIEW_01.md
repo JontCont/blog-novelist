@@ -1,21 +1,22 @@
 # 《賭徒》第 1 章 — 翻譯審查紀錄
 
-**狀態：`in_review` — 絕對不是 `approved`，未發布。**
+**狀態：`approved` — 作者 Conte 於 2026-12-11 核准三版全文，尚未發布（未上線閱讀站）。**
+**核准：** 審查者 Conte，2026-12-11；原文 SHA `a2dec325d7420744aa3ff5c8530bc9a479c8707c` 核准時未變；翻譯者：machine draft 第 2 版（經初審後修訂）。
 **作品：** 《賭徒》（gambler），第 1 章
 **原文：** `novels/gambler/chapters/drafts/01.md`
 **原文 SHA：** `a2dec325d7420744aa3ff5c8530bc9a479c8707c`
 **原文語言：** 繁體中文（`zh-Hant`）
 **翻譯版本：** 第 2 版（machine draft，經初審後修訂）
 **日期：** 2026-12-10
-**分支：** `translations/gambler-ch1-review`（草稿分支，未合併進 `master`）
+**分支：** `translations/gambler-ch1-review`（核准後合併進 `master`，見 PR #2）
 
 ## 檔案
 
 | 語言 | 檔案 | 狀態 |
 |---|---|---|
-| 英文 | `novels/gambler/chapters/en/01.md` | `in_review` |
-| 日文 | `novels/gambler/chapters/ja/01.md` | `in_review` |
-| 韓文 | `novels/gambler/chapters/ko/01.md` | `in_review` |
+| 英文 | `novels/gambler/chapters/en/01.md` | `approved` |
+| 日文 | `novels/gambler/chapters/ja/01.md` | `approved` |
+| 韓文 | `novels/gambler/chapters/ko/01.md` | `approved` |
 
 未動 `library.json`、`reader/index.html`、繁中原文 `novels/gambler/chapters/drafts/01.md`，所以閱讀站不會上線這些翻譯。
 
@@ -120,9 +121,14 @@
 - 開頭與結尾切回短句；對話 반말統一；盲選倒數不加「초」
 - 第 2 版交付時仍殘留的損壞字 `너 계산 잘하�잖아?` 已在寫入 GitHub 前修成 `너 계산 잘하잖아?`
 
-## 仍待作者核准的事項
+## 核准紀錄（2026-12-11）
 
-1. 三版譯文全文是否核准（目前只是 `in_review` 的草稿，不是 `approved`）。
-2. 人名最終定案：英文 A-You / A-Ding / Bai Ya / Xiao Man、日文 アユウ / アディン / ハクア / シャオマン、韓文 아요우 / 아딩 / 바이야 / 샤오만 — 一旦定案，後面 67 章與其他 5 部作品都要沿用。
-3. 是否由母語讀者通讀一次，只標「讀起來不像小說」的地方（特別是開頭風聲、門後黑暗、結尾新倒數三段）。
-4. 核准後才可以：合併此 Draft PR、更新 `library.json`、在閱讀站上線翻譯。目前絕對不要合併、不要上線。
+- 三版譯文全文已核准：英文、日文、韓文皆為 `approved`。
+- 人名最終定案已核准：英文 A-You / A-Ding / Bai Ya / Xiao Man、日文 アユウ / アディン / ハクア / シャオマン、韓文 아요우 / 아딩 / 바이야 / 샤오만 — 後面 67 章與其他 5 部作品沿用。
+- 合併已核准：作者同意將此 PR 合併進 `master`（PR #2）。
+- 上線尚未核准：更新 `library.json`、在閱讀站上線翻譯是另外一步，合併本身不會上線。
+
+## 仍待處理的事項
+
+1. 是否由母語讀者通讀一次，只標「讀起來不像小說」的地方（特別是開頭風聲、門後黑暗、結尾新倒數三段）——核准時未做，留待之後決定。
+2. 上線閱讀站：需另外決定並更新 `library.json`，合併後仍未上線。
