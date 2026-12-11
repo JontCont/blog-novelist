@@ -1394,7 +1394,7 @@
           }
         }
 
-        const library = await fetch('library.json?v=20261211-1', { cache: 'no-cache' }).then(function (response) {
+        const library = await fetch('library.json?v=20261211-2', { cache: 'no-cache' }).then(function (response) {
           if (!response.ok) throw new Error(t('loadLibraryError'));
           return response.json();
         });

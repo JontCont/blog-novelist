@@ -1,9 +1,15 @@
 {
   "title": "小說庫",
   "i18n": {
-    "zh-Hans": { "title": "小说库" },
-    "en": { "title": "Novel Library" },
-    "ja": { "title": "小説ライブラリ" }
+    "zh-Hans": {
+      "title": "小说库"
+    },
+    "en": {
+      "title": "Novel Library"
+    },
+    "ja": {
+      "title": "小説ライブラリ"
+    }
   },
   "novels": [
     {
@@ -20,44 +26,204 @@
             "name": "阿佑",
             "role": "主角，17 歲",
             "avatar": "images/characters/gambler-ayou.jpg",
-            "description": "擅長推算機率，習慣把危機當成賭局處理。表面冷靜，內心害怕失去控制，也必須面對自己把人命化成數字的習慣。"
+            "description": "擅長推算機率，習慣把危機當成賭局處理。表面冷靜，內心害怕失去控制，也必須面對自己把人命化成數字的習慣。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "阿佑",
+                "role": "主角，17 岁",
+                "description": "擅长推算机率，习惯把危机当成赌局处理。表面冷静，内心害怕失去控制，也必须面对自己把人命化成数字的习惯。"
+              },
+              "en": {
+                "name": "A-You",
+                "role": "Protagonist, age 17",
+                "description": "Skilled at calculating odds and accustomed to treating crises like wagers. Calm on the surface, yet secretly afraid of losing control—and forced to confront his habit of reducing human lives to numbers."
+              },
+              "ja": {
+                "name": "アユウ",
+                "role": "主人公、17歳",
+                "description": "確率の計算に長け、危機を賭け事のように処理する癖がある。表面上は冷静だが、内心では制御を失うことを恐れており、人の命を数字に置き換えてしまう自分の習慣と向き合うことになる。"
+              }
+            }
           },
           {
             "name": "阿釘",
             "role": "同行者，18 歲",
             "avatar": "images/characters/gambler-ading.jpg",
-            "description": "嘴硬、愛用玩笑遮掩恐懼；其實有懼高症，最抗拒成為第一個踏上玻璃板的人。"
+            "description": "嘴硬、愛用玩笑遮掩恐懼；其實有懼高症，最抗拒成為第一個踏上玻璃板的人。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "阿钉",
+                "role": "同行者，18 岁",
+                "description": "嘴硬、爱用玩笑遮掩恐惧；其实有惧高症，最抗拒成为第一个踏上玻璃板的人。"
+              },
+              "en": {
+                "name": "A-Ding",
+                "role": "Companion, age 18",
+                "description": "Talks tough and hides his fear behind jokes. In truth, he suffers from acrophobia and dreads being the first one to step onto a glass panel."
+              },
+              "ja": {
+                "name": "アディン",
+                "role": "同行者、18歳",
+                "description": "強がりで、冗談で恐怖を隠そうとする。実際には高所恐怖症で、最初にガラス板を踏む役目になることを最も拒んでいる。"
+              }
+            }
           },
           {
             "name": "白鴉",
             "role": "同行者，17 歲",
             "avatar": "images/characters/gambler-baiya.jpg",
-            "description": "寡言、記憶精確且觀察敏銳。她隱瞞自己曾點擊匿名賭局邀請，因此成為眾人懷疑的對象。"
+            "description": "寡言、記憶精確且觀察敏銳。她隱瞞自己曾點擊匿名賭局邀請，因此成為眾人懷疑的對象。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "白鸦",
+                "role": "同行者，17 岁",
+                "description": "寡言、记忆精确且观察敏锐。她隐瞒自己曾点击匿名赌局邀请，因此成为众人怀疑的对象。"
+              },
+              "en": {
+                "name": "Bai Ya",
+                "role": "Companion, age 17",
+                "description": "Quiet, precise in memory, and sharply observant. Having hidden the fact that she clicked the anonymous game invitation, she becomes the target of everyone's suspicion."
+              },
+              "ja": {
+                "name": "ハクア",
+                "role": "同行者、17歳",
+                "description": "寡黙で記憶が正確、観察眼も鋭い。匿名で届いた賭局の招待を押したことを隠していたため、全員から疑いの目を向けられる。"
+              }
+            }
           },
           {
             "name": "小滿",
             "role": "同行者，16 歲",
             "avatar": "images/characters/gambler-xiaoman.jpg",
-            "description": "安靜敏感，最早注意到頂樓燈光節奏中的線索；到了關鍵時刻，她比其他人更能下定決心。"
+            "description": "安靜敏感，最早注意到頂樓燈光節奏中的線索；到了關鍵時刻，她比其他人更能下定決心。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "小满",
+                "role": "同行者，16 岁",
+                "description": "安静敏感，最早注意到顶楼灯光节奏中的线索；到了关键时刻，她比其他人更能下定决心。"
+              },
+              "en": {
+                "name": "Xiao Man",
+                "role": "Companion, age 16",
+                "description": "Quiet and perceptive, she is the first to spot the clue hidden in the rhythm of the rooftop light; when the crucial moment comes, she proves more resolute than the others."
+              },
+              "ja": {
+                "name": "シャオマン",
+                "role": "同行者、16歳",
+                "description": "静かで敏感。屋上の明かりのリズムに隠された手がかりに誰よりも早く気づき、いざという場面では他の誰よりも決断力を示す。"
+              }
+            }
           }
         ],
         "timeline": [
-          { "chapter": 1, "period": "未知高樓的頂樓", "event": "四人醒來後面對三段玻璃橋與三道賭局題目；阿佑推理出答案，眾人抵達對面大樓的門，新的倒數卻再次亮起。" },
-          { "chapter": 2, "period": "封閉磁磚室", "event": "第二局以「容器」為題，四人須以自身血液注滿不同容量的量筒。阿釘與白鴉因過量失血暈眩昏厥而遭淘汰，阿佑與小滿完成注滿並進入下一道門。" }
-        ]
+          {
+            "chapter": 1,
+            "period": "未知高樓的頂樓",
+            "event": "四人醒來後面對三段玻璃橋與三道賭局題目；阿佑推理出答案，眾人抵達對面大樓的門，新的倒數卻再次亮起。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "未知高楼的顶楼",
+                "event": "四人醒来后面对三段玻璃桥与三道赌局题目；阿佑推理出答案，众人抵达对面大楼的门，新的倒数却再次亮起。"
+              },
+              "en": {
+                "period": "Rooftop of an unknown high-rise",
+                "event": "After waking up, the four face three glass bridges and three game questions; A-You deduces the answers and they reach the door on the opposite building, only for a new countdown to light up."
+              },
+              "ja": {
+                "period": "見知らぬ高層ビルの屋上",
+                "event": "目を覚ました四人は三つのガラス橋と三つの問題に直面する。アユウが答えを推理し、向かいのビルの扉まで辿り着くが、新たなカウントダウンが再び灯る。"
+              }
+            }
+          },
+          {
+            "chapter": 2,
+            "period": "封閉磁磚室",
+            "event": "第二局以「容器」為題，四人須以自身血液注滿不同容量的量筒。阿釘與白鴉因過量失血暈眩昏厥而遭淘汰，阿佑與小滿完成注滿並進入下一道門。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "封闭磁砖室",
+                "event": "第二局以「容器」为题，四人须以自身血液注满不同容量的量筒。阿钉与白鸦因过量失血晕眩昏厥而遭淘汰，阿佑与小满完成注满并进入下一道门。"
+              },
+              "en": {
+                "period": "Sealed tiled room",
+                "event": "The second round is themed 'Vessels,' requiring the four to fill graduated cylinders of different capacities with their own blood. A-Ding and Bai Ya faint from excessive blood loss and are eliminated, while A-You and Xiao Man fill their vessels and enter the next door."
+              },
+              "ja": {
+                "period": "密閉されたタイル張りの部屋",
+                "event": "第二局の題目は『容器』。四人は自分の血液で異なる容量のメスシリンダーを満たさなければならず、アディンとハクアは過度の失血で意識を失い脱落、アユウとシャオマンが注入を完了して次の扉へ進む。"
+              }
+            }
+          }
+        ],
+        "i18n": {
+          "zh-Hans": {
+            "about": "阿佑、阿钉、白鸦与小满在没有围栏的顶楼醒来。想抵达对面大楼，他们必须轮流押上彼此的安全，穿过三段玻璃桥；每次选择都让四人更难相信彼此。"
+          },
+          "en": {
+            "about": "A-You, A-Ding, Bai Ya, and Xiao Man awaken on a rooftop with no railings. To reach the building across the abyss, they must take turns staking each other's lives across three glass bridges—and every choice makes it harder for the four of them to trust one another."
+          },
+          "ja": {
+            "about": "アユウ、アディン、ハクア、シャオマンは手すりのない屋上で目を覚ました。向かいのビルへ辿り着くには、交代で互いの安全を賭けて三つのガラス橋を渡らなければならない。選択を重ねるたび、四人は互いを信じることが難しくなっていく。"
+          }
+        }
       },
       "chapters": [
         {
           "number": 1,
           "title": "賭徒",
-          "source": "../novels/gambler/chapters/drafts/01.md"
+          "source": "../novels/gambler/chapters/drafts/01.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "赌徒",
+              "source": "../novels/gambler/chapters/zh-Hans/01.md"
+            },
+            "en": {
+              "title": "The Gambler",
+              "source": "../novels/gambler/chapters/en/01.md"
+            },
+            "ja": {
+              "title": "賭徒",
+              "source": "../novels/gambler/chapters/ja/01.md"
+            }
+          }
         },
         {
           "number": 2,
           "title": "容器",
-          "source": "../novels/gambler/chapters/drafts/02.md"
+          "source": "../novels/gambler/chapters/drafts/02.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "容器",
+              "source": "../novels/gambler/chapters/zh-Hans/02.md"
+            },
+            "en": {
+              "title": "Vessels",
+              "source": "../novels/gambler/chapters/en/02.md"
+            },
+            "ja": {
+              "title": "容器",
+              "source": "../novels/gambler/chapters/ja/02.md"
+            }
+          }
         }
-      ]
+      ],
+      "i18n": {
+        "zh-Hans": {
+          "title": "赌徒",
+          "genre": "恐怖惊悚",
+          "description": "受困高楼顶端的四名少年，必须穿过三段玻璃桥，才能离开这场以人命为注的赌局。"
+        },
+        "en": {
+          "title": "The Gambler",
+          "genre": "Horror Thriller",
+          "description": "Trapped atop a towering building, four teenagers must cross three glass bridges to escape a deadly game waged with human lives."
+        },
+        "ja": {
+          "title": "賭徒",
+          "genre": "ホラー・スリラー",
+          "description": "高層ビルの屋上に閉じ込められた四人の少年少女は、人の命を賭けた賭局から抜け出すため、三つのガラス橋を渡らなければならない。"
+        }
+      }
     },
     {
       "slug": "room-4104",
@@ -73,186 +239,1099 @@
             "name": "煒",
             "role": "主角，28 歲夜班警衛",
             "avatar": "images/characters/room-4104-wei.jpg",
-            "description": "長期失業又遭詐騙，因經濟壓力接受德安大樓的工作。他敏感、自我否定，卻能注意物件、聲音與環境的不一致，並用可重複驗證的痕跡尋找出口。"
+            "description": "長期失業又遭詐騙，因經濟壓力接受德安大樓的工作。他敏感、自我否定，卻能注意物件、聲音與環境的不一致，並用可重複驗證的痕跡尋找出口。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "炜",
+                "role": "主角，28 岁夜班警卫",
+                "description": "长期失业又遭诈骗，因经济压力接受德安大楼的工作。他敏感、自我否定，却能注意物件、声音与环境的不一致，并用可重复验证的痕迹寻找出口。"
+              },
+              "en": {
+                "name": "Wei",
+                "role": "Protagonist, 28-year-old night security guard",
+                "description": "Long unemployed and recently scammed, he takes the job at De'an Building under financial pressure. Sensitive and self-doubting, he nonetheless notices inconsistencies in objects, sounds, and spaces, using repeatable, verifiable traces to search for an exit."
+              },
+              "ja": {
+                "name": "ウェイ",
+                "role": "主人公、28歳の夜勤警備員",
+                "description": "長期の失業に加えて詐欺被害に遭い、経済的な切迫から徳安ビルの仕事を引き受けた。繊細で自己否定的だが、物や音、環境の食い違いに気づく鋭さを持ち、再現して検証できる痕跡を手がかりに出口を探す。"
+              }
+            }
           },
           {
             "name": "離職前輩警衛",
             "role": "煒的工作前輩",
             "avatar": "images/characters/room-4104-senior.jpg",
-            "description": "熟悉大樓正常格局，第一天帶煒巡看樓層並留下辨認異常的參照；交接後便離開大樓。"
+            "description": "熟悉大樓正常格局，第一天帶煒巡看樓層並留下辨認異常的參照；交接後便離開大樓。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "离职前辈警卫",
+                "role": "炜的工作前辈",
+                "description": "熟悉大楼正常格局，第一天带炜巡看楼层并留下辨认异常的参照；交接后便离开大楼。"
+              },
+              "en": {
+                "name": "Departing Senior Guard",
+                "role": "Wei's senior coworker",
+                "description": "Familiar with the building's normal layout, he walks Wei through the floors on his first day, leaving behind reference points for spotting anomalies before departing after the handover."
+              },
+              "ja": {
+                "name": "退職する先輩警備員",
+                "role": "ウェイの職場の先輩",
+                "description": "ビルの正常な構造を熟知しており、初日にウェイを各階へ案内して異常を見分ける基準を残した。引き継ぎを終えるとすぐにビルを去っていく。"
+              }
+            }
           },
           {
             "name": "4104 的惡魔",
             "role": "非人力量",
             "avatar": "images/characters/room-4104-demon.jpg",
-            "description": "透過模仿聲音、扭曲空間和錯誤指令引導煒，並利用他的孤立感與自我否定。"
+            "description": "透過模仿聲音、扭曲空間和錯誤指令引導煒，並利用他的孤立感與自我否定。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "4104 的恶魔",
+                "role": "非人力量",
+                "description": "透过模仿声音、扭曲空间和错误指令引导炜，并利用他的孤立感与自我否定。"
+              },
+              "en": {
+                "name": "The Demon of 4104",
+                "role": "Inhuman force",
+                "description": "Guides Wei through mimicked voices, warped spaces, and false directives while preying on his isolation and self-doubt."
+              },
+              "ja": {
+                "name": "4104の悪魔",
+                "role": "人外の力",
+                "description": "声の模倣や空間の歪曲、誤った指示によってウェイを誘導し、彼の孤立感と自己否定を利用する。"
+              }
+            }
           },
           {
             "name": "前任管理員",
             "role": "與第十階段痕跡相關的人物",
-            "description": "曾知悉管理方如何處理 4104；他的警告只以物件偏差、不完整聲音等間接方式留下。"
+            "description": "曾知悉管理方如何處理 4104；他的警告只以物件偏差、不完整聲音等間接方式留下。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "前任管理员",
+                "role": "与第十阶段痕迹相关的人物",
+                "description": "曾知悉管理方如何处理 4104；他的警告只以物件偏差、不完整声音等间接方式留下。"
+              },
+              "en": {
+                "name": "The Former Manager",
+                "role": "Figure connected to the tenth-stage traces",
+                "description": "Once knew how management dealt with Room 4104; his warnings survive only indirectly through misplaced objects and fragmented voices."
+              },
+              "ja": {
+                "name": "前任の管理人",
+                "role": "第十段階の痕跡に関わる人物",
+                "description": "かつて管理側が4104をどう処理していたかを知っていた人物。彼の警告は物の位置のずれや不完全な音声といった間接的な形でしか残されていない。"
+              }
+            }
           },
           {
             "name": "十名祭品",
             "role": "大樓過去的死者",
-            "description": "不同時期死於 4104 的十名成年人，各自留下與十誡順序相應的痕跡；設定未提供個別姓名。"
+            "description": "不同時期死於 4104 的十名成年人，各自留下與十誡順序相應的痕跡；設定未提供個別姓名。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "十名祭品",
+                "role": "大楼过去的死者",
+                "description": "不同时期死于 4104 的十名成年人，各自留下与十诫顺序相应的痕迹；设定未提供个别姓名。"
+              },
+              "en": {
+                "name": "The Ten Sacrifices",
+                "role": "Past victims who died in the building",
+                "description": "Ten adults who died in Room 4104 across different eras, each leaving behind traces corresponding to the order of the Ten Commandments; individual names are not given."
+              },
+              "ja": {
+                "name": "十人の生贄",
+                "role": "ビルで過去に亡くなった人々",
+                "description": "異なる時代に4104で亡くなった十人の成人。それぞれ十戒の順番に対応した痕跡を残しているが、作中で個別の氏名は明かされない。"
+              }
+            }
           }
         ],
         "timeline": [
-          { "chapter": "1", "period": "故事開始前／宿舍", "event": "遭詐騙、急需收入的煒收到夜班警衛面試通知，仍在宿舍做決定，尚未前往大樓。" },
-          { "chapter": "2", "period": "第一天／交接", "event": "煒到德安大樓報到，認識正常樓層格局；前輩短暫消失，煒回宿舍後又聽見電梯提示音。" },
-          { "chapter": "3", "period": "第二夜至凌晨", "event": "煒記錄電梯異常，聽見管理員聲音的指示，最後搭電梯前往顯示為 11 樓的未知位置。" },
-          { "chapter": "4", "period": "未知樓層／四樓異常走廊", "event": "煒在長走廊辨認整理痕跡，拒絕模仿管理員的指令，注意到鏡中唯一打開的 4101。" },
-          { "chapter": "5", "period": "4101 套房", "event": "煒進入 4101，遇上未知來電與鏡中門的異常。" },
-          { "chapter": "5-1", "period": "4101 套房內", "event": "舊鑰匙成為新的選擇；煒沒有拿走它。" },
-          { "chapter": "5-2", "period": "鏡中門後", "event": "煒穿過不存在的入口，失去原本的退路。" },
-          { "chapter": "6", "period": "鏡中樓梯間", "event": "煒沿樓梯往下，聽見不同時期留下的求救聲，並在受傷後繼續前進。" },
-          { "chapter": "7", "period": "似曾相識的警衛室", "event": "煒回到看似正常的警衛室，監視器與玻璃出口卻互相矛盾。" },
-          { "chapter": "8", "period": "入口玻璃另一側", "event": "玻璃映出唯一的門與無臉影子；門後的求救片段將煒引回電梯。" },
-          { "chapter": "9", "period": "錯位電梯與房間", "event": "房間重播不明人物的求救片段，煒取得十月整理紀錄，異常開始模仿他的聲音。" },
-          { "chapter": "10", "period": "不存在的樓層", "event": "煒用樓層照片尋路，反覆回到錯置空間；值班簿寫著他已離開，監視器卻拍到另一個煒。" },
-          { "chapter": "11", "period": "02:16 的值班紀錄", "event": "煒發現不同年代的紀錄反覆出現「已離開大樓」與 02:16，沿平面圖尋找入口。" },
-          { "chapter": "12", "period": "雨中的入口與電梯", "event": "雨水映出異常入口與求救聲，煒放棄看似真實的街景，走進有第十一個空位的電梯。" },
-          { "chapter": "13", "period": "電梯重演的受騙經歷", "event": "煒再次面對詐騙與補繳保證金的記憶，識破催促並拒絕確認不存在的十一樓。" },
-          { "chapter": "14", "period": "被重現的宿舍", "event": "房間重演失業與租約壓力；煒拒絕虛假的保證，回到異常電梯。" },
-          { "chapter": "15", "period": "02:16／四樓走廊", "event": "電梯打開，長走廊盡頭出現 4104 門牌。" },
-          { "chapter": "16", "period": "進入 4104 後", "event": "煒看見十處經整理的痕跡，第一階段的密閉與偽信仰標記開始重現。" },
-          { "chapter": "17", "period": "4104 的鏡面空間", "event": "鏡面抹去面容、錄音失去求救聲；煒記錄痕跡，房間裡的影子轉向他。" },
-          { "chapter": "18", "period": "祭品痕跡逐步顯現", "event": "封閉睡眠、家族遺物與倒放影像接連出現，煒承認眼前證據後被困在隔間。" },
-          { "chapter": "19", "period": "隔間與舊物", "event": "煒拒絕取用不屬於自己的物件，也拒絕否認影像，找到管理員留下的熄燈警告。" },
-          { "chapter": "20", "period": "整理紀錄與電源箱線索", "event": "線索揭露管理方掩蓋十起死亡，並指向前任管理員與四樓電源箱路線。" },
-          { "chapter": "21", "period": "四樓停電後", "event": "煒切斷四樓電源，暫停高溫異常並抵達地下一樓；他知道停電不等於逃離。" },
-          { "chapter": "22", "period": "由照片指引的返程", "event": "煒依第一天拍下的樓層照片穿過四樓，拒絕惡魔提供的電梯捷徑，回到入口走廊。" },
-          { "chapter": "23", "period": "大樓門外／雨中", "event": "煒推門走進雨裡；身體感受像是到了外界，手機影像卻仍將他留在門內。" }
-        ]
+          {
+            "chapter": "1",
+            "period": "故事開始前／宿舍",
+            "event": "遭詐騙、急需收入的煒收到夜班警衛面試通知，仍在宿舍做決定，尚未前往大樓。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "故事开始前／宿舍",
+                "event": "遭诈骗、急需收入的炜收到夜班警卫面试通知，仍在宿舍做决定，尚未前往大楼。"
+              },
+              "en": {
+                "period": "Before the story / Dormitory",
+                "event": "Scammed and desperate for income, Wei receives a night-guard interview notice and decides in his dorm before heading to the building."
+              },
+              "ja": {
+                "period": "物語開始前／寮",
+                "event": "詐欺に遭い収入を切実に求めていたウェイは、夜勤警備員の面接通知を受け取り、まだビルへ向かう前の寮で決断を下す。"
+              }
+            }
+          },
+          {
+            "chapter": "2",
+            "period": "第一天／交接",
+            "event": "煒到德安大樓報到，認識正常樓層格局；前輩短暫消失，煒回宿舍後又聽見電梯提示音。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "第一天／交接",
+                "event": "炜到德安大楼报到，认识正常楼层格局；前辈短暂消失，炜回宿舍后又听见电梯提示音。"
+              },
+              "en": {
+                "period": "Day One / Handover",
+                "event": "Wei reports to De'an Building and learns its normal layout; his senior briefly vanishes, and back at the dorm Wei hears an elevator chime."
+              },
+              "ja": {
+                "period": "初日／引き継ぎ",
+                "event": "ウェイは徳安ビルに出勤し正常なフロア構造を覚える。先輩が一時姿を消し、寮に戻ったウェイはエレベーターの到着音を聞く。"
+              }
+            }
+          },
+          {
+            "chapter": "3",
+            "period": "第二夜至凌晨",
+            "event": "煒記錄電梯異常，聽見管理員聲音的指示，最後搭電梯前往顯示為 11 樓的未知位置。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "第二夜至凌晨",
+                "event": "炜记录电梯异常，听见管理员声音的指示，最后搭电梯前往显示为 11 楼的未知位置。"
+              },
+              "en": {
+                "period": "Night Two to early morning",
+                "event": "Wei logs elevator anomalies, hears instructions in the manager's voice, and rides the elevator to an unknown floor displaying 11."
+              },
+              "ja": {
+                "period": "二日目の夜から未明",
+                "event": "ウェイはエレベーターの異常を記録し、管理人の声による指示を聞き、最後に「11」と表示された未知の場所へエレベーターで向かう。"
+              }
+            }
+          },
+          {
+            "chapter": "4",
+            "period": "未知樓層／四樓異常走廊",
+            "event": "煒在長走廊辨認整理痕跡，拒絕模仿管理員的指令，注意到鏡中唯一打開的 4101。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "未知楼层／四楼异常走廊",
+                "event": "炜在长走廊辨认整理痕迹，拒绝模仿管理员的指令，注意到镜中唯一打开的 4101。"
+              },
+              "en": {
+                "period": "Unknown floor / Fourth-floor anomaly corridor",
+                "event": "Wei spots clearing traces down the long corridor, refuses the directive in the manager's mimicked voice, and notices 4101 standing open in the mirror."
+              },
+              "ja": {
+                "period": "未知の階／四階の異常な廊下",
+                "event": "ウェイは長い廊下で整理の痕跡を見分け、管理人を模倣した指示を拒み、鏡の中で唯一開いている4101に気づく。"
+              }
+            }
+          },
+          {
+            "chapter": "5",
+            "period": "4101 套房",
+            "event": "煒進入 4101，遇上未知來電與鏡中門的異常。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "4101 套房",
+                "event": "炜进入 4101，遇上未知来电与镜中门的异常。"
+              },
+              "en": {
+                "period": "Room 4101",
+                "event": "Wei enters 4101 and encounters an unknown phone call alongside anomalies in the mirrored door."
+              },
+              "ja": {
+                "period": "4101号室",
+                "event": "ウェイは4101に入り、発信元不明の着信と鏡の中の扉の異変に遭遇する。"
+              }
+            }
+          },
+          {
+            "chapter": "5-1",
+            "period": "4101 套房內",
+            "event": "舊鑰匙成為新的選擇；煒沒有拿走它。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "4101 套房内",
+                "event": "旧钥匙成为新的选择；炜没有拿走它。"
+              },
+              "en": {
+                "period": "Inside Room 4101",
+                "event": "An old key becomes a new choice; Wei leaves it untouched."
+              },
+              "ja": {
+                "period": "4101号室内",
+                "event": "古い鍵が新たな選択肢となるが、ウェイはそれを持ち去らない。"
+              }
+            }
+          },
+          {
+            "chapter": "5-2",
+            "period": "鏡中門後",
+            "event": "煒穿過不存在的入口，失去原本的退路。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "镜中门后",
+                "event": "炜穿过不存在的入口，失去原本的退路。"
+              },
+              "en": {
+                "period": "Behind the mirrored door",
+                "event": "Wei steps through a nonexistent entrance and loses his way back."
+              },
+              "ja": {
+                "period": "鏡の中の扉の向こう",
+                "event": "ウェイは存在しない入口を通り抜け、元の退路を失う。"
+              }
+            }
+          },
+          {
+            "chapter": "6",
+            "period": "鏡中樓梯間",
+            "event": "煒沿樓梯往下，聽見不同時期留下的求救聲，並在受傷後繼續前進。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "镜中楼梯间",
+                "event": "炜沿楼梯往下，听见不同时期留下的求救声，并在受伤后继续前进。"
+              },
+              "en": {
+                "period": "Mirrored stairwell",
+                "event": "Wei descends the stairs, hears cries for help left from different eras, and presses on after injuring his hand."
+              },
+              "ja": {
+                "period": "鏡の向こうの階段室",
+                "event": "ウェイは階段を下りながら異なる時代に残された助けを求める声を聞き、負傷したあとも先へ進む。"
+              }
+            }
+          },
+          {
+            "chapter": "7",
+            "period": "似曾相識的警衛室",
+            "event": "煒回到看似正常的警衛室，監視器與玻璃出口卻互相矛盾。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "似曾相识的警卫室",
+                "event": "炜回到看似正常的警卫室，监视器与玻璃出口却互相矛盾。"
+              },
+              "en": {
+                "period": "A familiar guard room",
+                "event": "Wei returns to a seemingly normal guard room, yet the security monitors and the glass exit contradict each other."
+              },
+              "ja": {
+                "period": "見覚えのある警備室",
+                "event": "ウェイは一見正常な警備室に戻るが、防犯モニターとガラスの出口が互いに矛盾する。"
+              }
+            }
+          },
+          {
+            "chapter": "8",
+            "period": "入口玻璃另一側",
+            "event": "玻璃映出唯一的門與無臉影子；門後的求救片段將煒引回電梯。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "入口玻璃另一侧",
+                "event": "玻璃映出唯一的门与无脸影子；门后的求救片段将炜引回电梯。"
+              },
+              "en": {
+                "period": "The other side of the entrance glass",
+                "event": "The glass reflects a lone door and a faceless shadow; cries for help behind the door lead Wei back to the elevator."
+              },
+              "ja": {
+                "period": "入口ガラスの向こう側",
+                "event": "ガラスに唯一の扉と顔のない影が映り、扉の奥の助けを呼ぶ声がウェイを再びエレベーターへ導く。"
+              }
+            }
+          },
+          {
+            "chapter": "9",
+            "period": "錯位電梯與房間",
+            "event": "房間重播不明人物的求救片段，煒取得十月整理紀錄，異常開始模仿他的聲音。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "错位电梯与房间",
+                "event": "房间重播不明人物的求救片段，炜取得十月整理纪录，异常开始模仿他的声音。"
+              },
+              "en": {
+                "period": "Misaligned elevator and room",
+                "event": "The room replays an unknown person's pleas for help; Wei retrieves an October clearing record, and the anomaly begins mimicking his own voice."
+              },
+              "ja": {
+                "period": "食い違うエレベーターと部屋",
+                "event": "部屋が正体不明の人物の助けを呼ぶ声を再生し、ウェイは十月の整理記録を手に入れる。異常は彼の声を模倣し始める。"
+              }
+            }
+          },
+          {
+            "chapter": "10",
+            "period": "不存在的樓層",
+            "event": "煒用樓層照片尋路，反覆回到錯置空間；值班簿寫著他已離開，監視器卻拍到另一個煒。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "不存在的楼层",
+                "event": "炜用楼层照片寻路，反复回到错置空间；值班簿写着他已离开，监视器却拍到另一个炜。"
+              },
+              "en": {
+                "period": "The floorless elevator",
+                "event": "Using floor photos to navigate, Wei repeatedly returns to misaligned spaces; the duty log claims he has already left while the monitor shows another Wei."
+              },
+              "ja": {
+                "period": "存在しない階",
+                "event": "ウェイはフロア写真で道を探しながら何度も食い違う空間へ戻る。当直日誌にはすでに退出したと書かれ、モニターにはもう一人のウェイが映る。"
+              }
+            }
+          },
+          {
+            "chapter": "11",
+            "period": "02:16 的值班紀錄",
+            "event": "煒發現不同年代的紀錄反覆出現「已離開大樓」與 02:16，沿平面圖尋找入口。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "02:16 的值班纪录",
+                "event": "炜发现不同年代的纪录反复出现「已离开大楼」与 02:16，沿平面图寻找入口。"
+              },
+              "en": {
+                "period": "The 02:16 duty log",
+                "event": "Wei discovers records across different years repeatedly listing \"Departed building\" and 02:16, and follows the floor plan toward the entrance."
+              },
+              "ja": {
+                "period": "02:16の当直記録",
+                "event": "ウェイは異なる年代の記録に「ビルを退出済み」と02:16が繰り返し記されているのを発見し、見取り図に沿って入口を探す。"
+              }
+            }
+          },
+          {
+            "chapter": "12",
+            "period": "雨中的入口與電梯",
+            "event": "雨水映出異常入口與求救聲，煒放棄看似真實的街景，走進有第十一個空位的電梯。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "雨中的入口与电梯",
+                "event": "雨水映出异常入口与求救声，炜放弃看似真实的街景，走进有第十一个空位的电梯。"
+              },
+              "en": {
+                "period": "Entrance in the rain and the elevator",
+                "event": "Rainwater reflects an anomalous entrance and cries for help; Wei turns away from the seemingly real street and steps into an elevator with an eleventh empty slot."
+              },
+              "ja": {
+                "period": "雨の中の入口とエレベーター",
+                "event": "雨水に異常な入口と助けを呼ぶ声が映り、ウェイは本物らしく見える街並みを諦め、十一番目の空枠があるエレベーターに乗り込む。"
+              }
+            }
+          },
+          {
+            "chapter": "13",
+            "period": "電梯重演的受騙經歷",
+            "event": "煒再次面對詐騙與補繳保證金的記憶，識破催促並拒絕確認不存在的十一樓。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "电梯重演的受骗经历",
+                "event": "炜再次面对诈骗与补缴保证金的记忆，识破催促并拒绝确认不存在的十一楼。"
+              },
+              "en": {
+                "period": "The scam replayed in the elevator",
+                "event": "Wei confronts memories of the scam and demands for an extra deposit, sees through the pressure, and refuses to confirm the nonexistent eleventh floor."
+              },
+              "ja": {
+                "period": "エレベーターで再現される詐欺被害",
+                "event": "ウェイは詐欺と保証金追納の記憶に再び向き合い、急き立てる声を見破って存在しない十一階の確認を拒む。"
+              }
+            }
+          },
+          {
+            "chapter": "14",
+            "period": "被重現的宿舍",
+            "event": "房間重演失業與租約壓力；煒拒絕虛假的保證，回到異常電梯。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "被重现的宿舍",
+                "event": "房间重演失业与租约压力；炜拒绝虚假的保证，回到异常电梯。"
+              },
+              "en": {
+                "period": "The recreated dormitory",
+                "event": "A room replays his unemployment and lease pressure; Wei rejects false guarantees and returns to the anomalous elevator."
+              },
+              "ja": {
+                "period": "再現された寮",
+                "event": "部屋が失業と賃貸契約の重圧を再演する。ウェイは偽りの保証を拒絶し、異常なエレベーターへ戻る。"
+              }
+            }
+          },
+          {
+            "chapter": "15",
+            "period": "02:16／四樓走廊",
+            "event": "電梯打開，長走廊盡頭出現 4104 門牌。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "02:16／四楼走廊",
+                "event": "电梯打开，长走廊尽头出现 4104 门牌。"
+              },
+              "en": {
+                "period": "02:16 / Fourth-floor corridor",
+                "event": "The elevator opens, and the 4104 doorplate appears at the far end of the long corridor."
+              },
+              "ja": {
+                "period": "02:16／四階の廊下",
+                "event": "エレベーターが開き、長い廊下の突き当たりに4104のプレートが現れる。"
+              }
+            }
+          },
+          {
+            "chapter": "16",
+            "period": "進入 4104 後",
+            "event": "煒看見十處經整理的痕跡，第一階段的密閉與偽信仰標記開始重現。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "进入 4104 后",
+                "event": "炜看见十处经整理的痕迹，第一阶段的密闭与伪信仰标记开始重现。"
+              },
+              "en": {
+                "period": "After entering 4104",
+                "event": "Wei sees ten sets of cleared traces as the first stage's enclosure and false-faith markings begin to manifest again."
+              },
+              "ja": {
+                "period": "4104に入ったあと",
+                "event": "ウェイは整理された十箇所の痕跡を目にし、第一段階の密閉と偽りの信仰の印が再び現れ始める。"
+              }
+            }
+          },
+          {
+            "chapter": "17",
+            "period": "4104 的鏡面空間",
+            "event": "鏡面抹去面容、錄音失去求救聲；煒記錄痕跡，房間裡的影子轉向他。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "4104 的镜面空间",
+                "event": "镜面抹去面容、录音失去求救声；炜记录痕迹，房间里的影子转向他。"
+              },
+              "en": {
+                "period": "The mirrored space of 4104",
+                "event": "Mirrors erase his face and recordings lose their cries for help; Wei documents the traces as a shadow inside the room turns toward him."
+              },
+              "ja": {
+                "period": "4104の鏡面空間",
+                "event": "鏡面が顔を消し去り、録音から助けを呼ぶ声が失われる。ウェイが痕跡を記録するなか、室内の影が彼の方へ向き直る。"
+              }
+            }
+          },
+          {
+            "chapter": "18",
+            "period": "祭品痕跡逐步顯現",
+            "event": "封閉睡眠、家族遺物與倒放影像接連出現，煒承認眼前證據後被困在隔間。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "祭品痕迹逐步显现",
+                "event": "封闭睡眠、家族遗物与倒放影像接连出现，炜承认眼前证据后被困在隔间。"
+              },
+              "en": {
+                "period": "Sacrifice traces emerge step by step",
+                "event": "Sealed sleep, family relics, and reversed footage appear in succession; after acknowledging the evidence before him, Wei is trapped inside a partition."
+              },
+              "ja": {
+                "period": "徐々に現れる生贄の痕跡",
+                "event": "密閉された睡眠、家族の遺品、逆再生映像が次々と現れ、目の前の証拠を認めたウェイは仕切り部屋に閉じ込められる。"
+              }
+            }
+          },
+          {
+            "chapter": "19",
+            "period": "隔間與舊物",
+            "event": "煒拒絕取用不屬於自己的物件，也拒絕否認影像，找到管理員留下的熄燈警告。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "隔间与旧物",
+                "event": "炜拒绝取用不属于自己的物件，也拒绝否认影像，找到管理员留下的熄灯警告。"
+              },
+              "en": {
+                "period": "The partition and old belongings",
+                "event": "Wei refuses to take items that do not belong to him or deny the footage, finding the lights-out warning left by the former manager."
+              },
+              "ja": {
+                "period": "仕切り部屋と古い遺物",
+                "event": "ウェイは自分のものではない品を取ることも映像を否定することも拒み、管理人が残した消灯の警告を見つける。"
+              }
+            }
+          },
+          {
+            "chapter": "20",
+            "period": "整理紀錄與電源箱線索",
+            "event": "線索揭露管理方掩蓋十起死亡，並指向前任管理員與四樓電源箱路線。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "整理纪录与电源箱线索",
+                "event": "线索揭露管理方掩盖十起死亡，并指向前任管理员与四楼电源箱路线。"
+              },
+              "en": {
+                "period": "Clearing records and breaker-box clues",
+                "event": "Clues reveal management covered up ten deaths and point toward the former manager and the fourth-floor electrical box route."
+              },
+              "ja": {
+                "period": "整理記録と分電盤の手がかり",
+                "event": "手がかりは管理側が十件の死を隠蔽していた事実を暴き、前任の管理人と四階の分電盤ルートを指し示す。"
+              }
+            }
+          },
+          {
+            "chapter": "21",
+            "period": "四樓停電後",
+            "event": "煒切斷四樓電源，暫停高溫異常並抵達地下一樓；他知道停電不等於逃離。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "四楼停电后",
+                "event": "炜切断四楼电源，暂停高温异常并抵达地下一楼；他知道停电不等于逃离。"
+              },
+              "en": {
+                "period": "After cutting power to the fourth floor",
+                "event": "Wei shuts off power to the fourth floor, halting the heat anomaly and reaching Basement 1, aware that a blackout does not equal escape."
+              },
+              "ja": {
+                "period": "四階の停電後",
+                "event": "ウェイは四階の電源を遮断して高温の異常を止め、地下一階へ辿り着く。だが停電が脱出を意味しないことを彼は知っている。"
+              }
+            }
+          },
+          {
+            "chapter": "22",
+            "period": "由照片指引的返程",
+            "event": "煒依第一天拍下的樓層照片穿過四樓，拒絕惡魔提供的電梯捷徑，回到入口走廊。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "由照片指引的返程",
+                "event": "炜依第一天拍下的楼层照片穿过四楼，拒绝恶魔提供的电梯捷径，回到入口走廊。"
+              },
+              "en": {
+                "period": "The return guided by photos",
+                "event": "Following the floor photos taken on day one, Wei crosses the fourth floor, rejects the elevator shortcut offered by the demon, and returns to the entrance corridor."
+              },
+              "ja": {
+                "period": "写真に導かれる帰路",
+                "event": "ウェイは初日に撮ったフロア写真に従って四階を抜け、悪魔が差し出すエレベーターの近道を拒んで入口の廊下へ戻る。"
+              }
+            }
+          },
+          {
+            "chapter": "23",
+            "period": "大樓門外／雨中",
+            "event": "煒推門走進雨裡；身體感受像是到了外界，手機影像卻仍將他留在門內。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "大楼门外／雨中",
+                "event": "炜推门走进雨里；身体感受像是到了外界，手机影像却仍将他留在门内。"
+              },
+              "en": {
+                "period": "Outside the building / In the rain",
+                "event": "Wei pushes the door open and steps into the rain; his body feels as though he has reached the outside, yet his phone footage still leaves him inside the door."
+              },
+              "ja": {
+                "period": "ビルの外／雨の中",
+                "event": "ウェイは扉を押し開けて雨の中へ踏み出す。身体の感覚は外に出たようでありながら、スマホの映像はなお彼を扉の内側に留め置いていた。"
+              }
+            }
+          }
+        ],
+        "i18n": {
+          "zh-Hans": {
+            "about": "二十八岁的炜因受骗而急需工作，接下德安大楼的夜班警卫职缺。从电梯提示音、整理纪录和错位的楼层开始，他逐步拼出 4104 的异常与大楼试图掩盖的过去；结局保留他是否真正离开的可能。"
+          },
+          "en": {
+            "about": "After falling victim to a scam and falling behind on rent, twenty-eight-year-old Wei takes a night-shift security job at De'an Building. Starting from elevator chimes, routine clearing records, and misaligned floors, he gradually uncovers the anomaly of Room 4104 and the past the building tries to conceal—with an ending that leaves open whether he truly escaped."
+          },
+          "ja": {
+            "about": "詐欺に遭って仕事が切実になった二十八歳のウェイは、徳安ビルの夜勤警備員の職を引き受ける。エレベーターの到着音や整理記録、食い違う階層から始まり、彼は次第に4104号室の異変とビルが隠蔽しようとしてきた過去を繋ぎ合わせていく。結末は彼が本当に脱出できたのかどうか、その可能性を残したまま幕を閉じる。"
+          }
+        }
       },
       "chapters": [
         {
           "number": "1",
           "title": "新工作",
-          "source": "../novels/room-4104/chapters/drafts/01.md"
+          "source": "../novels/room-4104/chapters/drafts/01.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "新工作",
+              "source": "../novels/room-4104/chapters/zh-Hans/01.md"
+            },
+            "en": {
+              "title": "New Job",
+              "source": "../novels/room-4104/chapters/en/01.md"
+            },
+            "ja": {
+              "title": "新しい仕事",
+              "source": "../novels/room-4104/chapters/ja/01.md"
+            }
+          }
         },
         {
           "number": "2",
           "title": "迷失",
-          "source": "../novels/room-4104/chapters/drafts/02.md"
+          "source": "../novels/room-4104/chapters/drafts/02.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "迷失",
+              "source": "../novels/room-4104/chapters/zh-Hans/02.md"
+            },
+            "en": {
+              "title": "Lost",
+              "source": "../novels/room-4104/chapters/en/02.md"
+            },
+            "ja": {
+              "title": "迷い",
+              "source": "../novels/room-4104/chapters/ja/02.md"
+            }
+          }
         },
         {
           "number": "3",
           "title": "夜、壓力",
-          "source": "../novels/room-4104/chapters/drafts/03.md"
+          "source": "../novels/room-4104/chapters/drafts/03.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "夜、压力",
+              "source": "../novels/room-4104/chapters/zh-Hans/03.md"
+            },
+            "en": {
+              "title": "Night, Pressure",
+              "source": "../novels/room-4104/chapters/en/03.md"
+            },
+            "ja": {
+              "title": "夜、圧力",
+              "source": "../novels/room-4104/chapters/ja/03.md"
+            }
+          }
         },
         {
           "number": "4",
           "title": "第三夜",
-          "source": "../novels/room-4104/chapters/drafts/04.md"
+          "source": "../novels/room-4104/chapters/drafts/04.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第三夜",
+              "source": "../novels/room-4104/chapters/zh-Hans/04.md"
+            },
+            "en": {
+              "title": "The Third Night",
+              "source": "../novels/room-4104/chapters/en/04.md"
+            },
+            "ja": {
+              "title": "第三夜",
+              "source": "../novels/room-4104/chapters/ja/04.md"
+            }
+          }
         },
         {
           "number": "5",
           "title": "4101 套房",
-          "source": "../novels/room-4104/chapters/drafts/05.md"
+          "source": "../novels/room-4104/chapters/drafts/05.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "4101 套房",
+              "source": "../novels/room-4104/chapters/zh-Hans/05.md"
+            },
+            "en": {
+              "title": "Room 4101",
+              "source": "../novels/room-4104/chapters/en/05.md"
+            },
+            "ja": {
+              "title": "4101号室",
+              "source": "../novels/room-4104/chapters/ja/05.md"
+            }
+          }
         },
         {
           "number": "5-1",
           "title": "鑰匙",
-          "source": "../novels/room-4104/chapters/drafts/05-1.md"
+          "source": "../novels/room-4104/chapters/drafts/05-1.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "钥匙",
+              "source": "../novels/room-4104/chapters/zh-Hans/05-1.md"
+            },
+            "en": {
+              "title": "The Key",
+              "source": "../novels/room-4104/chapters/en/05-1.md"
+            },
+            "ja": {
+              "title": "鍵",
+              "source": "../novels/room-4104/chapters/ja/05-1.md"
+            }
+          }
         },
         {
           "number": "5-2",
           "title": "門後",
-          "source": "../novels/room-4104/chapters/drafts/05-2.md"
+          "source": "../novels/room-4104/chapters/drafts/05-2.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "门后",
+              "source": "../novels/room-4104/chapters/zh-Hans/05-2.md"
+            },
+            "en": {
+              "title": "Behind the Door",
+              "source": "../novels/room-4104/chapters/en/05-2.md"
+            },
+            "ja": {
+              "title": "扉の向こう",
+              "source": "../novels/room-4104/chapters/ja/05-2.md"
+            }
+          }
         },
         {
           "number": "6",
           "title": "無門之牆",
-          "source": "../novels/room-4104/chapters/drafts/06.md"
+          "source": "../novels/room-4104/chapters/drafts/06.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "无门之墙",
+              "source": "../novels/room-4104/chapters/zh-Hans/06.md"
+            },
+            "en": {
+              "title": "The Doorless Wall",
+              "source": "../novels/room-4104/chapters/en/06.md"
+            },
+            "ja": {
+              "title": "扉のない壁",
+              "source": "../novels/room-4104/chapters/ja/06.md"
+            }
+          }
         },
         {
           "number": "7",
           "title": "下行",
-          "source": "../novels/room-4104/chapters/drafts/07.md"
+          "source": "../novels/room-4104/chapters/drafts/07.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "下行",
+              "source": "../novels/room-4104/chapters/zh-Hans/07.md"
+            },
+            "en": {
+              "title": "Descent",
+              "source": "../novels/room-4104/chapters/en/07.md"
+            },
+            "ja": {
+              "title": "下行",
+              "source": "../novels/room-4104/chapters/ja/07.md"
+            }
+          }
         },
         {
           "number": "8",
           "title": "玻璃另一側",
-          "source": "../novels/room-4104/chapters/drafts/08.md"
+          "source": "../novels/room-4104/chapters/drafts/08.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "玻璃另一侧",
+              "source": "../novels/room-4104/chapters/zh-Hans/08.md"
+            },
+            "en": {
+              "title": "The Other Side of the Glass",
+              "source": "../novels/room-4104/chapters/en/08.md"
+            },
+            "ja": {
+              "title": "ガラスの向こう側",
+              "source": "../novels/room-4104/chapters/ja/08.md"
+            }
+          }
         },
         {
           "number": "9",
           "title": "門牌剩下的數字",
-          "source": "../novels/room-4104/chapters/drafts/09.md"
+          "source": "../novels/room-4104/chapters/drafts/09.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "门牌剩下的数字",
+              "source": "../novels/room-4104/chapters/zh-Hans/09.md"
+            },
+            "en": {
+              "title": "The Remaining Numbers on the Doorplate",
+              "source": "../novels/room-4104/chapters/en/09.md"
+            },
+            "ja": {
+              "title": "プレートに残った数字",
+              "source": "../novels/room-4104/chapters/ja/09.md"
+            }
+          }
         },
         {
           "number": "10",
           "title": "沒有樓層的電梯",
-          "source": "../novels/room-4104/chapters/drafts/10.md"
+          "source": "../novels/room-4104/chapters/drafts/10.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "没有楼层的电梯",
+              "source": "../novels/room-4104/chapters/zh-Hans/10.md"
+            },
+            "en": {
+              "title": "The Floorless Elevator",
+              "source": "../novels/room-4104/chapters/en/10.md"
+            },
+            "ja": {
+              "title": "階のないエレベーター",
+              "source": "../novels/room-4104/chapters/ja/10.md"
+            }
+          }
         },
         {
           "number": "11",
           "title": "值班簿上的名字",
-          "source": "../novels/room-4104/chapters/drafts/11.md"
+          "source": "../novels/room-4104/chapters/drafts/11.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "值班簿上的名字",
+              "source": "../novels/room-4104/chapters/zh-Hans/11.md"
+            },
+            "en": {
+              "title": "The Name in the Duty Log",
+              "source": "../novels/room-4104/chapters/en/11.md"
+            },
+            "ja": {
+              "title": "当直日誌の名前",
+              "source": "../novels/room-4104/chapters/ja/11.md"
+            }
+          }
         },
         {
           "number": "12",
           "title": "雨裡的影子",
-          "source": "../novels/room-4104/chapters/drafts/12.md"
+          "source": "../novels/room-4104/chapters/drafts/12.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "雨里的影子",
+              "source": "../novels/room-4104/chapters/zh-Hans/12.md"
+            },
+            "en": {
+              "title": "Shadows in the Rain",
+              "source": "../novels/room-4104/chapters/en/12.md"
+            },
+            "ja": {
+              "title": "雨の中の影",
+              "source": "../novels/room-4104/chapters/ja/12.md"
+            }
+          }
         },
         {
           "number": "13",
           "title": "補繳",
-          "source": "../novels/room-4104/chapters/drafts/13.md"
+          "source": "../novels/room-4104/chapters/drafts/13.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "补缴",
+              "source": "../novels/room-4104/chapters/zh-Hans/13.md"
+            },
+            "en": {
+              "title": "Additional Payment",
+              "source": "../novels/room-4104/chapters/en/13.md"
+            },
+            "ja": {
+              "title": "追加支払い",
+              "source": "../novels/room-4104/chapters/ja/13.md"
+            }
+          }
         },
         {
           "number": "14",
           "title": "床沿的通知",
-          "source": "../novels/room-4104/chapters/drafts/14.md"
+          "source": "../novels/room-4104/chapters/drafts/14.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "床沿的通知",
+              "source": "../novels/room-4104/chapters/zh-Hans/14.md"
+            },
+            "en": {
+              "title": "The Notification at the Bedside",
+              "source": "../novels/room-4104/chapters/en/14.md"
+            },
+            "ja": {
+              "title": "ベッドの縁の通知",
+              "source": "../novels/room-4104/chapters/ja/14.md"
+            }
+          }
         },
         {
           "number": "15",
           "title": "下一班",
-          "source": "../novels/room-4104/chapters/drafts/15.md"
+          "source": "../novels/room-4104/chapters/drafts/15.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "下一班",
+              "source": "../novels/room-4104/chapters/zh-Hans/15.md"
+            },
+            "en": {
+              "title": "The Next One",
+              "source": "../novels/room-4104/chapters/en/15.md"
+            },
+            "ja": {
+              "title": "次の便",
+              "source": "../novels/room-4104/chapters/ja/15.md"
+            }
+          }
         },
         {
           "number": "16",
           "title": "門裡",
-          "source": "../novels/room-4104/chapters/drafts/16.md"
+          "source": "../novels/room-4104/chapters/drafts/16.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "门里",
+              "source": "../novels/room-4104/chapters/zh-Hans/16.md"
+            },
+            "en": {
+              "title": "Inside the Door",
+              "source": "../novels/room-4104/chapters/en/16.md"
+            },
+            "ja": {
+              "title": "扉の中",
+              "source": "../novels/room-4104/chapters/ja/16.md"
+            }
+          }
         },
         {
           "number": "17",
           "title": "看不見的臉",
-          "source": "../novels/room-4104/chapters/drafts/17.md"
+          "source": "../novels/room-4104/chapters/drafts/17.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "看不见的脸",
+              "source": "../novels/room-4104/chapters/zh-Hans/17.md"
+            },
+            "en": {
+              "title": "The Unseen Face",
+              "source": "../novels/room-4104/chapters/en/17.md"
+            },
+            "ja": {
+              "title": "見えない顔",
+              "source": "../novels/room-4104/chapters/ja/17.md"
+            }
+          }
         },
         {
           "number": "18",
           "title": "鬧鐘",
-          "source": "../novels/room-4104/chapters/drafts/18.md"
+          "source": "../novels/room-4104/chapters/drafts/18.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "闹钟",
+              "source": "../novels/room-4104/chapters/zh-Hans/18.md"
+            },
+            "en": {
+              "title": "The Alarm Clock",
+              "source": "../novels/room-4104/chapters/en/18.md"
+            },
+            "ja": {
+              "title": "目覚まし時計",
+              "source": "../novels/room-4104/chapters/ja/18.md"
+            }
+          }
         },
         {
           "number": "19",
           "title": "不屬於他的東西",
-          "source": "../novels/room-4104/chapters/drafts/19.md"
+          "source": "../novels/room-4104/chapters/drafts/19.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "不属于他的东西",
+              "source": "../novels/room-4104/chapters/zh-Hans/19.md"
+            },
+            "en": {
+              "title": "What Wasn't His",
+              "source": "../novels/room-4104/chapters/en/19.md"
+            },
+            "ja": {
+              "title": "彼のものではないもの",
+              "source": "../novels/room-4104/chapters/ja/19.md"
+            }
+          }
         },
         {
           "number": "20",
           "title": "整理的人",
-          "source": "../novels/room-4104/chapters/drafts/20.md"
+          "source": "../novels/room-4104/chapters/drafts/20.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "整理的人",
+              "source": "../novels/room-4104/chapters/zh-Hans/20.md"
+            },
+            "en": {
+              "title": "The Cleaner",
+              "source": "../novels/room-4104/chapters/en/20.md"
+            },
+            "ja": {
+              "title": "整理する者",
+              "source": "../novels/room-4104/chapters/ja/20.md"
+            }
+          }
         },
         {
           "number": "21",
           "title": "熄燈",
-          "source": "../novels/room-4104/chapters/drafts/21.md"
+          "source": "../novels/room-4104/chapters/drafts/21.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "熄灯",
+              "source": "../novels/room-4104/chapters/zh-Hans/21.md"
+            },
+            "en": {
+              "title": "Lights Out",
+              "source": "../novels/room-4104/chapters/en/21.md"
+            },
+            "ja": {
+              "title": "消灯",
+              "source": "../novels/room-4104/chapters/ja/21.md"
+            }
+          }
         },
         {
           "number": "22",
           "title": "照片上的路",
-          "source": "../novels/room-4104/chapters/drafts/22.md"
+          "source": "../novels/room-4104/chapters/drafts/22.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "照片上的路",
+              "source": "../novels/room-4104/chapters/zh-Hans/22.md"
+            },
+            "en": {
+              "title": "The Path in the Photo",
+              "source": "../novels/room-4104/chapters/en/22.md"
+            },
+            "ja": {
+              "title": "写真の中の道",
+              "source": "../novels/room-4104/chapters/ja/22.md"
+            }
+          }
         },
         {
           "number": "23",
           "title": "大樓外",
-          "source": "../novels/room-4104/chapters/drafts/23.md"
+          "source": "../novels/room-4104/chapters/drafts/23.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "大楼外",
+              "source": "../novels/room-4104/chapters/zh-Hans/23.md"
+            },
+            "en": {
+              "title": "Outside the Building",
+              "source": "../novels/room-4104/chapters/en/23.md"
+            },
+            "ja": {
+              "title": "ビルの外",
+              "source": "../novels/room-4104/chapters/ja/23.md"
+            }
+          }
         }
-      ]
+      ],
+      "i18n": {
+        "zh-Hans": {
+          "title": "4104套房",
+          "genre": "心理超自然恐怖",
+          "description": "夜班警卫炜被困在德安大楼错位的电梯与四楼走廊中，必须从每月整理留下的痕迹找出离开的方法。"
+        },
+        "en": {
+          "title": "Room 4104",
+          "genre": "Psychological Supernatural Horror",
+          "description": "Trapped inside De'an Building's shifting elevator and fourth-floor corridor, night guard Wei must piece together a way out from traces left behind by monthly clearings."
+        },
+        "ja": {
+          "title": "4104号室",
+          "genre": "心理・超常ホラー",
+          "description": "徳安ビルの狂ったエレベーターと四階廊下に閉じ込められた夜勤警備員ウェイは、毎月の整理作業が残した痕跡から脱出の道を探り出さなければならない。"
+        }
+      }
     },
     {
       "slug": "midnight-knock",
@@ -269,122 +1348,706 @@
             "name": "陳雨",
             "role": "主角",
             "avatar": "images/characters/midnight-knock-chenyu.jpg",
-            "description": "剛搬進新公寓的年輕女子。她試著用理性解釋怪事，最後選擇正面回應那個一直等待的孩子。"
+            "description": "剛搬進新公寓的年輕女子。她試著用理性解釋怪事，最後選擇正面回應那個一直等待的孩子。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "陈雨",
+                "role": "主角",
+                "description": "刚搬进新公寓的年轻女子。她试着用理性解释怪事，最后选择正面回应那个一直等待的孩子。"
+              },
+              "en": {
+                "name": "Chen Yu",
+                "role": "Protagonist",
+                "avatar": "images/characters/midnight-knock-chenyu.jpg",
+                "description": "A young woman who just moved into a new apartment. Though she tries to explain the strange occurrences rationally, she ultimately chooses to answer the child who has been waiting all along."
+              },
+              "ja": {
+                "name": "陳雨",
+                "role": "主人公",
+                "avatar": "images/characters/midnight-knock-chenyu.jpg",
+                "description": "新しいマンションに越してきたばかりの若い女性。怪異を理性で説明しようと試みるが、最後は待ち続けていた子どもに正面から応えることを選ぶ。"
+              }
+            }
           },
           {
             "name": "媽媽",
             "role": "陳雨的母親",
             "avatar": "images/characters/midnight-knock-mom.jpg",
-            "description": "住在外縣市。她與消失的房間有一段不願回想的過去，也一直保護著女兒。"
+            "description": "住在外縣市。她與消失的房間有一段不願回想的過去，也一直保護著女兒。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "妈妈",
+                "role": "陈雨的母亲",
+                "description": "住在外县市。她与消失的房间有一段不愿回想的过去，也一直保护着女儿。"
+              },
+              "en": {
+                "name": "Mom",
+                "role": "Chen Yu's mother",
+                "avatar": "images/characters/midnight-knock-mom.jpg",
+                "description": "Lives in another county. She shares a past she cannot bear to recall with the vanished room, yet has always tried to protect her daughter."
+              },
+              "ja": {
+                "name": "お母さん",
+                "role": "陳雨の母親",
+                "avatar": "images/characters/midnight-knock-mom.jpg",
+                "description": "別の県市に暮らしている。消えた部屋との思い出したくない過去を抱えながらも、ずっと娘を守り続けてきた。"
+              }
+            }
           },
           {
             "name": "小安",
             "role": "房間裡的孩子",
             "avatar": "images/characters/midnight-knock-xiaoan.jpg",
-            "description": "留在 03 號房的靈異存在。她以敲門和電話尋找家人，真正想要的是有人記得她。"
+            "description": "留在 03 號房的靈異存在。她以敲門和電話尋找家人，真正想要的是有人記得她。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "小安",
+                "role": "房间里的孩子",
+                "description": "留在 03 号房的灵异存在。她以敲门和电话寻找家人，真正想要的是有人记得她。"
+              },
+              "en": {
+                "name": "Xiao An",
+                "role": "The child in the room",
+                "avatar": "images/characters/midnight-knock-xiaoan.jpg",
+                "description": "The supernatural presence lingering in Room 03. She reaches out for her family through knocking and phone calls, wanting most of all for someone to remember her."
+              },
+              "ja": {
+                "name": "小安",
+                "role": "部屋の中の子ども",
+                "avatar": "images/characters/midnight-knock-xiaoan.jpg",
+                "description": "03号室に留まり続ける怪異の存在。ノックや電話で家族を探しているが、本当に望んでいるのは誰かに自分を覚えていてほしいということだった。"
+              }
+            }
           },
           {
             "name": "老周",
             "role": "前管理員",
             "avatar": "images/characters/midnight-knock-laozhou.jpg",
-            "description": "知道舊房客失聯的管理員。他的身分與出現時間，直到最後才顯出異樣。"
+            "description": "知道舊房客失聯的管理員。他的身分與出現時間，直到最後才顯出異樣。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "老周",
+                "role": "前管理员",
+                "description": "知道旧房客失联的管理员。他的身分与出现时间，直到最后才显出异样。"
+              },
+              "en": {
+                "name": "Old Zhou",
+                "role": "Former building manager",
+                "avatar": "images/characters/midnight-knock-laozhou.jpg",
+                "description": "The caretaker who knows about the former tenant's disappearance. His true nature and the timing of his appearances reveal their uncanny truth only at the end."
+              },
+              "ja": {
+                "name": "老周",
+                "role": "元管理人",
+                "avatar": "images/characters/midnight-knock-laozhou.jpg",
+                "description": "昔の入居者が連絡を絶った経緯を知る管理人。彼の正体と現れるタイミングの異様さは、最後になってようやく明らかになる。"
+              }
+            }
           }
         ],
         "timeline": [
-          { "chapter": 1, "period": "搬入首夜至第三夜", "event": "門外傳來母親的聲音，敲門聲最後從衣櫃裡響起。" },
-          { "chapter": 2, "period": "第三夜稍後", "event": "老周陪陳雨回房，手機與衣櫃出現新的異狀。" },
-          { "chapter": 3, "period": "同一個夜晚", "event": "陳雨遇見自己的影子，逃出公寓並與母親離開。" },
-          { "chapter": 4, "period": "幾天後", "event": "一通來自已停用號碼的來電，讓陳雨和母親重查舊事。" },
-          { "chapter": 5, "period": "白天", "event": "大樓檔案揭露消失的 03 號房與林姓房客。" },
-          { "chapter": 6, "period": "同日", "event": "舊房客的敲門習慣，竟與陳雨童年的暗號相同。" },
-          { "chapter": 7, "period": "返家途中", "event": "母親提起夭折的孩子與反覆出現的夢。" },
-          { "chapter": 8, "period": "當晚", "event": "母女在車裡收到訊息，決定回去把話說清楚。" },
-          { "chapter": 9, "period": "隔日黃昏", "event": "電梯帶她們前往不存在的 03 號房。" },
-          { "chapter": 10, "period": "黃昏之後", "event": "房間裡浮現母女舊照，無電的電話自行響起。" },
-          { "chapter": 11, "period": "同一夜", "event": "母女見到等待多年的孩子，孩子請她們留下。" },
-          { "chapter": 12, "period": "深夜", "event": "陳雨敲門回應孩子，母女趁走廊恢復原樣時離開。" },
-          { "chapter": 13, "period": "天亮", "event": "老周已退休多年的真相浮現，母女交出舊檔案。" },
-          { "chapter": 14, "period": "幾個月後", "event": "陳雨和母親搬進新家，開始談起那個孩子。" },
-          { "chapter": 15, "period": "新家的一夜", "event": "抽屜裡傳來敲聲，母女聽見熟悉的回應。" }
-        ]
+          {
+            "chapter": 1,
+            "period": "搬入首夜至第三夜",
+            "event": "門外傳來母親的聲音，敲門聲最後從衣櫃裡響起。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "搬入首夜至第三夜",
+                "event": "门外传来母亲的声音，敲门声最后从衣柜里响起。"
+              },
+              "en": {
+                "period": "First to third night after moving in",
+                "event": "Her mother's voice calls from outside the door, and the knocking eventually sounds from inside the wardrobe."
+              },
+              "ja": {
+                "period": "引っ越し初日から三日目の夜",
+                "event": "ドアの外から母の声が聞こえ、やがてノックの音はクローゼットの中から響くようになる。"
+              }
+            }
+          },
+          {
+            "chapter": 2,
+            "period": "第三夜稍後",
+            "event": "老周陪陳雨回房，手機與衣櫃出現新的異狀。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "第三夜稍后",
+                "event": "老周陪陈雨回房，手机与衣柜出现新的异状。"
+              },
+              "en": {
+                "period": "Later on the third night",
+                "event": "Old Zhou walks Chen Yu back to her apartment, where new anomalies appear in her phone and wardrobe."
+              },
+              "ja": {
+                "period": "三日目の夜、その少し後",
+                "event": "老周が陳雨に付き添って部屋へ戻り、スマホとクローゼットに新たな異変が現れる。"
+              }
+            }
+          },
+          {
+            "chapter": 3,
+            "period": "同一個夜晚",
+            "event": "陳雨遇見自己的影子，逃出公寓並與母親離開。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "同一个夜晚",
+                "event": "陈雨遇见自己的影子，逃出公寓并与母亲离开。"
+              },
+              "en": {
+                "period": "The same night",
+                "event": "Chen Yu encounters her own double, escapes the building, and leaves with her mother."
+              },
+              "ja": {
+                "period": "同じ夜",
+                "event": "陳雨はもう一人の自分に出会い、マンションを飛び出して母とともに立ち去る。"
+              }
+            }
+          },
+          {
+            "chapter": 4,
+            "period": "幾天後",
+            "event": "一通來自已停用號碼的來電，讓陳雨和母親重查舊事。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "几天后",
+                "event": "一通来自已停用号码的来电，让陈雨和母亲重查旧事。"
+              },
+              "en": {
+                "period": "A few days later",
+                "event": "A call from a disconnected number prompts Chen Yu and her mother to re-examine the past."
+              },
+              "ja": {
+                "period": "数日後",
+                "event": "解約済みの番号からの着信をきっかけに、陳雨と母は過去の出来事を調べ直す。"
+              }
+            }
+          },
+          {
+            "chapter": 5,
+            "period": "白天",
+            "event": "大樓檔案揭露消失的 03 號房與林姓房客。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "白天",
+                "event": "大楼档案揭露消失的 03 号房与林姓房客。"
+              },
+              "en": {
+                "period": "Daytime",
+                "event": "Building archives reveal the vanished Room 03 and a former tenant surnamed Lin."
+              },
+              "ja": {
+                "period": "昼間",
+                "event": "建物の記録から、消えた03号室と林姓の入居者の存在が明らかになる。"
+              }
+            }
+          },
+          {
+            "chapter": 6,
+            "period": "同日",
+            "event": "舊房客的敲門習慣，竟與陳雨童年的暗號相同。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "同日",
+                "event": "旧房客的敲门习惯，竟与陈雨童年的暗号相同。"
+              },
+              "en": {
+                "period": "The same day",
+                "event": "The former tenant's knocking habit turns out to match Chen Yu's childhood signal."
+              },
+              "ja": {
+                "period": "同日",
+                "event": "昔の入居者のノックの習慣が、陳雨の幼少期の合図と同じだったことが判明する。"
+              }
+            }
+          },
+          {
+            "chapter": 7,
+            "period": "返家途中",
+            "event": "母親提起夭折的孩子與反覆出現的夢。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "返家途中",
+                "event": "母亲提起夭折的孩子与反复出现的梦。"
+              },
+              "en": {
+                "period": "On the way home",
+                "event": "Her mother speaks of a baby girl who died young and a recurring dream."
+              },
+              "ja": {
+                "period": "帰宅途中",
+                "event": "母が幼くして亡くなった赤ん坊と、繰り返し見る夢について打ち明ける。"
+              }
+            }
+          },
+          {
+            "chapter": 8,
+            "period": "當晚",
+            "event": "母女在車裡收到訊息，決定回去把話說清楚。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "当晚",
+                "event": "母女在车里收到讯息，决定回去把话说清楚。"
+              },
+              "en": {
+                "period": "That evening",
+                "event": "Mother and daughter receive a message in the car and decide to go back and settle everything."
+              },
+              "ja": {
+                "period": "その夜",
+                "event": "母娘は車内でメッセージを受け取り、戻って言葉で伝えようと決意する。"
+              }
+            }
+          },
+          {
+            "chapter": 9,
+            "period": "隔日黃昏",
+            "event": "電梯帶她們前往不存在的 03 號房。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "隔日黄昏",
+                "event": "电梯带她们前往不存在的 03 号房。"
+              },
+              "en": {
+                "period": "Dusk the next day",
+                "event": "The elevator takes them to the nonexistent Room 03."
+              },
+              "ja": {
+                "period": "翌日の黄昏時",
+                "event": "エレベーターが二人を存在しないはずの03号室へと運ぶ。"
+              }
+            }
+          },
+          {
+            "chapter": 10,
+            "period": "黃昏之後",
+            "event": "房間裡浮現母女舊照，無電的電話自行響起。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "黄昏之后",
+                "event": "房间里浮现母女旧照，无电的电话自行响起。"
+              },
+              "en": {
+                "period": "After dusk",
+                "event": "Old photos of mother and daughter surface inside the room, and an unplugged telephone rings on its own."
+              },
+              "ja": {
+                "period": "黄昏のあと",
+                "event": "部屋の中で母娘の古い写真が浮かび上がり、電源のない電話がひとりでに鳴り出す。"
+              }
+            }
+          },
+          {
+            "chapter": 11,
+            "period": "同一夜",
+            "event": "母女見到等待多年的孩子，孩子請她們留下。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "同一夜",
+                "event": "母女见到等待多年的孩子，孩子请她们留下。"
+              },
+              "en": {
+                "period": "That same night",
+                "event": "Mother and daughter meet the child who has waited for years, and she asks them to stay."
+              },
+              "ja": {
+                "period": "同じ夜",
+                "event": "母娘は何年も待ち続けていた子どもと対面し、ここに残ってほしいと頼まれる。"
+              }
+            }
+          },
+          {
+            "chapter": 12,
+            "period": "深夜",
+            "event": "陳雨敲門回應孩子，母女趁走廊恢復原樣時離開。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "深夜",
+                "event": "陈雨敲门回应孩子，母女趁走廊恢复原样时离开。"
+              },
+              "en": {
+                "period": "Late at night",
+                "event": "Chen Yu knocks to answer the child, and mother and daughter leave as the corridor returns to normal."
+              },
+              "ja": {
+                "period": "深夜",
+                "event": "陳雨がノックで子どもに応え、母娘は廊下が元の姿に戻った隙に立ち去る。"
+              }
+            }
+          },
+          {
+            "chapter": 13,
+            "period": "天亮",
+            "event": "老周已退休多年的真相浮現，母女交出舊檔案。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "天亮",
+                "event": "老周已退休多年的真相浮现，母女交出旧档案。"
+              },
+              "en": {
+                "period": "Daybreak",
+                "event": "The truth that Old Zhou retired years ago comes to light, and mother and daughter turn over the old files."
+              },
+              "ja": {
+                "period": "夜明け",
+                "event": "老周が何年も前に退職していた事実が浮かび上がり、母娘は古い資料を警察へ託す。"
+              }
+            }
+          },
+          {
+            "chapter": 14,
+            "period": "幾個月後",
+            "event": "陳雨和母親搬進新家，開始談起那個孩子。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "几个月后",
+                "event": "陈雨和母亲搬进新家，开始谈起那个孩子。"
+              },
+              "en": {
+                "period": "A few months later",
+                "event": "Chen Yu and her mother move into a new home and begin speaking openly about that child."
+              },
+              "ja": {
+                "period": "数ヶ月後",
+                "event": "陳雨と母は新しい家へ引っ越し、あの子のことを言葉に出して語るようになる。"
+              }
+            }
+          },
+          {
+            "chapter": 15,
+            "period": "新家的一夜",
+            "event": "抽屜裡傳來敲聲，母女聽見熟悉的回應。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "新家的一夜",
+                "event": "抽屉里传来敲声，母女听见熟悉的回应。"
+              },
+              "en": {
+                "period": "One night in the new home",
+                "event": "Knocking sounds from inside the drawer, and mother and daughter hear a familiar reply."
+              },
+              "ja": {
+                "period": "新しい家でのある夜",
+                "event": "引き出しの中からノックの音が聞こえ、母娘は聞き慣れた返事を耳にする。"
+              }
+            }
+          }
+        ],
+        "i18n": {
+          "zh-Hans": {
+            "about": "陈雨搬进一间空了多年的公寓后，夜里总有人敲门。当声音从门外转到衣柜里，她和母亲开始追查消失的 03 号房，以及一名被遗忘的孩子。"
+          },
+          "en": {
+            "about": "After Chen Yu moves into an apartment that sat empty for years, someone keeps knocking at night. When the sound shifts from outside her front door to inside her wardrobe, she and her mother begin investigating the vanished Room 03—and a child who was forgotten."
+          },
+          "ja": {
+            "about": "何年も空き部屋だったマンションに引っ越した陳雨のもとへ、夜ごと何者かがノックをしに来る。その音が玄関の外からクローゼットの中へと移ったとき、彼女と母は消えた03号室と、忘れられたひとりの子どもを追い始める。"
+          }
+        }
       },
       "chapters": [
         {
           "number": 1,
           "title": "第一章　午夜的第三聲敲門",
-          "source": "../novels/midnight-knock/chapters/drafts/01.md"
+          "source": "../novels/midnight-knock/chapters/drafts/01.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第一章　午夜的第三声敲门",
+              "source": "../novels/midnight-knock/chapters/zh-Hans/01.md"
+            },
+            "en": {
+              "title": "Chapter 1: The Third Knock at Midnight",
+              "source": "../novels/midnight-knock/chapters/en/01.md"
+            },
+            "ja": {
+              "title": "第一章　真夜中の三度目のノック",
+              "source": "../novels/midnight-knock/chapters/ja/01.md"
+            }
+          }
         },
         {
           "number": 2,
           "title": "第二章　門內的人",
-          "source": "../novels/midnight-knock/chapters/drafts/02.md"
+          "source": "../novels/midnight-knock/chapters/drafts/02.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第二章　门内的人",
+              "source": "../novels/midnight-knock/chapters/zh-Hans/02.md"
+            },
+            "en": {
+              "title": "Chapter 2: Someone Behind the Door",
+              "source": "../novels/midnight-knock/chapters/en/02.md"
+            },
+            "ja": {
+              "title": "第二章　扉の中の人",
+              "source": "../novels/midnight-knock/chapters/ja/02.md"
+            }
+          }
         },
         {
           "number": 3,
           "title": "第三章　第三聲",
-          "source": "../novels/midnight-knock/chapters/drafts/03.md"
+          "source": "../novels/midnight-knock/chapters/drafts/03.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第三章　第三声",
+              "source": "../novels/midnight-knock/chapters/zh-Hans/03.md"
+            },
+            "en": {
+              "title": "Chapter 3: The Third Knock",
+              "source": "../novels/midnight-knock/chapters/en/03.md"
+            },
+            "ja": {
+              "title": "第三章　三度目の音",
+              "source": "../novels/midnight-knock/chapters/ja/03.md"
+            }
+          }
         },
         {
           "number": 4,
           "title": "第四章　關機的手機",
-          "source": "../novels/midnight-knock/chapters/drafts/04.md"
+          "source": "../novels/midnight-knock/chapters/drafts/04.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第四章　关机的手机",
+              "source": "../novels/midnight-knock/chapters/zh-Hans/04.md"
+            },
+            "en": {
+              "title": "Chapter 4: The Powered-Off Phone",
+              "source": "../novels/midnight-knock/chapters/en/04.md"
+            },
+            "ja": {
+              "title": "第四章　電源を切ったスマホ",
+              "source": "../novels/midnight-knock/chapters/ja/04.md"
+            }
+          }
         },
         {
           "number": 5,
           "title": "第五章　舊房客",
-          "source": "../novels/midnight-knock/chapters/drafts/05.md"
+          "source": "../novels/midnight-knock/chapters/drafts/05.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第五章　旧房客",
+              "source": "../novels/midnight-knock/chapters/zh-Hans/05.md"
+            },
+            "en": {
+              "title": "Chapter 5: The Former Tenant",
+              "source": "../novels/midnight-knock/chapters/en/05.md"
+            },
+            "ja": {
+              "title": "第五章　昔の入居者",
+              "source": "../novels/midnight-knock/chapters/ja/05.md"
+            }
+          }
         },
         {
           "number": 6,
           "title": "第六章　不認識的女兒",
-          "source": "../novels/midnight-knock/chapters/drafts/06.md"
+          "source": "../novels/midnight-knock/chapters/drafts/06.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第六章　不认识的女儿",
+              "source": "../novels/midnight-knock/chapters/zh-Hans/06.md"
+            },
+            "en": {
+              "title": "Chapter 6: The Daughter She Didn't Know",
+              "source": "../novels/midnight-knock/chapters/en/06.md"
+            },
+            "ja": {
+              "title": "第六章　見知らぬ娘",
+              "source": "../novels/midnight-knock/chapters/ja/06.md"
+            }
+          }
         },
         {
           "number": 7,
           "title": "第七章　母親的記憶",
-          "source": "../novels/midnight-knock/chapters/drafts/07.md"
+          "source": "../novels/midnight-knock/chapters/drafts/07.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第七章　母亲的记忆",
+              "source": "../novels/midnight-knock/chapters/zh-Hans/07.md"
+            },
+            "en": {
+              "title": "Chapter 7: A Mother's Memory",
+              "source": "../novels/midnight-knock/chapters/en/07.md"
+            },
+            "ja": {
+              "title": "第七章　母の記憶",
+              "source": "../novels/midnight-knock/chapters/ja/07.md"
+            }
+          }
         },
         {
           "number": 8,
           "title": "第八章　後座",
-          "source": "../novels/midnight-knock/chapters/drafts/08.md"
+          "source": "../novels/midnight-knock/chapters/drafts/08.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第八章　后座",
+              "source": "../novels/midnight-knock/chapters/zh-Hans/08.md"
+            },
+            "en": {
+              "title": "Chapter 8: The Back Seat",
+              "source": "../novels/midnight-knock/chapters/en/08.md"
+            },
+            "ja": {
+              "title": "第八章　後部座席",
+              "source": "../novels/midnight-knock/chapters/ja/08.md"
+            }
+          }
         },
         {
           "number": 9,
           "title": "第九章　房號零三",
-          "source": "../novels/midnight-knock/chapters/drafts/09.md"
+          "source": "../novels/midnight-knock/chapters/drafts/09.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第九章　房号零三",
+              "source": "../novels/midnight-knock/chapters/zh-Hans/09.md"
+            },
+            "en": {
+              "title": "Chapter 9: Room 03",
+              "source": "../novels/midnight-knock/chapters/en/09.md"
+            },
+            "ja": {
+              "title": "第九章　03号室",
+              "source": "../novels/midnight-knock/chapters/ja/09.md"
+            }
+          }
         },
         {
           "number": 10,
           "title": "第十章　門後的房間",
-          "source": "../novels/midnight-knock/chapters/drafts/10.md"
+          "source": "../novels/midnight-knock/chapters/drafts/10.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第十章　门后的房间",
+              "source": "../novels/midnight-knock/chapters/zh-Hans/10.md"
+            },
+            "en": {
+              "title": "Chapter 10: The Room Behind the Door",
+              "source": "../novels/midnight-knock/chapters/en/10.md"
+            },
+            "ja": {
+              "title": "第十章　扉の奥の部屋",
+              "source": "../novels/midnight-knock/chapters/ja/10.md"
+            }
+          }
         },
         {
           "number": 11,
           "title": "第十一章　沒有名字的孩子",
-          "source": "../novels/midnight-knock/chapters/drafts/11.md"
+          "source": "../novels/midnight-knock/chapters/drafts/11.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第十一章　没有名字的孩子",
+              "source": "../novels/midnight-knock/chapters/zh-Hans/11.md"
+            },
+            "en": {
+              "title": "Chapter 11: The Nameless Child",
+              "source": "../novels/midnight-knock/chapters/en/11.md"
+            },
+            "ja": {
+              "title": "第十一章　名前のない子ども",
+              "source": "../novels/midnight-knock/chapters/ja/11.md"
+            }
+          }
         },
         {
           "number": 12,
           "title": "第十二章　誰在敲門",
-          "source": "../novels/midnight-knock/chapters/drafts/12.md"
+          "source": "../novels/midnight-knock/chapters/drafts/12.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第十二章　谁在敲门",
+              "source": "../novels/midnight-knock/chapters/zh-Hans/12.md"
+            },
+            "en": {
+              "title": "Chapter 12: Who Is Knocking",
+              "source": "../novels/midnight-knock/chapters/en/12.md"
+            },
+            "ja": {
+              "title": "第十二章　誰がノックしているのか",
+              "source": "../novels/midnight-knock/chapters/ja/12.md"
+            }
+          }
         },
         {
           "number": 13,
           "title": "第十三章　天亮之前",
-          "source": "../novels/midnight-knock/chapters/drafts/13.md"
+          "source": "../novels/midnight-knock/chapters/drafts/13.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第十三章　天亮之前",
+              "source": "../novels/midnight-knock/chapters/zh-Hans/13.md"
+            },
+            "en": {
+              "title": "Chapter 13: Before Dawn",
+              "source": "../novels/midnight-knock/chapters/en/13.md"
+            },
+            "ja": {
+              "title": "第十三章　夜明け前",
+              "source": "../novels/midnight-knock/chapters/ja/13.md"
+            }
+          }
         },
         {
           "number": 14,
           "title": "第十四章　新房間",
-          "source": "../novels/midnight-knock/chapters/drafts/14.md"
+          "source": "../novels/midnight-knock/chapters/drafts/14.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第十四章　新房间",
+              "source": "../novels/midnight-knock/chapters/zh-Hans/14.md"
+            },
+            "en": {
+              "title": "Chapter 14: The New Room",
+              "source": "../novels/midnight-knock/chapters/en/14.md"
+            },
+            "ja": {
+              "title": "第十四章　新しい部屋",
+              "source": "../novels/midnight-knock/chapters/ja/14.md"
+            }
+          }
         },
         {
           "number": 15,
           "title": "第十五章　第四聲",
-          "source": "../novels/midnight-knock/chapters/drafts/15.md"
+          "source": "../novels/midnight-knock/chapters/drafts/15.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第十五章　第四声",
+              "source": "../novels/midnight-knock/chapters/zh-Hans/15.md"
+            },
+            "en": {
+              "title": "Chapter 15: The Fourth Knock",
+              "source": "../novels/midnight-knock/chapters/en/15.md"
+            },
+            "ja": {
+              "title": "第十五章　四度目の音",
+              "source": "../novels/midnight-knock/chapters/ja/15.md"
+            }
+          }
         }
-      ]
+      ],
+      "i18n": {
+        "zh-Hans": {
+          "title": "午夜的第三声敲门",
+          "genre": "恐怖灵异",
+          "description": "搬进新公寓的陈雨，连续听见深夜敲门声。她与母亲追查消失的 03 号房，逐步揭开一段被遗忘的等待。"
+        },
+        "en": {
+          "title": "The Third Knock at Midnight",
+          "genre": "Horror & Supernatural",
+          "description": "After moving into a new apartment, Chen Yu hears late-night knocking night after night. Investigating the vanished Room 03 with her mother, she gradually uncovers a forgotten vigil."
+        },
+        "ja": {
+          "title": "真夜中の三度目のノック",
+          "genre": "ホラー・怪異",
+          "description": "新しいマンションへ引っ越した陳雨は、深夜に続くノックの音を聞く。母とともに消えた03号室を追ううち、忘れ去られた待ち続けの記憶が少しずつ明らかになっていく。"
+        }
+      }
     },
     {
       "slug": "hero-off-duty",
@@ -401,126 +2064,719 @@
             "name": "林小滿",
             "role": "勇者",
             "avatar": "images/characters/hero-off-duty-xiaoman.jpg",
-            "description": "被命運選中的上班族型勇者。比起打怪，他更在意休息、合理排班，以及大家有沒有吃飽。"
+            "description": "被命運選中的上班族型勇者。比起打怪，他更在意休息、合理排班，以及大家有沒有吃飽。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "林小满",
+                "role": "勇者",
+                "description": "被命运选中的上班族型勇者。比起打怪，他更在意休息、合理排班，以及大家有没有吃饱。"
+              },
+              "en": {
+                "name": "Lin Xiaoman",
+                "role": "The Hero",
+                "description": "An office-worker type hero chosen by destiny. Rather than grinding monsters, he cares far more about rest, sensible shift schedules, and whether everyone has had enough to eat."
+              },
+              "ja": {
+                "name": "リン・シャオマン",
+                "role": "勇者",
+                "description": "運命に選ばれた会社員気質の勇者。魔物退治よりも休憩や無理のないシフト組み、そしてみんながしっかりお腹いっぱい食べられているかを気にかけている。"
+              }
+            }
           },
           {
             "name": "精靈法師",
             "role": "旅途夥伴",
             "avatar": "images/characters/hero-off-duty-elf.jpg",
-            "description": "擅長魔法，常試著把冒險拉回正軌，卻也逐漸接受先溝通再出手的做法。"
+            "description": "擅長魔法，常試著把冒險拉回正軌，卻也逐漸接受先溝通再出手的做法。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "精灵法师",
+                "role": "旅途伙伴",
+                "description": "擅长魔法，常试着把冒险拉回正轨，却也逐渐接受先沟通再出手的做法。"
+              },
+              "en": {
+                "name": "Elf Mage",
+                "role": "Traveling Companion",
+                "description": "Skilled in magic, she often tries to steer the adventure back onto the standard track, yet gradually comes to embrace talking things out before making a move."
+              },
+              "ja": {
+                "name": "エルフの魔法使い",
+                "role": "旅の仲間",
+                "description": "魔法を得意とし、冒険を王道へ引き戻そうとすることが多いが、やがて手を出す前にまず話し合うやり方を受け入れていく。"
+              }
+            }
           },
           {
             "name": "史萊姆",
             "role": "隊友／城堡管理員",
             "avatar": "images/characters/hero-off-duty-slime.jpg",
-            "description": "愛吃洋芋片、擅長黏合木板，後來接手魔王城，第一件事就是替魔物安排週休二日。"
+            "description": "愛吃洋芋片、擅長黏合木板，後來接手魔王城，第一件事就是替魔物安排週休二日。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "史莱姆",
+                "role": "队友／城堡管理员",
+                "description": "爱吃洋芋片、擅长黏合木板，后来接手魔王城，第一件事就是替魔物安排周休二日。"
+              },
+              "en": {
+                "name": "Slime",
+                "role": "Party Member / Castle Administrator",
+                "description": "Loves potato chips and excels at gluing wooden planks together. Later takes over the Demon Lord's Castle, and the very first thing it does is give the monsters two days off a week."
+              },
+              "ja": {
+                "name": "スライム",
+                "role": "仲間／お城の管理人",
+                "description": "ポテトチップスが好物で、板を接着するのが得意。のちに魔王城を引き継ぎ、最初にやったことは魔物たちのために完全週休二日制を整えることだった。"
+              }
+            }
           },
           {
             "name": "新人勇者",
             "role": "接班人",
-            "description": "一開始只想學會打倒魔王，後來學會先理解眼前的對象，並接下新的冒險。"
+            "description": "一開始只想學會打倒魔王，後來學會先理解眼前的對象，並接下新的冒險。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "新人勇者",
+                "role": "接班人",
+                "description": "一开始只想学会打倒魔王，后来学会先理解眼前的对象，并接下新的冒险。"
+              },
+              "en": {
+                "name": "Rookie Hero (A-Tuo)",
+                "role": "Successor",
+                "description": "At first he only wants to learn how to defeat the Demon Lord, but later learns to understand whoever stands before him first and takes up new adventures."
+              },
+              "ja": {
+                "name": "新人勇者（アト）",
+                "role": "後継者",
+                "description": "最初は魔王を倒す方法だけを学びたがっていたが、やがて目の前の相手をまず理解することを覚え、新たな冒険を引き継いでいく。"
+              }
+            }
           },
           {
             "name": "魔王",
             "role": "城堡原任主管",
-            "description": "做了三百年魔王工作，只想依法交接、退休休息。"
+            "description": "做了三百年魔王工作，只想依法交接、退休休息。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "魔王",
+                "role": "城堡原任主管",
+                "description": "做了三百年魔王工作，只想依法交接、退休休息。"
+              },
+              "en": {
+                "name": "Demon Lord",
+                "role": "Former Castle Manager",
+                "description": "Having worked as the Demon Lord for three hundred years, all he wants is a lawful handover so he can retire and rest."
+              },
+              "ja": {
+                "name": "魔王",
+                "role": "城の前任責任者",
+                "description": "三百年間魔王の職務をこなしてきたが、望んでいるのは規約通りに引き継ぎを済ませて退職し、ゆっくり休むことだけ。"
+              }
+            }
           }
         ],
         "timeline": [
-          { "chapter": 1, "period": "出發日", "event": "林小滿接下討伐任務，和法師、史萊姆踏上旅程。" },
-          { "chapter": 2, "period": "旅程第一晚", "event": "隊伍在旅館處理走失雞與大鳥的誤會。" },
-          { "chapter": 3, "period": "兩天後", "event": "林小滿與魔王談妥交接，史萊姆成為城堡管理員。" },
-          { "chapter": 4, "period": "回到王都後", "event": "林小滿提出退休申請，卻差點被轉任新手教官。" },
-          { "chapter": 5, "period": "同日", "event": "他遇見新人勇者，開始傳授不太傳統的冒險守則。" },
-          { "chapter": 6, "period": "隔日", "event": "公會派出緊急任務，隊伍前往調查吃告示牌的山羊。" },
-          { "chapter": 7, "period": "森林裡", "event": "大家發現山羊只是在抗議禁止休息的告示。" },
-          { "chapter": 8, "period": "任務當日", "event": "隊伍建立森林休息站，讓冒險者能補水歇腳。" },
-          { "chapter": 9, "period": "之後幾天", "event": "他們找到會唱歌的石龍，帶牠走出迷宮般的洞穴。" },
-          { "chapter": 10, "period": "回到王都", "event": "林小滿協助冒險者撤回不合理的每日任務法令。" },
-          { "chapter": 11, "period": "數日後", "event": "魔物與村民協商，決定把城堡改成訓練所和保育區。" },
-          { "chapter": 12, "period": "公會考核日", "event": "新人勇者以救出受困小魔物的方式通過考核。" },
-          { "chapter": 13, "period": "考核後", "event": "林小滿正式退休，轉任每週一天的顧問。" },
-          { "chapter": 14, "period": "第一天假期", "event": "海邊意外遇上小海龍，大家自願幫忙解開漁網。" },
-          { "chapter": 15, "period": "夕陽時分", "event": "林小滿把新任務交給新人勇者，終於準時下班。" }
-        ]
+          {
+            "chapter": 1,
+            "period": "出發日",
+            "event": "林小滿接下討伐任務，和法師、史萊姆踏上旅程。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "出发日",
+                "event": "林小满接下讨伐任务，和法师、史莱姆踏上旅程。"
+              },
+              "en": {
+                "period": "Departure Day",
+                "event": "Lin Xiaoman accepts the subjugation quest and sets off on his journey with the elf mage and the slime."
+              },
+              "ja": {
+                "period": "出発の日",
+                "event": "リン・シャオマンが討伐クエストを受け、エルフの魔法使いとスライムと共に旅に出る。"
+              }
+            }
+          },
+          {
+            "chapter": 2,
+            "period": "旅程第一晚",
+            "event": "隊伍在旅館處理走失雞與大鳥的誤會。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "旅程第一晚",
+                "event": "队伍在旅馆处理走失鸡与大鸟的误会。"
+              },
+              "en": {
+                "period": "First Night on the Road",
+                "event": "At the inn, the party resolves a misunderstanding involving lost chickens and a giant bird."
+              },
+              "ja": {
+                "period": "旅の初日の夜",
+                "event": "一行が宿屋で迷子の鶏と大きな鳥をめぐる誤解を解く。"
+              }
+            }
+          },
+          {
+            "chapter": 3,
+            "period": "兩天後",
+            "event": "林小滿與魔王談妥交接，史萊姆成為城堡管理員。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "两天后",
+                "event": "林小满与魔王谈妥交接，史莱姆成为城堡管理员。"
+              },
+              "en": {
+                "period": "Two Days Later",
+                "event": "Lin Xiaoman and the Demon Lord agree on a handover, and the slime becomes castle administrator."
+              },
+              "ja": {
+                "period": "二日後",
+                "event": "リン・シャオマンと魔王が引き継ぎに合意し、スライムがお城の管理人になる。"
+              }
+            }
+          },
+          {
+            "chapter": 4,
+            "period": "回到王都後",
+            "event": "林小滿提出退休申請，卻差點被轉任新手教官。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "回到王都后",
+                "event": "林小满提出退休申请，却差点被转任新手教官。"
+              },
+              "en": {
+                "period": "After Returning to the Capital",
+                "event": "Lin Xiaoman submits his retirement application, nearly getting reassigned as a rookie instructor instead."
+              },
+              "ja": {
+                "period": "王都へ戻った後",
+                "event": "リン・シャオマンが退職届を提出するも、うっかり新人教官へ転任させられそうになる。"
+              }
+            }
+          },
+          {
+            "chapter": 5,
+            "period": "同日",
+            "event": "他遇見新人勇者，開始傳授不太傳統的冒險守則。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "同日",
+                "event": "他遇见新人勇者，开始传授不太传统的冒险守则。"
+              },
+              "en": {
+                "period": "Same Day",
+                "event": "He meets the rookie hero and begins teaching rather unconventional rules of adventuring."
+              },
+              "ja": {
+                "period": "同日",
+                "event": "新人勇者と出会い、型破りな冒険の心得を教え始める。"
+              }
+            }
+          },
+          {
+            "chapter": 6,
+            "period": "隔日",
+            "event": "公會派出緊急任務，隊伍前往調查吃告示牌的山羊。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "隔日",
+                "event": "公会派出紧急任务，队伍前往调查吃告示牌的山羊。"
+              },
+              "en": {
+                "period": "Next Day",
+                "event": "The Guild issues an emergency quest, and the party heads out to investigate a signpost-eating goat."
+              },
+              "ja": {
+                "period": "翌日",
+                "event": "ギルドが緊急クエストを発令し、一行は立て札を食べるヤギの調査へ向かう。"
+              }
+            }
+          },
+          {
+            "chapter": 7,
+            "period": "森林裡",
+            "event": "大家發現山羊只是在抗議禁止休息的告示。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "森林里",
+                "event": "大家发现山羊只是在抗议禁止休息的告示。"
+              },
+              "en": {
+                "period": "In the Forest",
+                "event": "Everyone discovers the goat was only protesting signs that forbade resting."
+              },
+              "ja": {
+                "period": "森の中",
+                "event": "ヤギが休憩禁止の立て札に抗議していただけだとみんなが気づく。"
+              }
+            }
+          },
+          {
+            "chapter": 8,
+            "period": "任務當日",
+            "event": "隊伍建立森林休息站，讓冒險者能補水歇腳。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "任务当日",
+                "event": "队伍建立森林休息站，让冒险者能补水歇脚。"
+              },
+              "en": {
+                "period": "Quest Day",
+                "event": "The party builds a forest rest stop where adventurers can get water and take a breather."
+              },
+              "ja": {
+                "period": "任務当日",
+                "event": "一行が森の休憩所を建て、冒険者が水を飲んで一息つけるようにする。"
+              }
+            }
+          },
+          {
+            "chapter": 9,
+            "period": "之後幾天",
+            "event": "他們找到會唱歌的石龍，帶牠走出迷宮般的洞穴。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "之后几天",
+                "event": "他们找到会唱歌的石龙，带牠走出迷宫般的洞穴。"
+              },
+              "en": {
+                "period": "A Few Days Later",
+                "event": "They find a singing stone dragon and guide it out of a maze-like cave."
+              },
+              "ja": {
+                "period": "数日後",
+                "event": "歌う石竜を見つけ、迷宮のような洞窟から外へ導き出す。"
+              }
+            }
+          },
+          {
+            "chapter": 10,
+            "period": "回到王都",
+            "event": "林小滿協助冒險者撤回不合理的每日任務法令。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "回到王都",
+                "event": "林小满协助冒险者撤回不合理的每日任务法令。"
+              },
+              "en": {
+                "period": "Back in the Capital",
+                "event": "Lin Xiaoman helps adventurers get an unreasonable daily quest decree revoked."
+              },
+              "ja": {
+                "period": "王都へ帰還",
+                "event": "リン・シャオマンが冒険者たちを助け、理不尽な日課クエスト法令を撤回させる。"
+              }
+            }
+          },
+          {
+            "chapter": 11,
+            "period": "數日後",
+            "event": "魔物與村民協商，決定把城堡改成訓練所和保育區。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "数日后",
+                "event": "魔物与村民协商，决定把城堡改成训练所和保育区。"
+              },
+              "en": {
+                "period": "Several Days Later",
+                "event": "Monsters and villagers negotiate and decide to turn the castle into a training ground and sanctuary."
+              },
+              "ja": {
+                "period": "数日後",
+                "event": "魔物と村人が話し合い、城を訓練所兼・保護区にすることを決める。"
+              }
+            }
+          },
+          {
+            "chapter": 12,
+            "period": "公會考核日",
+            "event": "新人勇者以救出受困小魔物的方式通過考核。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "公会考核日",
+                "event": "新人勇者以救出受困小魔物的方式通过考核。"
+              },
+              "en": {
+                "period": "Guild Assessment Day",
+                "event": "The rookie hero passes the assessment by rescuing a trapped little monster."
+              },
+              "ja": {
+                "period": "ギルド試験の日",
+                "event": "新人勇者が罠にかかった小さな魔物を助けることで試験に合格する。"
+              }
+            }
+          },
+          {
+            "chapter": 13,
+            "period": "考核後",
+            "event": "林小滿正式退休，轉任每週一天的顧問。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "考核后",
+                "event": "林小满正式退休，转任每周一天的顾问。"
+              },
+              "en": {
+                "period": "After the Assessment",
+                "event": "Lin Xiaoman formally retires and transfers to a one-day-a-week consultant role."
+              },
+              "ja": {
+                "period": "試験後",
+                "event": "リン・シャオマンが正式に退職し、週一日の顧問職へ移る。"
+              }
+            }
+          },
+          {
+            "chapter": 14,
+            "period": "第一天假期",
+            "event": "海邊意外遇上小海龍，大家自願幫忙解開漁網。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "第一天假期",
+                "event": "海边意外遇上小海龙，大家自愿帮忙解开渔网。"
+              },
+              "en": {
+                "period": "First Day of Vacation",
+                "event": "Unexpectedly encountering a baby sea dragon at the beach, everyone volunteers to untangle its fishing net."
+              },
+              "ja": {
+                "period": "休暇初日",
+                "event": "海辺で偶然小さな海竜と出会い、みんなが進んで漁網をほどいて助ける。"
+              }
+            }
+          },
+          {
+            "chapter": 15,
+            "period": "夕陽時分",
+            "event": "林小滿把新任務交給新人勇者，終於準時下班。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "夕阳时分",
+                "event": "林小满把新任务交给新人勇者，终于准时下班。"
+              },
+              "en": {
+                "period": "At Sunset",
+                "event": "Lin Xiaoman hands the new quest to the rookie hero and finally clocks out on time."
+              },
+              "ja": {
+                "period": "夕暮れ時",
+                "event": "リン・シャオマンが新しいクエストを新人勇者に託し、ついに定時で退勤する。"
+              }
+            }
+          }
+        ],
+        "i18n": {
+          "zh-Hans": {
+            "about": "林小满被命运选成勇者，却只想找到旅馆、按时休息。一路上他和精灵法师、史莱姆处理走失的鸡、想吃告示牌的山羊，以及一连串比魔王更难搞的工作规则。"
+          },
+          "en": {
+            "about": "Lin Xiaoman was chosen by destiny as the Hero, yet all he wants is to find an inn and rest on schedule. Along the way, he, an elf mage, and a slime deal with lost chickens, a signpost-eating goat, and a series of workplace rules harder to handle than the Demon Lord."
+          },
+          "ja": {
+            "about": "運命に勇者として選ばれたリン・シャオマンだが、望むのは宿を見つけて時間通りに休むことだけ。道中、彼はエルフの魔法使いとスライムとともに、迷子の鶏や立て札を食べるヤギ、そして魔王よりも手ごわい数々の職場ルールに向き合っていく。"
+          }
+        }
       },
       "chapters": [
         {
           "number": 1,
           "title": "第一章　勇者今天也想下班",
-          "source": "../novels/hero-off-duty/chapters/drafts/01.md"
+          "source": "../novels/hero-off-duty/chapters/drafts/01.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第一章　勇者今天也想下班",
+              "source": "../novels/hero-off-duty/chapters/zh-Hans/01.md"
+            },
+            "en": {
+              "title": "Chapter 1: Even Today, the Hero Wants to Clock Out",
+              "source": "../novels/hero-off-duty/chapters/en/01.md"
+            },
+            "ja": {
+              "title": "第一章　勇者は今日も退勤したい",
+              "source": "../novels/hero-off-duty/chapters/ja/01.md"
+            }
+          }
         },
         {
           "number": 2,
           "title": "第二章　史萊姆的休息時間",
-          "source": "../novels/hero-off-duty/chapters/drafts/02.md"
+          "source": "../novels/hero-off-duty/chapters/drafts/02.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第二章　史莱姆的休息时间",
+              "source": "../novels/hero-off-duty/chapters/zh-Hans/02.md"
+            },
+            "en": {
+              "title": "Chapter 2: The Slime's Break Time",
+              "source": "../novels/hero-off-duty/chapters/en/02.md"
+            },
+            "ja": {
+              "title": "第二章　スライムの休憩時間",
+              "source": "../novels/hero-off-duty/chapters/ja/02.md"
+            }
+          }
         },
         {
           "number": 3,
           "title": "第三章　魔王也要打卡",
-          "source": "../novels/hero-off-duty/chapters/drafts/03.md"
+          "source": "../novels/hero-off-duty/chapters/drafts/03.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第三章　魔王也要打卡",
+              "source": "../novels/hero-off-duty/chapters/zh-Hans/03.md"
+            },
+            "en": {
+              "title": "Chapter 3: Even the Demon Lord Clocks In",
+              "source": "../novels/hero-off-duty/chapters/en/03.md"
+            },
+            "ja": {
+              "title": "第三章　魔王もタイムカードを押す",
+              "source": "../novels/hero-off-duty/chapters/ja/03.md"
+            }
+          }
         },
         {
           "number": 4,
           "title": "第四章　退休申請",
-          "source": "../novels/hero-off-duty/chapters/drafts/04.md"
+          "source": "../novels/hero-off-duty/chapters/drafts/04.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第四章　退休申请",
+              "source": "../novels/hero-off-duty/chapters/zh-Hans/04.md"
+            },
+            "en": {
+              "title": "Chapter 4: Retirement Application",
+              "source": "../novels/hero-off-duty/chapters/en/04.md"
+            },
+            "ja": {
+              "title": "第四章　退職届",
+              "source": "../novels/hero-off-duty/chapters/ja/04.md"
+            }
+          }
         },
         {
           "number": 5,
           "title": "第五章　新人勇者",
-          "source": "../novels/hero-off-duty/chapters/drafts/05.md"
+          "source": "../novels/hero-off-duty/chapters/drafts/05.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第五章　新人勇者",
+              "source": "../novels/hero-off-duty/chapters/zh-Hans/05.md"
+            },
+            "en": {
+              "title": "Chapter 5: The Rookie Hero",
+              "source": "../novels/hero-off-duty/chapters/en/05.md"
+            },
+            "ja": {
+              "title": "第五章　新人勇者",
+              "source": "../novels/hero-off-duty/chapters/ja/05.md"
+            }
+          }
         },
         {
           "number": 6,
           "title": "第六章　公會的緊急任務",
-          "source": "../novels/hero-off-duty/chapters/drafts/06.md"
+          "source": "../novels/hero-off-duty/chapters/drafts/06.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第六章　公会的紧急任务",
+              "source": "../novels/hero-off-duty/chapters/zh-Hans/06.md"
+            },
+            "en": {
+              "title": "Chapter 6: The Guild's Emergency Quest",
+              "source": "../novels/hero-off-duty/chapters/en/06.md"
+            },
+            "ja": {
+              "title": "第六章　ギルドの緊急クエスト",
+              "source": "../novels/hero-off-duty/chapters/ja/06.md"
+            }
+          }
         },
         {
           "number": 7,
           "title": "第七章　森林裡的山羊",
-          "source": "../novels/hero-off-duty/chapters/drafts/07.md"
+          "source": "../novels/hero-off-duty/chapters/drafts/07.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第七章　森林里的山羊",
+              "source": "../novels/hero-off-duty/chapters/zh-Hans/07.md"
+            },
+            "en": {
+              "title": "Chapter 7: The Goat in the Forest",
+              "source": "../novels/hero-off-duty/chapters/en/07.md"
+            },
+            "ja": {
+              "title": "第七章　森のヤギ",
+              "source": "../novels/hero-off-duty/chapters/ja/07.md"
+            }
+          }
         },
         {
           "number": 8,
           "title": "第八章　休息站",
-          "source": "../novels/hero-off-duty/chapters/drafts/08.md"
+          "source": "../novels/hero-off-duty/chapters/drafts/08.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第八章　休息站",
+              "source": "../novels/hero-off-duty/chapters/zh-Hans/08.md"
+            },
+            "en": {
+              "title": "Chapter 8: The Rest Stop",
+              "source": "../novels/hero-off-duty/chapters/en/08.md"
+            },
+            "ja": {
+              "title": "第八章　休憩所",
+              "source": "../novels/hero-off-duty/chapters/ja/08.md"
+            }
+          }
         },
         {
           "number": 9,
           "title": "第九章　會唱歌的洞穴",
-          "source": "../novels/hero-off-duty/chapters/drafts/09.md"
+          "source": "../novels/hero-off-duty/chapters/drafts/09.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第九章　会唱歌的洞穴",
+              "source": "../novels/hero-off-duty/chapters/zh-Hans/09.md"
+            },
+            "en": {
+              "title": "Chapter 9: The Singing Cave",
+              "source": "../novels/hero-off-duty/chapters/en/09.md"
+            },
+            "ja": {
+              "title": "第九章　歌う洞窟",
+              "source": "../novels/hero-off-duty/chapters/ja/09.md"
+            }
+          }
         },
         {
           "number": 10,
           "title": "第十章　王都的麻煩",
-          "source": "../novels/hero-off-duty/chapters/drafts/10.md"
+          "source": "../novels/hero-off-duty/chapters/drafts/10.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第十章　王都的麻烦",
+              "source": "../novels/hero-off-duty/chapters/zh-Hans/10.md"
+            },
+            "en": {
+              "title": "Chapter 10: Trouble in the Capital",
+              "source": "../novels/hero-off-duty/chapters/en/10.md"
+            },
+            "ja": {
+              "title": "第十章　王都の厄介ごと",
+              "source": "../novels/hero-off-duty/chapters/ja/10.md"
+            }
+          }
         },
         {
           "number": 11,
           "title": "第十一章　史萊姆的信",
-          "source": "../novels/hero-off-duty/chapters/drafts/11.md"
+          "source": "../novels/hero-off-duty/chapters/drafts/11.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第十一章　史莱姆的信",
+              "source": "../novels/hero-off-duty/chapters/zh-Hans/11.md"
+            },
+            "en": {
+              "title": "Chapter 11: A Letter from the Slime",
+              "source": "../novels/hero-off-duty/chapters/en/11.md"
+            },
+            "ja": {
+              "title": "第十一章　スライムからの手紙",
+              "source": "../novels/hero-off-duty/chapters/ja/11.md"
+            }
+          }
         },
         {
           "number": 12,
           "title": "第十二章　勇者考核",
-          "source": "../novels/hero-off-duty/chapters/drafts/12.md"
+          "source": "../novels/hero-off-duty/chapters/drafts/12.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第十二章　勇者考核",
+              "source": "../novels/hero-off-duty/chapters/zh-Hans/12.md"
+            },
+            "en": {
+              "title": "Chapter 12: The Hero Assessment",
+              "source": "../novels/hero-off-duty/chapters/en/12.md"
+            },
+            "ja": {
+              "title": "第十二章　勇者試験",
+              "source": "../novels/hero-off-duty/chapters/ja/12.md"
+            }
+          }
         },
         {
           "number": 13,
           "title": "第十三章　請假被批准",
-          "source": "../novels/hero-off-duty/chapters/drafts/13.md"
+          "source": "../novels/hero-off-duty/chapters/drafts/13.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第十三章　请假被批准",
+              "source": "../novels/hero-off-duty/chapters/zh-Hans/13.md"
+            },
+            "en": {
+              "title": "Chapter 13: Leave Approved",
+              "source": "../novels/hero-off-duty/chapters/en/13.md"
+            },
+            "ja": {
+              "title": "第十三章　休暇が承認された",
+              "source": "../novels/hero-off-duty/chapters/ja/13.md"
+            }
+          }
         },
         {
           "number": 14,
           "title": "第十四章　新的冒險",
-          "source": "../novels/hero-off-duty/chapters/drafts/14.md"
+          "source": "../novels/hero-off-duty/chapters/drafts/14.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第十四章　新的冒险",
+              "source": "../novels/hero-off-duty/chapters/zh-Hans/14.md"
+            },
+            "en": {
+              "title": "Chapter 14: A New Adventure",
+              "source": "../novels/hero-off-duty/chapters/en/14.md"
+            },
+            "ja": {
+              "title": "第十四章　新しい冒険",
+              "source": "../novels/hero-off-duty/chapters/ja/14.md"
+            }
+          }
         },
         {
           "number": 15,
           "title": "第十五章　準時下班",
-          "source": "../novels/hero-off-duty/chapters/drafts/15.md"
+          "source": "../novels/hero-off-duty/chapters/drafts/15.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第十五章　准时下班",
+              "source": "../novels/hero-off-duty/chapters/zh-Hans/15.md"
+            },
+            "en": {
+              "title": "Chapter 15: Clocking Out on Time",
+              "source": "../novels/hero-off-duty/chapters/en/15.md"
+            },
+            "ja": {
+              "title": "第十五章　定時退勤",
+              "source": "../novels/hero-off-duty/chapters/ja/15.md"
+            }
+          }
         }
-      ]
+      ],
+      "i18n": {
+        "zh-Hans": {
+          "title": "勇者今天也想下班",
+          "genre": "异世界无俚头",
+          "description": "只想准时下班的勇者林小满，带着精灵法师和史莱姆一路解决魔物与公会的麻烦，最后学会把冒险交给下一个人。"
+        },
+        "en": {
+          "title": "Even Today, the Hero Wants to Clock Out",
+          "genre": "Isekai Absurd Comedy",
+          "description": "Lin Xiaoman, a hero who only wants to clock out on time, travels with an elf mage and a slime to sort out monsters and Guild headaches—and finally learns how to hand the adventure over to the next person."
+        },
+        "ja": {
+          "title": "勇者は今日も退勤したい",
+          "genre": "異世界コメディ",
+          "description": "定時退勤だけを望む勇者リン・シャオマンが、エルフの魔法使いとスライムを連れて魔物やギルドの厄介ごとを次々と解決し、やがて冒険を次の世代へと引き継いでいく物語。"
+        }
+      }
     },
     {
       "slug": "mirage",
@@ -536,74 +2792,364 @@
             "name": "伊森·凡斯 (Ethan Vance)",
             "role": "主角，28 歲 AI 專家",
             "avatar": "images/characters/mirage-ethan.jpg",
-            "description": "Morpheus Lab 首席工程師。專業知識完整保留，私人記憶卻被刻意清空；在餐車爆炸與十日回溯中，開始看見假象世界的裂縫。"
+            "description": "Morpheus Lab 首席工程師。專業知識完整保留，私人記憶卻被刻意清空；在餐車爆炸與十日回溯中，開始看見假象世界的裂縫。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "伊森·凡斯 (Ethan Vance)",
+                "role": "主角，28 岁 AI 专家",
+                "description": "Morpheus Lab 首席工程师。专业知识完整保留，私人记忆却被刻意清空；在餐车爆炸与十日回溯中，开始看见假象世界的裂缝。"
+              },
+              "en": {
+                "name": "Ethan Vance",
+                "role": "Protagonist, 28-year-old AI Specialist",
+                "description": "Lead engineer at Morpheus Lab. His professional knowledge remains intact while his private memories have been deliberately wiped; between the food truck blast and the ten-day rewind, he begins to see the cracks in this illusory world."
+              },
+              "ja": {
+                "name": "イーサン・ヴァンス (Ethan Vance)",
+                "role": "主人公、28歳 AI専門家",
+                "description": "Morpheus Labの主席エンジニア。専門知識は完全に保持されている一方、私的記憶だけを意図的に消去されている。キッチンカー爆発と十日間の巻き戻りのなかで、偽りの世界の裂け目を目にし始める。"
+              }
+            }
           },
           {
             "name": "克萊兒·杜瓦 (Claire Duval)",
             "role": "未婚妻，27 歲建築修復師",
             "avatar": "images/characters/mirage-claire.jpg",
-            "description": "法裔古蹟修復師，伊森原本即將結婚的對象。在假象循環裡被抹除存在，只在損毀的隔離檔案、沾血戒指盒照片與耳鳴殘響中浮現。"
+            "description": "法裔古蹟修復師，伊森原本即將結婚的對象。在假象循環裡被抹除存在，只在損毀的隔離檔案、沾血戒指盒照片與耳鳴殘響中浮現。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "克莱儿·杜瓦 (Claire Duval)",
+                "role": "未婚妻，27 岁建筑修复师",
+                "description": "法裔古迹修复师，伊森原本即将结婚的对象。在假象循环里被抹除存在，只在损毁的隔离档案、沾血戒指盒照片与耳鸣残响中浮现。"
+              },
+              "en": {
+                "name": "Claire Duval",
+                "role": "Fiancée, 27-year-old Architectural Conservator",
+                "description": "A French heritage restorer whom Ethan was about to marry. Erased from existence inside the illusory loop, she surfaces only in corrupted quarantine files, a photo of a bloodstained ring box, and echoes behind ringing ears."
+              },
+              "ja": {
+                "name": "クレア・デュヴァル (Claire Duval)",
+                "role": "婚約者、27歳 建築修復師",
+                "description": "フランス系の文化財修復師で、イーサンと結婚する予定だった人物。偽りのループの中では存在を抹消されており、破損した隔離ファイル、血のついたリングケースの写真、耳鳴りの残響の中にだけ浮かび上がる。"
+              }
+            }
           },
           {
             "name": "盧卡斯·梅爾 (Lucas Meyer)",
             "role": "合夥人，29 歲系統架構師",
             "avatar": "images/characters/mirage-lucas.jpg",
-            "description": "伊森的摯友兼計畫共同創辦人。表面維持日常秩序，實則隱瞞腦波寫入不全與現實車禍的真相。"
+            "description": "伊森的摯友兼計畫共同創辦人。表面維持日常秩序，實則隱瞞腦波寫入不全與現實車禍的真相。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "卢卡斯·梅尔 (Lucas Meyer)",
+                "role": "合伙人，29 岁系统架构师",
+                "description": "伊森的挚友兼计划共同创办人。表面维持日常秩序，实则隐瞒脑波写入不全与现实车祸的真相。"
+              },
+              "en": {
+                "name": "Lucas Meyer",
+                "role": "Partner, 29-year-old Systems Architect",
+                "description": "Ethan's close friend and co-founder of the project. On the surface he maintains everyday order, while concealing incomplete brainwave writes and the truth of the real-world crash."
+              },
+              "ja": {
+                "name": "ルーカス・マイヤー (Lucas Meyer)",
+                "role": "共同創業者、29歳 システム設計者",
+                "description": "イーサンの親友であり計画の共同創業者。表向きは日常の秩序を保っているが、脳波書き込みの不備と現実の事故の真相を隠している。"
+              }
+            }
           },
           {
             "name": "艾琳娜·沃爾科娃 (Dr. Elena Volkova)",
             "role": "神經醫學顧問，31 歲",
             "avatar": "images/characters/mirage-elena.jpg",
-            "description": "負責腦波同步與鎮靜監測的醫療總監。每次伊森出現流鼻血或記憶錯亂時便冷靜介入，暗中控管他的意識穩定度。"
+            "description": "負責腦波同步與鎮靜監測的醫療總監。每次伊森出現流鼻血或記憶錯亂時便冷靜介入，暗中控管他的意識穩定度。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "艾琳娜·沃尔科娃 (Dr. Elena Volkova)",
+                "role": "神经医学顾问，31 岁",
+                "description": "负责脑波同步与镇静监测的医疗总监。每次伊森出现流鼻血或记忆错乱时便冷静介入，暗中控管他的意识稳定度。"
+              },
+              "en": {
+                "name": "Dr. Elena Volkova",
+                "role": "Neuro-Medical Advisor, age 31",
+                "description": "The medical director overseeing brainwave synchronization and sedative monitoring. Every time Ethan suffers a nosebleed or memory glitch, she calmly steps in, covertly regulating his conscious stability."
+              },
+              "ja": {
+                "name": "エレナ・ヴォルコワ博士 (Dr. Elena Volkova)",
+                "role": "神経医学顧問、31歳",
+                "description": "脳波同期と鎮静モニタリングを担当する医療ディレクター。イーサンが鼻血や記憶の錯乱を起こすたびに冷静に介入し、裏で彼の意識の安定度を管理している。"
+              }
+            }
           },
           {
             "name": "馬可 (Marco)",
             "role": "餐車老闆，40 多歲",
             "avatar": "images/characters/mirage-marco.jpg",
-            "description": "在研究園區巷口經營美式餐車的義大利裔大叔。看似熱情親切，卻在迴圈重複時出現固定語氣、割傷無痛覺與系統警告等異狀。"
+            "description": "在研究園區巷口經營美式餐車的義大利裔大叔。看似熱情親切，卻在迴圈重複時出現固定語氣、割傷無痛覺與系統警告等異狀。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "马可 (Marco)",
+                "role": "餐车老板，40 多岁",
+                "description": "在研究园区巷口经营美式餐车的义大利裔大叔。看似热情亲切，却在回圈重复时出现固定语气、割伤无痛觉与系统警告等异状。"
+              },
+              "en": {
+                "name": "Marco",
+                "role": "Food Truck Owner, 40s",
+                "description": "An Italian-American man running an American food truck at the alley mouth outside the research park. Warm and friendly on the surface, yet during loop glitches he exhibits identical vocal cadence, painless cuts, and system warnings."
+              },
+              "ja": {
+                "name": "マルコ (Marco)",
+                "role": "キッチンカー店主、40代",
+                "description": "リサーチパークの路地口でアメリカン・キッチンカーを営むイタリア系のおじさん。親切で気さくに見えるが、ループの反復時には決まりきった口調や無痛覚の切り傷、システム警告などの異常を見せる。"
+              }
+            }
           },
           {
             "name": "Silent",
             "role": "匿名聯絡人",
             "avatar": "images/characters/mirage-silent.jpg",
-            "description": "只在回溯裂縫中透過黑色終端機現身的神秘觀測者，向伊森揭露維生艙真相並指引他打破十日循環。"
+            "description": "只在回溯裂縫中透過黑色終端機現身的神秘觀測者，向伊森揭露維生艙真相並指引他打破十日循環。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "Silent",
+                "role": "匿名联络人",
+                "description": "只在回溯裂缝中透过黑色终端机现身的神秘观测者，向伊森揭露维生舱真相并指引他打破十日循环。"
+              },
+              "en": {
+                "name": "Silent",
+                "role": "Anonymous Contact",
+                "description": "A mysterious observer who appears only through a black terminal inside rewind cracks, revealing the truth of the life-support pods to Ethan and guiding him to break the ten-day loop."
+              },
+              "ja": {
+                "name": "Silent",
+                "role": "匿名連絡者",
+                "description": "巻き戻りの裂け目のなかで黒いターミナル画面を通してのみ現れる謎の観測者。イーサンに生命維持カプセルの真相を明かし、十日間のループを打破するよう導く。"
+              }
+            }
           }
         ],
         "timeline": [
-          { "chapter": 1, "period": "October 14 深夜 → October 4", "event": "伊森在研究園區外的美式餐車遭遇爆炸，醒來卻回到十天前跨河高架橋的連環車禍現場。" },
-          { "chapter": 2, "period": "October 4 午後", "event": "伊森在腦波掃描時發現私人記憶區段被清零，並在隔離備份找到「Claire Duval」與沾血戒指盒。" },
-          { "chapter": 3, "period": "October 4 傍晚", "event": "伊森拒絕鎮靜針劑並回到餐車試探，目睹馬可切傷手指卻無痛覺與雜訊血液；匿名者「Silent」傳來警告，要他追查高架橋車禍的原始紀錄。" },
-          { "chapter": 4, "period": "October 4 深夜", "event": "伊森在公寓發現殘留的石膏粉痕跡，並還原行車紀錄被覆寫的十七秒，看見車禍撞擊時後座流血的克萊兒；掌心同步出現割傷，並接到盧卡斯的來電質問。" },
-          { "chapter": 5, "period": "October 4 凌晨前", "event": "伊森與盧卡斯電話周旋後刻意不帶手機外出，用舊黃銅鑰匙打開教堂旁的修復工作間；他在玻璃倒影看見克萊兒的殘影警告，並從合照背面發現聖猶大醫院加護病房編號，此時門外突然停下一輛車。" }
-        ]
+          {
+            "chapter": 1,
+            "period": "October 14 深夜 → October 4",
+            "event": "伊森在研究園區外的美式餐車遭遇爆炸，醒來卻回到十天前跨河高架橋的連環車禍現場。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "October 14 深夜 → October 4",
+                "event": "伊森在研究园区外的美式餐车遭遇爆炸，醒来却回到十天前跨河高架桥的连环车祸现场。"
+              },
+              "en": {
+                "period": "October 14 late night -> October 4",
+                "event": "Ethan is caught in an explosion at the American food truck outside the research park, only to wake up ten days earlier at the scene of a multi-car pile-up on the river viaduct."
+              },
+              "ja": {
+                "period": "October 14 深夜 → October 4",
+                "event": "イーサンはリサーチパーク外のアメリカン・キッチンカーで爆発に遭うが、目を覚ますと十日前の高架橋の玉突き事故現場に戻っていた。"
+              }
+            }
+          },
+          {
+            "chapter": 2,
+            "period": "October 4 午後",
+            "event": "伊森在腦波掃描時發現私人記憶區段被清零，並在隔離備份找到「Claire Duval」與沾血戒指盒。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "October 4 午后",
+                "event": "伊森在脑波扫描时发现私人记忆区段被清零，并在隔离备份找到「Claire Duval」与沾血戒指盒。"
+              },
+              "en": {
+                "period": "October 4 afternoon",
+                "event": "During a brainwave scan, Ethan discovers his private memory partition has been wiped to zero, and uncovers 'Claire Duval' and a bloodstained ring box inside the quarantined backup."
+              },
+              "ja": {
+                "period": "October 4 午後",
+                "event": "イーサンは脳波スキャン中に私的記憶領域がゼロに消去されていることを知り、隔離バックアップから『Claire Duval』と血のついたリングケースを発見する。"
+              }
+            }
+          },
+          {
+            "chapter": 3,
+            "period": "October 4 傍晚",
+            "event": "伊森拒絕鎮靜針劑並回到餐車試探，目睹馬可切傷手指卻無痛覺與雜訊血液；匿名者「Silent」傳來警告，要他追查高架橋車禍的原始紀錄。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "October 4 傍晚",
+                "event": "伊森拒绝镇静针剂并回到餐车试探，目睹马可切伤手指却无痛觉与杂讯血液；匿名者「Silent」传来警告，要他追查高架桥车祸的原始纪录。"
+              },
+              "en": {
+                "period": "October 4 early evening",
+                "event": "Ethan refuses the sedative injection and returns to the food truck to test Marco, witnessing him slice his finger with no pain and glitched blood; the anonymous sender 'Silent' warns him to inspect the original crash logs from the viaduct."
+              },
+              "ja": {
+                "period": "October 4 夕方",
+                "event": "イーサンは鎮静剤の注射を断ってキッチンカーへ戻り、マルコが指を切っても痛みを感じずノイズ混じりの血を流すのを目撃する。匿名者『Silent』から高架橋事故のオリジナル記録を調べるよう警告が届く。"
+              }
+            }
+          },
+          {
+            "chapter": 4,
+            "period": "October 4 深夜",
+            "event": "伊森在公寓發現殘留的石膏粉痕跡，並還原行車紀錄被覆寫的十七秒，看見車禍撞擊時後座流血的克萊兒；掌心同步出現割傷，並接到盧卡斯的來電質問。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "October 4 深夜",
+                "event": "伊森在公寓发现残留的石膏粉痕迹，并还原行车纪录被覆写的十七秒，看见车祸撞击时后座流血的克莱儿；掌心同步出现割伤，并接到卢卡斯的来电质问。"
+              },
+              "en": {
+                "period": "October 4 late night",
+                "event": "Ethan finds traces of plaster dust in his apartment and reconstructs seventeen overwritten seconds of dashcam footage, seeing a bleeding Claire in the back seat during impact; a matching cut opens on his palm just as Lucas calls to confront him."
+              },
+              "ja": {
+                "period": "October 4 深夜",
+                "event": "イーサンはアパートで残っていた石膏粉の痕跡を見つけ、ドライブレコーダーの上書きされた十七秒を復元して衝突時に後部座席で血を流すクレアを見る。手のひらに同期した切り傷が現れた直後、ルーカスから詰問の電話が入る。"
+              }
+            }
+          },
+          {
+            "chapter": 5,
+            "period": "October 4 凌晨前",
+            "event": "伊森與盧卡斯電話周旋後刻意不帶手機外出，用舊黃銅鑰匙打開教堂旁的修復工作間；他在玻璃倒影看見克萊兒的殘影警告，並從合照背面發現聖猶大醫院加護病房編號，此時門外突然停下一輛車。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "October 4 凌晨前",
+                "event": "伊森与卢卡斯电话周旋后刻意不带手机外出，用旧黄铜钥匙打开教堂旁的修复工作间；他在玻璃倒影看见克莱儿的残影警告，并从合照背面发现圣犹大医院加护病房编号，此时门外突然停下一辆车。"
+              },
+              "en": {
+                "period": "October 4 before dawn",
+                "event": "After deflecting Lucas over the phone, Ethan deliberately leaves his phone behind and uses the old brass key to unlock the restoration workshop beside the church; he sees Claire's warning apparition in the glass reflection and finds a St. Jude ICU room code on the back of a photo just as a car pulls up outside."
+              },
+              "ja": {
+                "period": "October 4 未明前",
+                "event": "ルーカスとの電話をやり過ごしたイーサンはあえてスマホを持たずに外出し、古い真鍮の鍵で教会脇の修復作業室を開ける。ガラスの映り込みでクレアの残像による警告を受け、写真の裏から聖ユダ病院ICUの番号を見つけた瞬間、外に一台の車が停まる。"
+              }
+            }
+          }
+        ],
+        "i18n": {
+          "zh-Hans": {
+            "about": "AI 与脑波演算法专家伊森·凡斯（Ethan Vance），在剑桥研究园区外的深夜餐车爆炸后醒来，发现自己回到十天前的跨河高架桥车祸发生之前。这个看似正常的欧美科技都市，其实是由「AI＋脑波＋梦境」建构的假象循环；他的私人记忆遭强制抹除，只保留工作知识。面对神经异常、血腥裂缝与身边人的隐瞒，伊森必须找出系统核心并打破循环，才能回到现实世界找回未婚妻克莱儿。"
+          },
+          "en": {
+            "about": "Ethan Vance, an AI and brainwave algorithm specialist, wakes after a late-night food truck explosion outside Cambridge Research Park to find himself back ten days earlier, just before a river viaduct pile-up. This seemingly ordinary Western tech city is in truth an illusory loop built from 'AI + brainwaves + dreams'; his private memories have been forcibly purged, leaving only his work knowledge intact. Facing neurological anomalies, bloody fractures in reality, and the secrets kept by those around him, Ethan must uncover the system core and break the loop to return to the real world and find his fiancée, Claire."
+          },
+          "ja": {
+            "about": "AIと脳波アルゴリズムの専門家イーサン・ヴァンスは、ケンブリッジ・リサーチパーク外の深夜のキッチンカー爆発のあと目を覚ますと、十日前の川を渡る高架橋の事故が起きる前へと戻っていた。一見正常に見える欧米のテクノロジー都市は、実は『AI＋脳波＋夢境』によって構築された偽りのループだった。彼の私的記憶は強制消去され、仕事の知識だけが残されている。神経異常や血生臭い裂け目、周囲の人々の隠蔽に直面しながら、イーサンはシステムの中核を突き止めてループを破壊し、現実世界へ戻って婚約者クレアを探し出さなければならない。"
+          }
+        }
       },
       "chapters": [
         {
           "number": 1,
           "title": "餐車與爆炸",
-          "source": "../novels/mirage/chapters/drafts/01.md"
+          "source": "../novels/mirage/chapters/drafts/01.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "餐车与爆炸",
+              "source": "../novels/mirage/chapters/zh-Hans/01.md"
+            },
+            "en": {
+              "title": "The Food Truck and the Explosion",
+              "source": "../novels/mirage/chapters/en/01.md"
+            },
+            "ja": {
+              "title": "第一章　キッチンカーと爆発",
+              "source": "../novels/mirage/chapters/ja/01.md"
+            }
+          }
         },
         {
           "number": 2,
           "title": "空白的腦波",
-          "source": "../novels/mirage/chapters/drafts/02.md"
+          "source": "../novels/mirage/chapters/drafts/02.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "空白的脑波",
+              "source": "../novels/mirage/chapters/zh-Hans/02.md"
+            },
+            "en": {
+              "title": "Blank Brainwaves",
+              "source": "../novels/mirage/chapters/en/02.md"
+            },
+            "ja": {
+              "title": "第二章　空白の脳波",
+              "source": "../novels/mirage/chapters/ja/02.md"
+            }
+          }
         },
         {
           "number": 3,
           "title": "裂縫裡的血",
-          "source": "../novels/mirage/chapters/drafts/03.md"
+          "source": "../novels/mirage/chapters/drafts/03.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "裂缝里的血",
+              "source": "../novels/mirage/chapters/zh-Hans/03.md"
+            },
+            "en": {
+              "title": "Blood in the Cracks",
+              "source": "../novels/mirage/chapters/en/03.md"
+            },
+            "ja": {
+              "title": "第三章　裂け目の血",
+              "source": "../novels/mirage/chapters/ja/03.md"
+            }
+          }
         },
         {
           "number": 4,
           "title": "高架橋的盲區",
-          "source": "../novels/mirage/chapters/drafts/04.md"
+          "source": "../novels/mirage/chapters/drafts/04.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "高架桥的盲区",
+              "source": "../novels/mirage/chapters/zh-Hans/04.md"
+            },
+            "en": {
+              "title": "The Viaduct's Blind Spot",
+              "source": "../novels/mirage/chapters/en/04.md"
+            },
+            "ja": {
+              "title": "第四章　高架橋の死角",
+              "source": "../novels/mirage/chapters/ja/04.md"
+            }
+          }
         },
         {
           "number": 5,
           "title": "未婚妻的鑰匙",
-          "source": "../novels/mirage/chapters/drafts/05.md"
+          "source": "../novels/mirage/chapters/drafts/05.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "未婚妻的钥匙",
+              "source": "../novels/mirage/chapters/zh-Hans/05.md"
+            },
+            "en": {
+              "title": "The Fiancée's Key",
+              "source": "../novels/mirage/chapters/en/05.md"
+            },
+            "ja": {
+              "title": "第五章　婚約者の鍵",
+              "source": "../novels/mirage/chapters/ja/05.md"
+            }
+          }
         }
-      ]
+      ],
+      "i18n": {
+        "zh-Hans": {
+          "title": "第十日幻象",
+          "genre": "科幻惊悚",
+          "description": "28 岁的 AI 专家伊森在波士顿深夜餐车爆炸后，回溯到十天前的车祸现场。当私人记忆被清除、世界出现像素裂缝与血迹，他必须打破自己开发的脑波梦境，才能回到现实找回未婚妻。"
+        },
+        "en": {
+          "title": "The Tenth-Day Mirage",
+          "genre": "Sci-Fi Thriller",
+          "description": "After a late-night food truck explosion in Boston, 28-year-old AI specialist Ethan is thrown back ten days to the scene of a highway crash. With his personal memories wiped and pixel cracks and blood bleeding into the world, he must shatter the brainwave dreamscape he built himself to return to reality and find his fiancée."
+        },
+        "ja": {
+          "title": "十日目の幻象",
+          "genre": "SFスリラー",
+          "description": "ボストンで深夜のキッチンカー爆発に巻き込まれた28歳のAI専門家イーサンは、十日前の交通事故現場へと巻き戻される。私的記憶が消去され、世界にピクセルの裂け目と血痕が現れるなか、彼は現実へ戻って婚約者を取り戻すため、自ら開発した脳波の夢境を打ち破らなければならない。"
+        }
+      }
     },
     {
       "slug": "tide-city",
@@ -619,86 +3165,333 @@
             "name": "林知遙",
             "role": "主角，來自異世界的學生",
             "avatar": "images/characters/tide-city-zhiyao.jpg",
-            "description": "冷靜觀察、習慣先問清楚再行動。她不接受別人替自己決定去留，並試著用手機裡留下的星圖理解霧港的異常。"
+            "description": "冷靜觀察、習慣先問清楚再行動。她不接受別人替自己決定去留，並試著用手機裡留下的星圖理解霧港的異常。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "林知遥",
+                "role": "主角，来自异世界的学生",
+                "description": "冷静观察、习惯先问清楚再行动。她不接受别人替自己决定去留，并试着用手机里留下的星图理解雾港的异常。"
+              },
+              "en": {
+                "name": "Lin Zhiyao",
+                "role": "Protagonist, student from another world",
+                "description": "Calm and observant, accustomed to asking questions clearly before acting. Refusing to let others decide whether she stays or goes, she uses the star chart left on her phone to make sense of Mistport's anomalies."
+              },
+              "ja": {
+                "name": "林知遥（リン・ジーヤオ）",
+                "role": "主人公、異世界から来た学生",
+                "description": "冷静に観察し、はっきり確かめてから動くタイプ。去就を他人に決められることを拒み、スマホに残された星図を手がかりに霧港の異変を読み解こうとする。"
+              }
+            }
           },
           {
             "name": "祁望",
             "role": "海圖署測量員",
             "avatar": "images/characters/tide-city-qiwang.jpg",
-            "description": "精準克制，擅長以刻度尺測量潮流與記錄被隱藏的地形。他認為掌握資訊能避免災難，卻不確定哪些真相公開後會傷害更多人。"
+            "description": "精準克制，擅長以刻度尺測量潮流與記錄被隱藏的地形。他認為掌握資訊能避免災難，卻不確定哪些真相公開後會傷害更多人。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "祁望",
+                "role": "海图署测量员",
+                "description": "精准克制，擅长以刻度尺测量潮流与记录被隐藏的地形。他认为掌握资讯能避免灾难，却不确定哪些真相公开后会伤害更多人。"
+              },
+              "en": {
+                "name": "Qi Wang",
+                "role": "Chart Bureau Surveyor",
+                "description": "Precise and restrained, skilled at measuring currents with a graduated ruler and recording hidden terrain. He believes controlling information prevents disaster, yet is uncertain which truths might hurt more people if revealed."
+              },
+              "ja": {
+                "name": "祁望（チー・ワン）",
+                "role": "海図署の測量員",
+                "description": "正確で抑制的。目盛り定規で潮流を測り、隠された地形を記録することに長ける。情報の掌握が災厄を防ぐと考えているが、どの真実を公開すればより多くの人を傷つけるのか迷いを抱えている。"
+              }
+            }
           },
           {
             "name": "賀臨",
             "role": "碼頭守望隊成員",
             "avatar": "images/characters/tide-city-helin.jpg",
-            "description": "直接、警覺，使用能共鳴的環形刀柄守護港區。他不信任王國機構，重視居民能否自己選擇風險與出路。"
+            "description": "直接、警覺，使用能共鳴的環形刀柄守護港區。他不信任王國機構，重視居民能否自己選擇風險與出路。",
+            "i18n": {
+              "zh-Hans": {
+                "name": "贺临",
+                "role": "码头守望队成员",
+                "description": "直接、警觉，使用能共鸣的环形刀柄守护港区。他不信任王国机构，重视居民能否自己选择风险与出路。"
+              },
+              "en": {
+                "name": "He Lin",
+                "role": "Harbor Watch Member",
+                "description": "Direct and vigilant, guarding the harbour district with a resonant ring-shaped hilt. Distrustful of royal institutions, he values whether residents can choose their own risks and paths forward."
+              },
+              "ja": {
+                "name": "賀臨（ホー・リン）",
+                "role": "埠頭守望隊のメンバー",
+                "description": "率直で警戒心が強く、共鳴する輪形の柄を携えて港地区を守っている。王国の機関を信用せず、住民自身がリスクと活路を選べるかどうかを重んじる。"
+              }
+            }
           }
         ],
         "timeline": [
           {
             "chapter": 1,
             "period": "霧港的第七聲潮鐘響起時",
-            "event": "知遙在雨水逆流的舊城醒來，遇見祁望與賀臨，並決定前往地圖上不存在的舊天文台。"
+            "event": "知遙在雨水逆流的舊城醒來，遇見祁望與賀臨，並決定前往地圖上不存在的舊天文台。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "雾港的第七声潮钟响起时",
+                "event": "知遥在雨水逆流的旧城醒来，遇见祁望与贺临，并决定前往地图上不存在的旧天文台。"
+              },
+              "en": {
+                "period": "When Mistport's seventh tide bell tolls",
+                "event": "Zhiyao wakes in the old quarter where rain flows upward, meets Qi Wang and He Lin, and decides to head to the old observatory absent from the maps."
+              },
+              "ja": {
+                "period": "霧港の七つ目の潮鐘が鳴ったとき",
+                "event": "雨が逆流する旧市街で目を覚ました知遥は祁望と賀臨に出会い、地図に存在しない旧天文台へ向かうことを決める。"
+              }
+            }
           },
           {
             "chapter": 2,
             "period": "雲下街市",
-            "event": "知遙從修鐘匠手中取得星形齒輪，發現海圖署正在尋找她。"
+            "event": "知遙從修鐘匠手中取得星形齒輪，發現海圖署正在尋找她。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "云下街市",
+                "event": "知遥从修钟匠手中取得星形齿轮，发现海图署正在寻找她。"
+              },
+              "en": {
+                "period": "Undercloud Market",
+                "event": "Zhiyao receives a star-shaped gear from a bellmaker and learns the Chart Bureau is searching for her."
+              },
+              "ja": {
+                "period": "雲下街市",
+                "event": "知遥は鐘修理職人の手から星形の歯車を受け取り、海図署が自分を探していることを知る。"
+              }
+            }
           },
           {
             "chapter": 3,
             "period": "舊天文台檔案室",
-            "event": "祁望坦承曾刪改地圖；三人找到通往失落街區的升降井。"
+            "event": "祁望坦承曾刪改地圖；三人找到通往失落街區的升降井。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "旧天文台档案室",
+                "event": "祁望坦承曾删改地图；三人找到通往失落街区的升降井。"
+              },
+              "en": {
+                "period": "Old Observatory Archive",
+                "event": "Qi Wang admits he once altered and erased the maps; the three find the lift shaft leading to the lost district."
+              },
+              "ja": {
+                "period": "旧天文台の資料室",
+                "event": "祁望がかつて地図を削除・改変していたことを認め、三人は失われた街区へ続く昇降竪穴を見つけ出す。"
+              }
+            }
           },
           {
             "chapter": 4,
             "period": "被封存的街區",
-            "event": "三人發現定潮術式將居民困在井底，必須設法在解封前帶所有人離開。"
+            "event": "三人發現定潮術式將居民困在井底，必須設法在解封前帶所有人離開。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "被封存的街区",
+                "event": "三人发现定潮术式将居民困在井底，必须设法在解封前带所有人离开。"
+              },
+              "en": {
+                "period": "The Sealed District",
+                "event": "The three discover the Tide-Anchoring Array traps residents at the bottom of the well, and must find a way to bring everyone out before unsealing it."
+              },
+              "ja": {
+                "period": "封存された街区",
+                "event": "三人は定潮術式が住民を井戸の底に閉じ込めていると知り、封鎖を解く前に全員を連れ出す方法を探らなければならなくなる。"
+              }
+            }
           },
           {
             "chapter": 5,
             "period": "黑海下墜之際",
-            "event": "知遙、祁望與賀臨分頭行動，試圖解除術式並守住港城。"
+            "event": "知遙、祁望與賀臨分頭行動，試圖解除術式並守住港城。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "黑海下坠之际",
+                "event": "知遥、祁望与贺临分头行动，试图解除术式并守住港城。"
+              },
+              "en": {
+                "period": "As the Black Sea falls",
+                "event": "Zhiyao, Qi Wang, and He Lin split up to undo the array and hold the harbour city together."
+              },
+              "ja": {
+                "period": "黒海が落ちようとするとき",
+                "event": "知遥、祁望、賀臨は三手に分かれ、術式を解除して港街を守り抜こうと奔走する。"
+              }
+            }
           },
           {
             "chapter": 6,
             "period": "霧港潮向恢復之後",
-            "event": "居民共同把失落街區畫回地圖；知遙面對回家之門，為自己保留選擇。"
+            "event": "居民共同把失落街區畫回地圖；知遙面對回家之門，為自己保留選擇。",
+            "i18n": {
+              "zh-Hans": {
+                "period": "雾港潮向恢复之后",
+                "event": "居民共同把失落街区画回地图；知遥面对回家之门，为自己保留选择。"
+              },
+              "en": {
+                "period": "After Mistport's tide direction is restored",
+                "event": "Residents draw the lost district back onto the map together; facing the gate home, Zhiyao keeps the choice in her own hands."
+              },
+              "ja": {
+                "period": "霧港の潮向きが回復したあと",
+                "event": "住民たちが力を合わせて失われた街区を地図へ描き戻す。帰還の扉を前に、知遥は自らのために選択を残す。"
+              }
+            }
           }
-        ]
+        ],
+        "i18n": {
+          "zh-Hans": {
+            "about": "一场天文馆停电后，知遥来到潮汐倒流的雾港。王国海图署封锁城市地图，码头守望队则拒绝把居民交给权力机构。知遥必须在变动的潮向、被抹去的街道与自己的来历之间，找出第七座潮钟存在的理由。这是一部原创异世界奇幻冒险，主题包含选择、信任与权力如何改写记忆。"
+          },
+          "en": {
+            "about": "After a blackout at a planetarium, Lin Zhiyao arrives in Mistport, where the tides flow in reverse. While the kingdom's Chart Bureau seals off the city's maps, the Harbor Watch refuses to hand residents over to state authorities. Caught between shifting tides, erased streets, and the mystery of her own arrival, Zhiyao must find why the seventh tide bell exists. An original isekai fantasy adventure about choice, trust, and how power rewrites memory."
+          },
+          "ja": {
+            "about": "プラネタリウムの停電をきっかけに、知遥は潮の向きが逆転した霧港へと辿り着く。王国の海図署が街の地図を封鎖する一方で、埠頭守望隊は住民を権力機関へ引き渡すことを拒んでいた。揺れ動く潮向き、消し去られた通り、そして自らの来歴の狭間で、知遥は七つ目の潮鐘が存在する理由を突き止めなければならない。選択と信頼、そして権力がいかに記憶を書き換えるかを描く、オリジナル異世界ファンタジー冒険譚。"
+          }
+        }
       },
       "chapters": [
         {
           "number": 1,
           "title": "第一章　倒著流的雨",
-          "source": "../novels/tide-city/chapters/drafts/01.md"
+          "source": "../novels/tide-city/chapters/drafts/01.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第一章　倒着流的雨",
+              "source": "../novels/tide-city/chapters/zh-Hans/01.md"
+            },
+            "en": {
+              "title": "Chapter 1: Rain Flowing Upward",
+              "source": "../novels/tide-city/chapters/en/01.md"
+            },
+            "ja": {
+              "title": "第一章　逆に降る雨",
+              "source": "../novels/tide-city/chapters/ja/01.md"
+            }
+          }
         },
         {
           "number": 2,
           "title": "第二章　雲下街市與鐘匠",
-          "source": "../novels/tide-city/chapters/drafts/02.md"
+          "source": "../novels/tide-city/chapters/drafts/02.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第二章　云下街市与钟匠",
+              "source": "../novels/tide-city/chapters/zh-Hans/02.md"
+            },
+            "en": {
+              "title": "Chapter 2: The Undercloud Market and the Bellmaker",
+              "source": "../novels/tide-city/chapters/en/02.md"
+            },
+            "ja": {
+              "title": "第二章　雲下の市場と鐘匠",
+              "source": "../novels/tide-city/chapters/ja/02.md"
+            }
+          }
         },
         {
           "number": 3,
           "title": "第三章　被擦掉的海圖",
-          "source": "../novels/tide-city/chapters/drafts/03.md"
+          "source": "../novels/tide-city/chapters/drafts/03.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第三章　被擦掉的海图",
+              "source": "../novels/tide-city/chapters/zh-Hans/03.md"
+            },
+            "en": {
+              "title": "Chapter 3: The Erased Sea Charts",
+              "source": "../novels/tide-city/chapters/en/03.md"
+            },
+            "ja": {
+              "title": "第三章　削り取られた海図",
+              "source": "../novels/tide-city/chapters/ja/03.md"
+            }
+          }
         },
         {
           "number": 4,
           "title": "第四章　井底沒有出口",
-          "source": "../novels/tide-city/chapters/drafts/04.md"
+          "source": "../novels/tide-city/chapters/drafts/04.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第四章　井底没有出口",
+              "source": "../novels/tide-city/chapters/zh-Hans/04.md"
+            },
+            "en": {
+              "title": "Chapter 4: No Exit at the Bottom of the Well",
+              "source": "../novels/tide-city/chapters/en/04.md"
+            },
+            "ja": {
+              "title": "第四章　井戸の底に出口はない",
+              "source": "../novels/tide-city/chapters/ja/04.md"
+            }
+          }
         },
         {
           "number": 5,
           "title": "第五章　黑海落下之前",
-          "source": "../novels/tide-city/chapters/drafts/05.md"
+          "source": "../novels/tide-city/chapters/drafts/05.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第五章　黑海落下之前",
+              "source": "../novels/tide-city/chapters/zh-Hans/05.md"
+            },
+            "en": {
+              "title": "Chapter 5: Before the Black Sea Falls",
+              "source": "../novels/tide-city/chapters/en/05.md"
+            },
+            "ja": {
+              "title": "第五章　黒海が落ちる前に",
+              "source": "../novels/tide-city/chapters/ja/05.md"
+            }
+          }
         },
         {
           "number": 6,
           "title": "第六章　把路畫回來",
-          "source": "../novels/tide-city/chapters/drafts/06.md"
+          "source": "../novels/tide-city/chapters/drafts/06.md",
+          "i18n": {
+            "zh-Hans": {
+              "title": "第六章　把路画回来",
+              "source": "../novels/tide-city/chapters/zh-Hans/06.md"
+            },
+            "en": {
+              "title": "Chapter 6: Drawing the Roads Back",
+              "source": "../novels/tide-city/chapters/en/06.md"
+            },
+            "ja": {
+              "title": "第六章　道を描き戻す",
+              "source": "../novels/tide-city/chapters/ja/06.md"
+            }
+          }
         }
-      ]
+      ],
+      "i18n": {
+        "zh-Hans": {
+          "title": "倒潮之城",
+          "genre": "异世界奇幻冒险",
+          "description": "少女知遥坠入雨水逆流、海面悬空的雾港，与海图测量员祁望及码头守望者贺临一同追查第七声潮钟的秘密。"
+        },
+        "en": {
+          "title": "The City of Reverse Tides",
+          "genre": "Isekai Fantasy Adventure",
+          "description": "Dropped into Mistport, a city where rain flows upward and the sea hangs suspended in the sky, young Lin Zhiyao joins Chart Bureau surveyor Qi Wang and Harbor Watch member He Lin to uncover the secret of the seventh tide bell."
+        },
+        "ja": {
+          "title": "逆潮の街",
+          "genre": "異世界ファンタジー冒険",
+          "description": "雨が空へ逆流し、海が頭上に懸かる霧港へ迷い込んだ少女・知遥は、海図署の測量員・祁望と埠頭守望隊の賀臨とともに、七つ目の潮鐘の秘密を追う。"
+        }
+      }
     }
   ]
 }
