@@ -36,6 +36,19 @@
         -webkit-font-smoothing: antialiased;
       }
 
+      html:lang(zh-Hans) body {
+        font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "SimSun", Georgia, serif;
+      }
+
+      html:lang(ja) body {
+        font-family: "Noto Serif JP", "Source Han Serif JP", "Yu Mincho", "Hiragino Mincho ProN", Georgia, serif;
+      }
+
+      html:lang(en) body {
+        font-family: Georgia, "Times New Roman", "Noto Serif", serif;
+        line-height: 1.75;
+      }
+
       @keyframes fadeInUp {
         from {
           opacity: 0;
@@ -839,6 +852,64 @@
         cursor: pointer;
       }
 
+      .reader-topbar {
+        display: flex;
+        justify-content: flex-end;
+        margin-bottom: 14px;
+      }
+
+      .lang-switcher {
+        display: inline-flex;
+        flex-wrap: wrap;
+        gap: 2px;
+        padding: 3px;
+        border: 1px solid var(--reader-rule);
+        border-radius: 10px;
+        background: var(--reader-surface);
+        box-shadow: 0 1px 4px rgba(23, 32, 51, 0.04);
+      }
+
+      .lang-switcher__btn {
+        min-height: 28px;
+        padding: 3px 10px;
+        color: var(--reader-muted);
+        border: 0;
+        border-radius: 7px;
+        background: transparent;
+        font-family: "Noto Sans TC", "Noto Sans SC", "Noto Sans JP", "Microsoft JhengHei", sans-serif;
+        font-size: 0.78rem;
+        font-weight: 700;
+        cursor: pointer;
+        transition: color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+      }
+
+      .lang-switcher__btn:hover {
+        color: var(--reader-ink);
+      }
+
+      .lang-switcher__btn[aria-pressed="true"] {
+        color: #fff;
+        background: var(--reader-accent);
+        box-shadow: 0 2px 8px var(--reader-accent-glow);
+      }
+
+      .lang-switcher__btn:focus-visible {
+        outline: 2px solid var(--reader-accent);
+        outline-offset: 2px;
+      }
+
+      .translation-notice {
+        margin: 0 0 20px;
+        padding: 10px 14px;
+        border: 1px solid rgba(180, 75, 63, 0.24);
+        border-radius: 10px;
+        background: var(--reader-accent-soft);
+        color: var(--reader-ink);
+        font-family: "Noto Sans TC", "Noto Sans SC", "Noto Sans JP", "Microsoft JhengHei", sans-serif;
+        font-size: 0.86rem;
+        line-height: 1.5;
+      }
+
       @media (max-width: 600px) {
         .reader-shell { padding-top: 24px; }
         html.is-embedded .reader-shell { padding-top: 14px; }
@@ -872,64 +943,74 @@
   </head>
   <body>
     <main class="reader-shell">
+      <div class="reader-topbar">
+        <div id="lang-switcher" class="lang-switcher" role="group" aria-label="語言切換">
+          <button type="button" class="lang-switcher__btn" data-lang="zh-Hant" aria-pressed="true">繁中</button>
+          <button type="button" class="lang-switcher__btn" data-lang="zh-Hans" aria-pressed="false">简中</button>
+          <button type="button" class="lang-switcher__btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-switcher__btn" data-lang="ja" aria-pressed="false">日本語</button>
+        </div>
+      </div>
+
       <section id="library-view" class="reader-view">
         <header class="reader-header" hidden>
-          <p class="reader-eyebrow">JConte 小說庫</p>
+          <p class="reader-eyebrow" data-i18n="libraryEyebrow">JConte 小說庫</p>
           <h1 id="library-title">小說庫</h1>
-          <p>選擇作品後查看章節目錄與內容。</p>
+          <p data-i18n="librarySubtitle">選擇作品後查看章節目錄與內容。</p>
         </header>
 
-        <nav class="reader-menu" aria-label="作品清單">
+        <nav class="reader-menu" aria-label="作品清單" data-i18n-aria="libraryNavLabel">
           <div class="library-toolbar">
-            <h2>作品</h2>
-            <div id="view-toggle" class="view-toggle" role="group" aria-label="顯示模式">
+            <h2 data-i18n="worksHeading">作品</h2>
+            <div id="view-toggle" class="view-toggle" role="group" aria-label="顯示模式" data-i18n-aria="viewModeLabel">
               <button type="button" class="view-toggle__btn" data-view-mode="card" aria-pressed="true">
                 <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 2.5A1.5 1.5 0 0 1 2.5 1h3A1.5 1.5 0 0 1 7 2.5v3A1.5 1.5 0 0 1 5.5 7h-3A1.5 1.5 0 0 1 1 5.5v-3zm8 0A1.5 1.5 0 0 1 10.5 1h3A1.5 1.5 0 0 1 15 2.5v3A1.5 1.5 0 0 1 13.5 7h-3A1.5 1.5 0 0 1 9 5.5v-3zm-8 8A1.5 1.5 0 0 1 2.5 9h3A1.5 1.5 0 0 1 7 10.5v3A1.5 1.5 0 0 1 5.5 15h-3A1.5 1.5 0 0 1 1 13.5v-3zm8 0A1.5 1.5 0 0 1 10.5 9h3a1.5 1.5 0 0 1 1.5 1.5v3a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 9 13.5v-3z"/></svg>
-                <span>卡片</span>
+                <span data-i18n="viewCard">卡片</span>
               </button>
               <button type="button" class="view-toggle__btn" data-view-mode="list" aria-pressed="false">
                 <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/></svg>
-                <span>列表</span>
+                <span data-i18n="viewList">列表</span>
               </button>
             </div>
           </div>
-          <div id="genre-filters" class="filter-tags" role="group" aria-label="快速查詢"></div>
+          <div id="genre-filters" class="filter-tags" role="group" aria-label="快速查詢" data-i18n-aria="quickFilterLabel"></div>
           <ul id="novel-list" class="novel-list"></ul>
         </nav>
       </section>
 
       <section id="novel-view" class="reader-view" hidden>
-        <a class="reader-back" href="#">返回小說庫</a>
+        <a class="reader-back" href="#" data-i18n="backToLibrary">返回小說庫</a>
         <header class="reader-header">
           <p id="novel-type" class="reader-eyebrow">作品</p>
           <h1 id="novel-title"></h1>
           <p id="novel-description"></p>
         </header>
 
-        <section id="novel-details" class="novel-details" aria-label="作品資料" hidden>
-          <div class="novel-tabs" role="tablist" aria-label="作品資料分類">
-            <button id="novel-tab-about" class="novel-tab" type="button" role="tab" aria-selected="true" aria-controls="novel-panel" data-novel-tab="about">關於</button>
-            <button id="novel-tab-characters" class="novel-tab" type="button" role="tab" aria-selected="false" aria-controls="novel-panel" data-novel-tab="characters" tabindex="-1">人物介紹</button>
-            <button id="novel-tab-timeline" class="novel-tab" type="button" role="tab" aria-selected="false" aria-controls="novel-panel" data-novel-tab="timeline" tabindex="-1">故事時間軸</button>
-            <button id="novel-tab-chapters" class="novel-tab" type="button" role="tab" aria-selected="false" aria-controls="novel-panel" data-novel-tab="chapters" tabindex="-1">章節</button>
+        <section id="novel-details" class="novel-details" aria-label="作品資料" data-i18n-aria="novelDetailsLabel" hidden>
+          <div class="novel-tabs" role="tablist" aria-label="作品資料分類" data-i18n-aria="novelTabsLabel">
+            <button id="novel-tab-about" class="novel-tab" type="button" role="tab" aria-selected="true" aria-controls="novel-panel" data-novel-tab="about" data-i18n="tabAbout">關於</button>
+            <button id="novel-tab-characters" class="novel-tab" type="button" role="tab" aria-selected="false" aria-controls="novel-panel" data-novel-tab="characters" tabindex="-1" data-i18n="tabCharacters">人物介紹</button>
+            <button id="novel-tab-timeline" class="novel-tab" type="button" role="tab" aria-selected="false" aria-controls="novel-panel" data-novel-tab="timeline" tabindex="-1" data-i18n="tabTimeline">故事時間軸</button>
+            <button id="novel-tab-chapters" class="novel-tab" type="button" role="tab" aria-selected="false" aria-controls="novel-panel" data-novel-tab="chapters" tabindex="-1" data-i18n="tabChapters">章節</button>
           </div>
           <div id="novel-panel" class="novel-panel" role="tabpanel" tabindex="0" aria-labelledby="novel-tab-about"></div>
         </section>
       </section>
 
       <section id="chapter-view" class="reader-view" hidden>
-        <a id="chapter-back" class="reader-back" href="#">返回章節目錄</a>
+        <a id="chapter-back" class="reader-back" href="#" data-i18n="backToChapters">返回章節目錄</a>
         <header class="reader-header">
           <p id="chapter-novel" class="reader-eyebrow"></p>
           <h1 id="chapter-title"></h1>
         </header>
 
-        <nav class="chapter-navigation chapter-navigation--top" aria-label="章節導覽">
+        <nav class="chapter-navigation chapter-navigation--top" aria-label="章節導覽" data-i18n-aria="chapterNavLabel">
           <a href="#" data-chapter-nav="previous" hidden></a>
           <a href="#" data-chapter-nav="next" hidden></a>
         </nav>
+        <p id="chapter-translation-notice" class="translation-notice" role="status" hidden></p>
         <article id="chapter-content" class="chapter-content" aria-live="polite"></article>
-        <nav id="chapter-navigation" class="chapter-navigation" aria-label="章節導覽">
+        <nav id="chapter-navigation" class="chapter-navigation" aria-label="章節導覽" data-i18n-aria="chapterNavLabel">
           <a href="#" data-chapter-nav="previous" hidden></a>
           <a href="#" data-chapter-nav="next" hidden></a>
         </nav>
@@ -962,8 +1043,11 @@
         const novelPanel = document.getElementById('novel-panel');
         const novelTabs = Array.from(document.querySelectorAll('[data-novel-tab]'));
         const chapterBack = document.getElementById('chapter-back');
+        const chapterTranslationNotice = document.getElementById('chapter-translation-notice');
         const previousChapters = Array.from(document.querySelectorAll('[data-chapter-nav="previous"]'));
         const nextChapters = Array.from(document.querySelectorAll('[data-chapter-nav="next"]'));
+        const langSwitcher = document.getElementById('lang-switcher');
+        const langButtons = Array.from(document.querySelectorAll('[data-lang]'));
         const libraryView = document.getElementById('library-view');
         const novelView = document.getElementById('novel-view');
         const chapterView = document.getElementById('chapter-view');
@@ -982,7 +1066,294 @@
         if (isEmbedded) document.documentElement.classList.add('is-embedded');
         let parentOrigin;
         let currentComments;
-        let activeGenre = '全部';
+        let activeGenre = 'all';
+        let activeNovelTab = 'about';
+
+        const defaultLang = 'zh-Hant';
+        const supportedLangs = ['zh-Hant', 'zh-Hans', 'en', 'ja'];
+        const langCookieName = 'novelist-lang';
+
+        const I18N = {
+          'zh-Hant': {
+            langSwitcherLabel: '語言切換',
+            libraryTitle: '小說庫',
+            libraryEyebrow: 'JConte 小說庫',
+            librarySubtitle: '選擇作品後查看章節目錄與內容。',
+            libraryNavLabel: '作品清單',
+            worksHeading: '作品',
+            viewModeLabel: '顯示模式',
+            viewCard: '卡片',
+            viewList: '列表',
+            quickFilterLabel: '快速查詢',
+            backToLibrary: '返回小說庫',
+            workTypeDefault: '作品',
+            workTypeShortStory: '短篇小說｜Short Story',
+            novelDetailsLabel: '作品資料',
+            novelTabsLabel: '作品資料分類',
+            tabAbout: '關於',
+            tabCharacters: '人物介紹',
+            tabTimeline: '故事時間軸',
+            tabChapters: '章節',
+            aboutHeading: '關於這部作品',
+            charactersHeading: '人物介紹',
+            charactersEmpty: '人物資料尚未整理。',
+            timelineHeading: '故事時間軸',
+            timelineEmpty: '章節時間軸尚未整理。',
+            timelineHint: '依故事順序排列；事件摘要可能透露後續章節。選擇章節可直接閱讀。',
+            chaptersHeading: '章節目錄',
+            backToChapters: '返回章節目錄',
+            chapterNavLabel: '章節導覽',
+            chapterLabel: function (n, title) { return '第 ' + n + ' 章：' + title; },
+            prevChapter: function (title) { return '← 上一章｜' + title; },
+            nextChapter: function (title) { return '下一章｜' + title + ' →'; },
+            loading: '載入中...',
+            loadLibraryError: '無法載入小說庫資料。',
+            loadChapterError: '無法載入章節內容。',
+            categoryEmpty: '此分類目前尚無作品。',
+            newNovelAria: '新作品',
+            coverAlt: function (title) { return title + '封面'; },
+            novelCommentsTitle: '作品留言',
+            chapterCommentsTitle: '章節留言',
+            missingTranslation: '本章節目前尚未提供此語言譯本，以下顯示原文內容。',
+            genres: {
+              all: '全部',
+              horror: '恐怖',
+              fantasy: '奇幻',
+              romance: '愛情',
+              action: '動作',
+              mystery: '懸疑'
+            }
+          },
+          'zh-Hans': {
+            langSwitcherLabel: '语言切换',
+            libraryTitle: '小说库',
+            libraryEyebrow: 'JConte 小说库',
+            librarySubtitle: '选择作品后查看章节目录与内容。',
+            libraryNavLabel: '作品列表',
+            worksHeading: '作品',
+            viewModeLabel: '显示模式',
+            viewCard: '卡片',
+            viewList: '列表',
+            quickFilterLabel: '快速筛选',
+            backToLibrary: '返回小说库',
+            workTypeDefault: '作品',
+            workTypeShortStory: '短篇小说｜Short Story',
+            novelDetailsLabel: '作品资料',
+            novelTabsLabel: '作品资料分类',
+            tabAbout: '关于',
+            tabCharacters: '人物介绍',
+            tabTimeline: '故事时间轴',
+            tabChapters: '章节',
+            aboutHeading: '关于这部作品',
+            charactersHeading: '人物介绍',
+            charactersEmpty: '人物资料尚未整理。',
+            timelineHeading: '故事时间轴',
+            timelineEmpty: '章节时间轴尚未整理。',
+            timelineHint: '按故事顺序排列；事件摘要可能剧透后续章节。点击章节可直接阅读。',
+            chaptersHeading: '章节目录',
+            backToChapters: '返回章节目录',
+            chapterNavLabel: '章节导航',
+            chapterLabel: function (n, title) { return '第 ' + n + ' 章：' + title; },
+            prevChapter: function (title) { return '← 上一章｜' + title; },
+            nextChapter: function (title) { return '下一章｜' + title + ' →'; },
+            loading: '加载中...',
+            loadLibraryError: '无法加载小说库数据。',
+            loadChapterError: '无法加载章节内容。',
+            categoryEmpty: '此分类目前暂无作品。',
+            newNovelAria: '新作品',
+            coverAlt: function (title) { return title + '封面'; },
+            novelCommentsTitle: '作品留言',
+            chapterCommentsTitle: '章节留言',
+            missingTranslation: '本章节暂未提供该语言译本，以下显示原文内容。',
+            genres: {
+              all: '全部',
+              horror: '恐怖',
+              fantasy: '奇幻',
+              romance: '爱情',
+              action: '动作',
+              mystery: '悬疑'
+            }
+          },
+          en: {
+            langSwitcherLabel: 'Language',
+            libraryTitle: 'Novel Library',
+            libraryEyebrow: 'JConte Novel Library',
+            librarySubtitle: 'Select a story to browse chapters and start reading.',
+            libraryNavLabel: 'Novel list',
+            worksHeading: 'Stories',
+            viewModeLabel: 'View mode',
+            viewCard: 'Cards',
+            viewList: 'List',
+            quickFilterLabel: 'Filter by genre',
+            backToLibrary: 'Back to Library',
+            workTypeDefault: 'Novel',
+            workTypeShortStory: 'Short Story',
+            novelDetailsLabel: 'Story details',
+            novelTabsLabel: 'Story sections',
+            tabAbout: 'About',
+            tabCharacters: 'Characters',
+            tabTimeline: 'Timeline',
+            tabChapters: 'Chapters',
+            aboutHeading: 'About This Story',
+            charactersHeading: 'Characters',
+            charactersEmpty: 'Character profiles are not available yet.',
+            timelineHeading: 'Story Timeline',
+            timelineEmpty: 'Timeline has not been organized yet.',
+            timelineHint: 'Ordered chronologically; summaries may contain spoilers. Select a chapter to read.',
+            chaptersHeading: 'Chapters',
+            backToChapters: 'Back to Chapters',
+            chapterNavLabel: 'Chapter navigation',
+            chapterLabel: function (n, title) { return 'Chapter ' + n + ': ' + title; },
+            prevChapter: function (title) { return '← Prev｜' + title; },
+            nextChapter: function (title) { return 'Next｜' + title + ' →'; },
+            loading: 'Loading...',
+            loadLibraryError: 'Failed to load novel library.',
+            loadChapterError: 'Failed to load chapter content.',
+            categoryEmpty: 'No stories in this category yet.',
+            newNovelAria: 'New story',
+            coverAlt: function (title) { return title + ' cover'; },
+            novelCommentsTitle: 'Story Comments',
+            chapterCommentsTitle: 'Chapter Comments',
+            missingTranslation: 'An English translation is not yet available for this chapter. Showing the original text.',
+            genres: {
+              all: 'All',
+              horror: 'Horror',
+              fantasy: 'Fantasy',
+              romance: 'Romance',
+              action: 'Action',
+              mystery: 'Mystery'
+            }
+          },
+          ja: {
+            langSwitcherLabel: '言語切り替え',
+            libraryTitle: '小説ライブラリ',
+            libraryEyebrow: 'JConte 小説ライブラリ',
+            librarySubtitle: '作品を選択して目次や本文を読むことができます。',
+            libraryNavLabel: '作品一覧',
+            worksHeading: '作品',
+            viewModeLabel: '表示モード',
+            viewCard: 'カード',
+            viewList: 'リスト',
+            quickFilterLabel: 'ジャンル絞り込み',
+            backToLibrary: 'ライブラリへ戻る',
+            workTypeDefault: '作品',
+            workTypeShortStory: '短編小説｜Short Story',
+            novelDetailsLabel: '作品情報',
+            novelTabsLabel: '作品情報タブ',
+            tabAbout: '概要',
+            tabCharacters: '登場人物',
+            tabTimeline: 'タイムライン',
+            tabChapters: '目次',
+            aboutHeading: '作品について',
+            charactersHeading: '登場人物',
+            charactersEmpty: '登場人物の情報はまだ整理されていません。',
+            timelineHeading: '物語のタイムライン',
+            timelineEmpty: 'タイムラインはまだ整理されていません。',
+            timelineHint: '物語の時系列順です。あらすじにネタバレが含まれる場合があります。各話を選択して読めます。',
+            chaptersHeading: '各話一覧',
+            backToChapters: '目次へ戻る',
+            chapterNavLabel: 'チャプターナビゲーション',
+            chapterLabel: function (n, title) { return '第' + n + '話：' + title; },
+            prevChapter: function (title) { return '← 前の話｜' + title; },
+            nextChapter: function (title) { return '次の話｜' + title + ' →'; },
+            loading: '読み込み中...',
+            loadLibraryError: '小説データを読み込めませんでした。',
+            loadChapterError: '章の本文を読み込めませんでした。',
+            categoryEmpty: 'このジャンルにはまだ作品がありません。',
+            newNovelAria: '新着作品',
+            coverAlt: function (title) { return title + 'の表紙'; },
+            novelCommentsTitle: '作品コメント',
+            chapterCommentsTitle: '各話コメント',
+            missingTranslation: 'この章の日本語訳はまだありません。原文を表示しています。',
+            genres: {
+              all: 'すべて',
+              horror: 'ホラー',
+              fantasy: 'ファンタジー',
+              romance: '恋愛',
+              action: 'アクション',
+              mystery: 'ミステリー'
+            }
+          }
+        };
+
+        function normalizeLang(raw) {
+          if (!raw || typeof raw !== 'string') return '';
+          const value = raw.trim().toLowerCase();
+          if (value === 'zh-hant' || value === 'zh-tw' || value === 'zh-hk' || value === 'zh-mo') return 'zh-Hant';
+          if (value === 'zh-hans' || value === 'zh-cn' || value === 'zh-sg') return 'zh-Hans';
+          if (value.indexOf('zh') === 0) return 'zh-Hant';
+          if (value.indexOf('en') === 0) return 'en';
+          if (value.indexOf('ja') === 0) return 'ja';
+          return '';
+        }
+
+        function getCookieValue(name) {
+          const prefix = name + '=';
+          const match = document.cookie.split('; ').find(function (entry) {
+            return entry.indexOf(prefix) === 0;
+          });
+          return match ? decodeURIComponent(match.slice(prefix.length)) : '';
+        }
+
+        function setCookieValue(name, value) {
+          const sameSite = isEmbedded && location.protocol === 'https:' ? '; SameSite=None; Secure' : '; SameSite=Lax';
+          document.cookie = name + '=' + encodeURIComponent(value) + '; path=/; max-age=31536000' + sameSite;
+        }
+
+        function resolveInitialLang() {
+          const urlLang = normalizeLang(new URL(location.href).searchParams.get('lang'));
+          if (supportedLangs.includes(urlLang)) return urlLang;
+          const cookieLang = normalizeLang(getCookieValue(langCookieName));
+          if (supportedLangs.includes(cookieLang)) return cookieLang;
+          const navLang = normalizeLang(navigator.language);
+          if (supportedLangs.includes(navLang)) return navLang;
+          return defaultLang;
+        }
+
+        let currentLang = resolveInitialLang();
+
+        function t(key) {
+          const dict = I18N[currentLang] || I18N[defaultLang];
+          return dict[key] !== undefined ? dict[key] : I18N[defaultLang][key];
+        }
+
+        function getLocalizedField(entry, field) {
+          if (!entry) return '';
+          const localized = entry.i18n && entry.i18n[currentLang] && entry.i18n[currentLang][field];
+          return localized !== undefined && localized !== '' ? localized : (entry[field] || '');
+        }
+
+        function getChapterSourceInfo(chapter) {
+          if (!chapter) return { source: '', hasTranslation: true };
+          const i18nSource = chapter.i18n && chapter.i18n[currentLang] && chapter.i18n[currentLang].source;
+          const mappedSource = chapter.sources && chapter.sources[currentLang];
+          const translatedSource = i18nSource || mappedSource;
+          if (currentLang === defaultLang) {
+            return { source: translatedSource || chapter.source, hasTranslation: true };
+          }
+          if (translatedSource) {
+            return { source: translatedSource, hasTranslation: true };
+          }
+          return { source: chapter.source, hasTranslation: false };
+        }
+
+        function applyStaticTranslations() {
+          document.documentElement.lang = currentLang;
+          langSwitcher.setAttribute('aria-label', t('langSwitcherLabel'));
+          langButtons.forEach(function (button) {
+            button.setAttribute('aria-pressed', String(button.dataset.lang === currentLang));
+          });
+          document.querySelectorAll('[data-i18n]').forEach(function (el) {
+            const key = el.dataset.i18n;
+            const value = t(key);
+            if (typeof value === 'string') el.textContent = value;
+          });
+          document.querySelectorAll('[data-i18n-aria]').forEach(function (el) {
+            const key = el.dataset.i18nAria;
+            const value = t(key);
+            if (typeof value === 'string') el.setAttribute('aria-label', value);
+          });
+        }
 
         const commentsManager = typeof window.createNovelComments === 'function'
           ? window.createNovelComments(comments, function () {
@@ -1023,8 +1394,8 @@
           }
         }
 
-        const library = await fetch('library.json?v=20261130-2', { cache: 'no-cache' }).then(function (response) {
-          if (!response.ok) throw new Error('無法載入小說庫資料。');
+        const library = await fetch('library.json?v=20261211-1', { cache: 'no-cache' }).then(function (response) {
+          if (!response.ok) throw new Error(t('loadLibraryError'));
           return response.json();
         });
 
@@ -1097,27 +1468,31 @@
         function renderLibrary() {
           currentComments = null;
           comments.hidden = true;
+          document.title = getLocalizedField(library, 'title') || t('libraryTitle');
           notifyParent();
           showView(libraryView);
         }
 
-        function renderNovel(novel) {
-          novelTitle.textContent = novel.title;
-          novelType.textContent = novel.format === 'short-story' ? '短篇小說｜Short Story' : '作品';
-          novelDescription.textContent = novel.description;
-          renderNovelDetails(novel);
+        function renderNovel(novel, preserveTab) {
+          const localizedTitle = getLocalizedField(novel, 'title');
+          document.title = localizedTitle + '｜' + (getLocalizedField(library, 'title') || t('libraryTitle'));
+          novelTitle.textContent = localizedTitle;
+          novelType.textContent = novel.format === 'short-story' ? t('workTypeShortStory') : t('workTypeDefault');
+          novelDescription.textContent = getLocalizedField(novel, 'description');
+          renderNovelDetails(novel, preserveTab);
           showView(novelView);
-          showComments('novel:' + novel.slug, '作品留言');
+          showComments('novel:' + novel.slug, t('novelCommentsTitle'));
         }
 
-        function renderNovelDetails(novel) {
+        function renderNovelDetails(novel, preserveTab) {
           novelDetails.hidden = false;
-          selectNovelTab('about');
+          selectNovelTab(preserveTab ? activeNovelTab : 'about');
         }
 
         function selectNovelTab(tabName) {
           const activeTab = novelTabs.find(function (tab) { return tab.dataset.novelTab === tabName; });
           if (!activeTab) return;
+          activeNovelTab = tabName;
           novelTabs.forEach(function (tab) {
             const selected = tab === activeTab;
             tab.setAttribute('aria-selected', String(selected));
@@ -1133,7 +1508,7 @@
 
           if (tabName === 'chapters') {
             const heading = document.createElement('h2');
-            heading.textContent = '章節目錄';
+            heading.textContent = t('chaptersHeading');
             novelPanel.appendChild(heading);
             const list = document.createElement('ol');
             list.className = 'chapter-list';
@@ -1141,7 +1516,7 @@
               const item = document.createElement('li');
               const link = document.createElement('a');
               link.href = '#' + novel.slug + '/' + chapter.number;
-              link.textContent = '第 ' + chapter.number + ' 章：' + chapter.title;
+              link.textContent = t('chapterLabel')(chapter.number, getLocalizedField(chapter, 'title'));
               item.appendChild(link);
               list.appendChild(item);
             });
@@ -1151,28 +1526,29 @@
 
           if (tabName === 'about') {
             const heading = document.createElement('h2');
-            heading.textContent = '關於這部作品';
+            heading.textContent = t('aboutHeading');
             const copy = document.createElement('p');
             copy.className = 'novel-about';
-            copy.textContent = details.about || novel.description;
+            const localizedAbout = getLocalizedField(details, 'about');
+            copy.textContent = localizedAbout || getLocalizedField(novel, 'description');
             novelPanel.append(heading, copy);
             return;
           }
 
           if (tabName === 'timeline') {
             const heading = document.createElement('h2');
-            heading.textContent = '故事時間軸';
+            heading.textContent = t('timelineHeading');
             novelPanel.appendChild(heading);
             if (!details.timeline || details.timeline.length === 0) {
               const empty = document.createElement('p');
               empty.className = 'novel-empty';
-              empty.textContent = '章節時間軸尚未整理。';
+              empty.textContent = t('timelineEmpty');
               novelPanel.appendChild(empty);
               return;
             }
             const hint = document.createElement('p');
             hint.className = 'timeline-hint';
-            hint.textContent = '依故事順序排列；事件摘要可能透露後續章節。選擇章節可直接閱讀。';
+            hint.textContent = t('timelineHint');
             novelPanel.appendChild(hint);
             const timeline = document.createElement('ol');
             timeline.className = 'story-timeline';
@@ -1185,11 +1561,11 @@
               const summary = document.createElement('p');
               link.className = 'timeline-link';
               link.href = '#' + novel.slug + '/' + chapter.number;
-              link.textContent = '第 ' + chapter.number + ' 章：' + chapter.title;
+              link.textContent = t('chapterLabel')(chapter.number, getLocalizedField(chapter, 'title'));
               period.className = 'timeline-period';
-              period.textContent = event.period;
+              period.textContent = getLocalizedField(event, 'period');
               summary.className = 'timeline-event';
-              summary.textContent = event.event;
+              summary.textContent = getLocalizedField(event, 'event');
               item.append(link, period, summary);
               timeline.appendChild(item);
             });
@@ -1199,12 +1575,12 @@
 
           if (tabName === 'characters') {
             const heading = document.createElement('h2');
-            heading.textContent = '人物介紹';
+            heading.textContent = t('charactersHeading');
             novelPanel.appendChild(heading);
             if (!details.characters || details.characters.length === 0) {
               const empty = document.createElement('p');
               empty.className = 'novel-empty';
-              empty.textContent = '人物資料尚未整理。';
+              empty.textContent = t('charactersEmpty');
               novelPanel.appendChild(empty);
               return;
             }
@@ -1219,25 +1595,26 @@
               const role = document.createElement('span');
               const description = document.createElement('p');
               const avatarUrl = character.avatar || character.image;
+              const charName = getLocalizedField(character, 'name');
               card.className = 'character-card';
               header.className = 'character-card__header';
               meta.className = 'character-card__meta';
-              name.textContent = character.name;
+              name.textContent = charName;
               role.className = 'character-card__role';
-              role.textContent = character.role;
-              description.textContent = character.description;
+              role.textContent = getLocalizedField(character, 'role');
+              description.textContent = getLocalizedField(character, 'description');
               meta.append(name, role);
               if (avatarUrl) {
                 const avatar = document.createElement('img');
                 avatar.className = 'character-card__avatar';
                 avatar.src = avatarUrl;
-                avatar.alt = character.name;
+                avatar.alt = charName;
                 avatar.loading = 'lazy';
                 header.append(avatar);
               } else {
                 const fallback = document.createElement('div');
                 fallback.className = 'character-card__avatar character-card__avatar--fallback';
-                fallback.textContent = (character.name || '?').slice(0, 1);
+                fallback.textContent = (charName || '?').slice(0, 1);
                 fallback.setAttribute('aria-hidden', 'true');
                 header.append(fallback);
               }
@@ -1270,8 +1647,12 @@
         });
 
         async function renderChapter(entry) {
-          chapterNovel.textContent = entry.novel.title;
-          chapterTitle.textContent = '第 ' + entry.chapter.number + ' 章：' + entry.chapter.title;
+          const novelTitleText = getLocalizedField(entry.novel, 'title');
+          const chapterTitleText = getLocalizedField(entry.chapter, 'title');
+          const chapterHeading = t('chapterLabel')(entry.chapter.number, chapterTitleText);
+          document.title = chapterHeading + '｜' + novelTitleText;
+          chapterNovel.textContent = novelTitleText;
+          chapterTitle.textContent = chapterHeading;
           chapterBack.href = '#' + entry.novel.slug;
           const chapters = entry.novel.chapters;
           const chapterIndex = chapters.indexOf(entry.chapter);
@@ -1281,21 +1662,29 @@
             link.hidden = !previous;
             if (previous) {
               link.href = '#' + entry.novel.slug + '/' + previous.number;
-              link.textContent = '← 上一章｜' + previous.title;
+              link.textContent = t('prevChapter')(getLocalizedField(previous, 'title'));
             }
           });
           nextChapters.forEach(function (link) {
             link.hidden = !next;
             if (next) {
               link.href = '#' + entry.novel.slug + '/' + next.number;
-              link.textContent = '下一章｜' + next.title + ' →';
+              link.textContent = t('nextChapter')(getLocalizedField(next, 'title'));
             }
           });
-          chapterContent.textContent = '載入中...';
+          const sourceInfo = getChapterSourceInfo(entry.chapter);
+          if (sourceInfo.hasTranslation) {
+            chapterTranslationNotice.hidden = true;
+            chapterTranslationNotice.textContent = '';
+          } else {
+            chapterTranslationNotice.hidden = false;
+            chapterTranslationNotice.textContent = t('missingTranslation');
+          }
+          chapterContent.textContent = t('loading');
           showView(chapterView);
-          showComments('chapter:' + entry.novel.slug + ':' + entry.chapter.number, '章節留言');
-          const response = await fetch(entry.chapter.source);
-          if (!response.ok) throw new Error('無法載入章節內容。');
+          showComments('chapter:' + entry.novel.slug + ':' + entry.chapter.number, t('chapterCommentsTitle'));
+          const response = await fetch(sourceInfo.source);
+          if (!response.ok) throw new Error(t('loadChapterError'));
           chapterContent.innerHTML = renderMarkdown(await response.text());
         }
 
@@ -1310,27 +1699,28 @@
           const genre = document.createElement('span');
           const listTitle = document.createElement('span');
           const description = document.createElement('span');
+          const localizedTitle = getLocalizedField(novel, 'title');
           item.className = 'novel-card';
           link.href = '#' + novel.slug;
           link.className = 'novel-card__link';
           cover.className = 'novel-card__cover';
           image.src = novel.cover;
-          image.alt = novel.title + '封面';
+          image.alt = t('coverAlt')(localizedTitle);
           image.loading = 'lazy';
           coverTitle.className = 'novel-card__cover-title';
-          coverTitle.textContent = novel.title;
+          coverTitle.textContent = localizedTitle;
           if (isNewNovel(novel)) {
             newTag.className = 'novel-card__new';
             newTag.textContent = 'NEW';
-            newTag.setAttribute('aria-label', '新作品');
+            newTag.setAttribute('aria-label', t('newNovelAria'));
           }
           body.className = 'novel-card__body';
           genre.className = 'novel-card__genre';
-          genre.textContent = novel.genre;
+          genre.textContent = getLocalizedField(novel, 'genre');
           listTitle.className = 'novel-card__title';
-          listTitle.textContent = novel.title;
+          listTitle.textContent = localizedTitle;
           description.className = 'novel-card__description';
-          description.textContent = novel.description;
+          description.textContent = getLocalizedField(novel, 'description');
           cover.appendChild(image);
           if (isNewNovel(novel)) cover.appendChild(newTag);
           cover.appendChild(coverTitle);
@@ -1346,23 +1736,23 @@
         function getNovelCategory(novel) {
           if (novel.category) return novel.category;
           const genre = novel.genre || '';
-          if (/恐怖|靈異|驚悚|鬼|怪談|超自然/.test(genre)) return '恐怖';
-          if (/奇幻|異世界|魔法|修仙|玄幻|無俚頭/.test(genre)) return '奇幻';
-          if (/愛情|戀愛|言情|浪漫|甜寵/.test(genre)) return '愛情';
-          if (/動作|武俠|格鬥|冒險|熱血|戰鬥/.test(genre)) return '動作';
-          if (/懸疑|推理|偵探|犯罪|燒腦/.test(genre)) return '懸疑';
+          if (/恐怖|靈異|驚悚|鬼|怪談|超自然/.test(genre)) return 'horror';
+          if (/奇幻|異世界|魔法|修仙|玄幻|無俚頭/.test(genre)) return 'fantasy';
+          if (/愛情|戀愛|言情|浪漫|甜寵/.test(genre)) return 'romance';
+          if (/動作|武俠|格鬥|冒險|熱血|戰鬥/.test(genre)) return 'action';
+          if (/懸疑|推理|偵探|犯罪|燒腦/.test(genre)) return 'mystery';
           return genre;
         }
 
         function renderNovelList() {
           novelList.replaceChildren();
           const filtered = library.novels.filter(function (novel) {
-            return activeGenre === '全部' || getNovelCategory(novel) === activeGenre;
+            return activeGenre === 'all' || getNovelCategory(novel) === activeGenre;
           });
           if (filtered.length === 0) {
             const empty = document.createElement('li');
             empty.className = 'novel-empty';
-            empty.textContent = '此分類目前尚無作品。';
+            empty.textContent = t('categoryEmpty');
             novelList.appendChild(empty);
             return;
           }
@@ -1374,16 +1764,17 @@
         }
 
         function renderGenreFilters() {
-          const fixedGenres = ['全部', '恐怖', '奇幻', '愛情', '動作', '懸疑'];
+          const fixedGenres = ['all', 'horror', 'fantasy', 'romance', 'action', 'mystery'];
+          const genreLabels = t('genres');
           genreFilters.replaceChildren();
-          fixedGenres.forEach(function (genre) {
+          fixedGenres.forEach(function (genreKey) {
             const button = document.createElement('button');
             button.type = 'button';
             button.className = 'filter-tag';
-            button.textContent = genre;
-            button.setAttribute('aria-pressed', String(genre === activeGenre));
+            button.textContent = genreLabels[genreKey] || genreKey;
+            button.setAttribute('aria-pressed', String(genreKey === activeGenre));
             button.addEventListener('click', function () {
-              activeGenre = genre;
+              activeGenre = genreKey;
               renderGenreFilters();
               renderNovelList();
             });
@@ -1391,7 +1782,7 @@
           });
         }
 
-        libraryTitle.textContent = library.title;
+        libraryTitle.textContent = getLocalizedField(library, 'title') || t('libraryTitle');
         library.novels.forEach(function (novel) {
           novelsBySlug.set(novel.slug, novel);
 
@@ -1404,17 +1795,7 @@
         const viewToggleButtons = Array.from(document.querySelectorAll('[data-view-mode]'));
 
         function getViewModeCookie() {
-          const prefix = viewModeCookieName + '=';
-          const match = document.cookie.split('; ').find(function (entry) {
-            return entry.indexOf(prefix) === 0;
-          });
-          const value = match ? decodeURIComponent(match.slice(prefix.length)) : '';
-          return value === 'list' ? 'list' : 'card';
-        }
-
-        function setViewModeCookie(mode) {
-          const sameSite = isEmbedded && location.protocol === 'https:' ? '; SameSite=None; Secure' : '; SameSite=Lax';
-          document.cookie = viewModeCookieName + '=' + encodeURIComponent(mode) + '; path=/; max-age=31536000' + sameSite;
+          return getCookieValue(viewModeCookieName) === 'list' ? 'list' : 'card';
         }
 
         function applyViewMode(mode, shouldSave) {
@@ -1423,7 +1804,7 @@
           viewToggleButtons.forEach(function (button) {
             button.setAttribute('aria-pressed', String(button.dataset.viewMode === normalized));
           });
-          if (shouldSave) setViewModeCookie(normalized);
+          if (shouldSave) setCookieValue(viewModeCookieName, normalized);
         }
 
         viewToggleButtons.forEach(function (button) {
@@ -1433,11 +1814,31 @@
           });
         });
 
+        async function applyLanguage(lang, shouldSave, preserveTab) {
+          const normalized = normalizeLang(lang) || defaultLang;
+          currentLang = supportedLangs.includes(normalized) ? normalized : defaultLang;
+          if (shouldSave) setCookieValue(langCookieName, currentLang);
+          applyStaticTranslations();
+          libraryTitle.textContent = getLocalizedField(library, 'title') || t('libraryTitle');
+          renderGenreFilters();
+          renderNovelList();
+          await renderRoute(preserveTab);
+        }
+
+        langButtons.forEach(function (button) {
+          button.addEventListener('click', function () {
+            applyLanguage(button.dataset.lang, true, true).catch(function (error) {
+              chapterContent.textContent = error.message;
+            });
+          });
+        });
+
         applyViewMode(getViewModeCookie(), false);
+        applyStaticTranslations();
         renderGenreFilters();
         renderNovelList();
 
-        async function renderRoute() {
+        async function renderRoute(preserveTab) {
           const parts = decodeURIComponent(location.hash.slice(1)).split('/');
           const novel = novelsBySlug.get(parts[0]);
           if (!parts[0] || !novel) {
@@ -1446,13 +1847,13 @@
           }
 
           if (!parts[1]) {
-            renderNovel(novel);
+            renderNovel(novel, Boolean(preserveTab));
             return;
           }
 
           const entry = chaptersById.get(novel.slug + ':' + parts[1]);
           if (!entry) {
-            renderNovel(novel);
+            renderNovel(novel, Boolean(preserveTab));
             return;
           }
 

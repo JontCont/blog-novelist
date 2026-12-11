@@ -1,5 +1,10 @@
 {
   "title": "小說庫",
+  "i18n": {
+    "zh-Hans": { "title": "小说库" },
+    "en": { "title": "Novel Library" },
+    "ja": { "title": "小説ライブラリ" }
+  },
   "novels": [
     {
       "slug": "gambler",
