@@ -2780,7 +2780,7 @@
     },
     {
       "slug": "mirage",
-      "title": "第十日幻象",
+      "title": "腦波",
       "genre": "科幻驚悚",
       "publishedAt": "2026-11-29",
       "cover": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=720&q=85",
@@ -3135,17 +3135,17 @@
       ],
       "i18n": {
         "zh-Hans": {
-          "title": "第十日幻象",
+          "title": "脑波",
           "genre": "科幻惊悚",
           "description": "28 岁的 AI 专家伊森在波士顿深夜餐车爆炸后，回溯到十天前的车祸现场。当私人记忆被清除、世界出现像素裂缝与血迹，他必须打破自己开发的脑波梦境，才能回到现实找回未婚妻。"
         },
         "en": {
-          "title": "The Tenth-Day Mirage",
+          "title": "Brainwave",
           "genre": "Sci-Fi Thriller",
           "description": "After a late-night food truck explosion in Boston, 28-year-old AI specialist Ethan is thrown back ten days to the scene of a highway crash. With his personal memories wiped and pixel cracks and blood bleeding into the world, he must shatter the brainwave dreamscape he built himself to return to reality and find his fiancée."
         },
         "ja": {
-          "title": "十日目の幻象",
+          "title": "脳波",
           "genre": "SFスリラー",
           "description": "ボストンで深夜のキッチンカー爆発に巻き込まれた28歳のAI専門家イーサンは、十日前の交通事故現場へと巻き戻される。私的記憶が消去され、世界にピクセルの裂け目と血痕が現れるなか、彼は現実へ戻って婚約者を取り戻すため、自ら開発した脳波の夢境を打ち破らなければならない。"
         }
