@@ -3040,102 +3040,292 @@
         {
           "number": 1,
           "title": "餐車與爆炸",
-          "source": "../novels/mirage/chapters/drafts/01.md",
-          "i18n": {
-            "zh-Hans": {
-              "title": "餐车与爆炸",
-              "source": "../novels/mirage/chapters/zh-Hans/01.md"
-            },
-            "en": {
-              "title": "The Food Truck and the Explosion",
-              "source": "../novels/mirage/chapters/en/01.md"
-            },
-            "ja": {
-              "title": "第一章　キッチンカーと爆発",
-              "source": "../novels/mirage/chapters/ja/01.md"
-            }
-          }
+          "source": "../novels/mirage/chapters/drafts/01.md"
         },
         {
           "number": 2,
           "title": "空白的腦波",
-          "source": "../novels/mirage/chapters/drafts/02.md",
-          "i18n": {
-            "zh-Hans": {
-              "title": "空白的脑波",
-              "source": "../novels/mirage/chapters/zh-Hans/02.md"
-            },
-            "en": {
-              "title": "Blank Brainwaves",
-              "source": "../novels/mirage/chapters/en/02.md"
-            },
-            "ja": {
-              "title": "第二章　空白の脳波",
-              "source": "../novels/mirage/chapters/ja/02.md"
-            }
-          }
+          "source": "../novels/mirage/chapters/drafts/02.md"
         },
         {
           "number": 3,
           "title": "裂縫裡的血",
-          "source": "../novels/mirage/chapters/drafts/03.md",
-          "i18n": {
-            "zh-Hans": {
-              "title": "裂缝里的血",
-              "source": "../novels/mirage/chapters/zh-Hans/03.md"
-            },
-            "en": {
-              "title": "Blood in the Cracks",
-              "source": "../novels/mirage/chapters/en/03.md"
-            },
-            "ja": {
-              "title": "第三章　裂け目の血",
-              "source": "../novels/mirage/chapters/ja/03.md"
-            }
-          }
+          "source": "../novels/mirage/chapters/drafts/03.md"
         },
         {
           "number": 4,
           "title": "高架橋的盲區",
-          "source": "../novels/mirage/chapters/drafts/04.md",
-          "i18n": {
-            "zh-Hans": {
-              "title": "高架桥的盲区",
-              "source": "../novels/mirage/chapters/zh-Hans/04.md"
-            },
-            "en": {
-              "title": "The Viaduct's Blind Spot",
-              "source": "../novels/mirage/chapters/en/04.md"
-            },
-            "ja": {
-              "title": "第四章　高架橋の死角",
-              "source": "../novels/mirage/chapters/ja/04.md"
-            }
-          }
+          "source": "../novels/mirage/chapters/drafts/04.md"
         },
         {
           "number": 5,
           "title": "未婚妻的鑰匙",
-          "source": "../novels/mirage/chapters/drafts/05.md",
-          "i18n": {
-            "zh-Hans": {
-              "title": "未婚妻的钥匙",
-              "source": "../novels/mirage/chapters/zh-Hans/05.md"
-            },
-            "en": {
-              "title": "The Fiancée's Key",
-              "source": "../novels/mirage/chapters/en/05.md"
-            },
-            "ja": {
-              "title": "第五章　婚約者の鍵",
-              "source": "../novels/mirage/chapters/ja/05.md"
-            }
-          }
+          "source": "../novels/mirage/chapters/drafts/05.md"
         },
         {
           "number": 6,
           "title": "九點的掃描",
           "source": "../novels/mirage/chapters/drafts/06.md"
+        },
+        {
+          "number": 7,
+          "title": "爆炸的起點",
+          "source": "../novels/mirage/chapters/drafts/07.md"
+        },
+        {
+          "number": 8,
+          "title": "回訊息",
+          "source": "../novels/mirage/chapters/drafts/08.md"
+        },
+        {
+          "number": 9,
+          "title": "時間表",
+          "source": "../novels/mirage/chapters/drafts/09.md"
+        },
+        {
+          "number": 10,
+          "title": "門禁紀錄",
+          "source": "../novels/mirage/chapters/drafts/10.md"
+        },
+        {
+          "number": 11,
+          "title": "他們來了",
+          "source": "../novels/mirage/chapters/drafts/11.md"
+        },
+        {
+          "number": 12,
+          "title": "餐車後面",
+          "source": "../novels/mirage/chapters/drafts/12.md"
+        },
+        {
+          "number": 13,
+          "title": "教堂",
+          "source": "../novels/mirage/chapters/drafts/13.md"
+        },
+        {
+          "number": 14,
+          "title": "重置",
+          "source": "../novels/mirage/chapters/drafts/14.md"
+        },
+        {
+          "number": 15,
+          "title": "記號",
+          "source": "../novels/mirage/chapters/drafts/15.md"
+        },
+        {
+          "number": 16,
+          "title": "盧卡斯",
+          "source": "../novels/mirage/chapters/drafts/16.md"
+        },
+        {
+          "number": 17,
+          "title": "美術館",
+          "source": "../novels/mirage/chapters/drafts/17.md"
+        },
+        {
+          "number": 18,
+          "title": "攻擊",
+          "source": "../novels/mirage/chapters/drafts/18.md"
+        },
+        {
+          "number": 19,
+          "title": "第三輪",
+          "source": "../novels/mirage/chapters/drafts/19.md"
+        },
+        {
+          "number": 20,
+          "title": "婚禮",
+          "source": "../novels/mirage/chapters/drafts/20.md"
+        },
+        {
+          "number": 21,
+          "title": "十天",
+          "source": "../novels/mirage/chapters/drafts/21.md"
+        },
+        {
+          "number": 22,
+          "title": "數據",
+          "source": "../novels/mirage/chapters/drafts/22.md"
+        },
+        {
+          "number": 23,
+          "title": "橋上的人",
+          "source": "../novels/mirage/chapters/drafts/23.md"
+        },
+        {
+          "number": 24,
+          "title": "外面",
+          "source": "../novels/mirage/chapters/drafts/24.md"
+        },
+        {
+          "number": 25,
+          "title": "第一次醒來失敗",
+          "source": "../novels/mirage/chapters/drafts/25.md"
+        },
+        {
+          "number": 26,
+          "title": "又是十月四日",
+          "source": "../novels/mirage/chapters/drafts/26.md"
+        },
+        {
+          "number": 27,
+          "title": "艾琳娜的過去",
+          "source": "../novels/mirage/chapters/drafts/27.md"
+        },
+        {
+          "number": 28,
+          "title": "盧卡斯的選擇",
+          "source": "../novels/mirage/chapters/drafts/28.md"
+        },
+        {
+          "number": 29,
+          "title": "馬可的記憶",
+          "source": "../novels/mirage/chapters/drafts/29.md"
+        },
+        {
+          "number": 30,
+          "title": "軍隊封鎖實驗室",
+          "source": "../novels/mirage/chapters/drafts/30.md"
+        },
+        {
+          "number": 31,
+          "title": "教堂大火",
+          "source": "../novels/mirage/chapters/drafts/31.md"
+        },
+        {
+          "number": 32,
+          "title": "克萊兒的聲音",
+          "source": "../novels/mirage/chapters/drafts/32.md"
+        },
+        {
+          "number": 33,
+          "title": "海馬迴的門",
+          "source": "../novels/mirage/chapters/drafts/33.md"
+        },
+        {
+          "number": 34,
+          "title": "杏仁核的警報",
+          "source": "../novels/mirage/chapters/drafts/34.md"
+        },
+        {
+          "number": 35,
+          "title": "前額葉醒來",
+          "source": "../novels/mirage/chapters/drafts/35.md"
+        },
+        {
+          "number": 36,
+          "title": "視丘的開關",
+          "source": "../novels/mirage/chapters/drafts/36.md"
+        },
+        {
+          "number": 37,
+          "title": "反派的名字",
+          "source": "../novels/mirage/chapters/drafts/37.md"
+        },
+        {
+          "number": 38,
+          "title": "最後一輪開始",
+          "source": "../novels/mirage/chapters/drafts/38.md"
+        },
+        {
+          "number": 39,
+          "title": "不去掃描",
+          "source": "../novels/mirage/chapters/drafts/39.md"
+        },
+        {
+          "number": 40,
+          "title": "故意改變行程",
+          "source": "../novels/mirage/chapters/drafts/40.md"
+        },
+        {
+          "number": 41,
+          "title": "軍隊進駐醫院",
+          "source": "../novels/mirage/chapters/drafts/41.md"
+        },
+        {
+          "number": 42,
+          "title": "克萊兒被威脅",
+          "source": "../novels/mirage/chapters/drafts/42.md"
+        },
+        {
+          "number": 43,
+          "title": "盧卡斯交出證據",
+          "source": "../novels/mirage/chapters/drafts/43.md"
+        },
+        {
+          "number": 44,
+          "title": "艾琳娜被帶走",
+          "source": "../novels/mirage/chapters/drafts/44.md"
+        },
+        {
+          "number": 45,
+          "title": "伊森躲進教堂",
+          "source": "../novels/mirage/chapters/drafts/45.md"
+        },
+        {
+          "number": 46,
+          "title": "想起登記那天",
+          "source": "../novels/mirage/chapters/drafts/46.md"
+        },
+        {
+          "number": 47,
+          "title": "想起十天生活",
+          "source": "../novels/mirage/chapters/drafts/47.md"
+        },
+        {
+          "number": 48,
+          "title": "想起數據真相",
+          "source": "../novels/mirage/chapters/drafts/48.md"
+        },
+        {
+          "number": 49,
+          "title": "想起橋上撞擊",
+          "source": "../novels/mirage/chapters/drafts/49.md"
+        },
+        {
+          "number": 50,
+          "title": "不要上橋",
+          "source": "../novels/mirage/chapters/drafts/50.md"
+        },
+        {
+          "number": 51,
+          "title": "爆炸的起點",
+          "source": "../novels/mirage/chapters/drafts/51.md"
+        },
+        {
+          "number": 52,
+          "title": "海馬迴全開",
+          "source": "../novels/mirage/chapters/drafts/52.md"
+        },
+        {
+          "number": 53,
+          "title": "腦壓危機",
+          "source": "../novels/mirage/chapters/drafts/53.md"
+        },
+        {
+          "number": 54,
+          "title": "克萊兒喊他的名字",
+          "source": "../novels/mirage/chapters/drafts/54.md"
+        },
+        {
+          "number": 55,
+          "title": "白光",
+          "source": "../novels/mirage/chapters/drafts/55.md"
+        },
+        {
+          "number": 56,
+          "title": "醒來",
+          "source": "../novels/mirage/chapters/drafts/56.md"
+        },
+        {
+          "number": 57,
+          "title": "病房",
+          "source": "../novels/mirage/chapters/drafts/57.md"
+        },
+        {
+          "number": 58,
+          "title": "尾聲．橋下",
+          "source": "../novels/mirage/chapters/drafts/58.md"
         }
       ],
       "i18n": {
