@@ -1,0 +1,64 @@
+{
+  "facts": [
+    {
+      "id": "ethan-surname",
+      "subject": "伊森的姓名",
+      "value": "伊森·凡斯（Ethan Vance），來源 canon/characters.md",
+      "evidence": [
+        {
+          "chapter": "01",
+          "quote": "伊森·凡斯"
+        }
+      ],
+      "wrong": [
+        "伊森姓陳",
+        "陳博士",
+        "陳太太"
+      ]
+    },
+    {
+      "id": "ring-origin",
+      "subject": "黃銅戒指的來源",
+      "value": "克萊兒用修復剩下的黃銅邊角料親手打的，來源 canon/timeline.md",
+      "evidence": [
+        {
+          "chapter": "20",
+          "quote": "我用修復剩下的黃銅邊角料打的"
+        }
+      ],
+      "wrong": [
+        "市集買的",
+        "黃銅的，她挑的",
+        "她自己挑的",
+        "我挑的，戴久了",
+        "你挑的，你說戴久了"
+      ]
+    },
+    {
+      "id": "crash-seat",
+      "subject": "車禍時克萊兒的座位",
+      "value": "後座，來源 canon/timeline.md",
+      "evidence": [
+        {
+          "chapter": "08",
+          "quote": "後座裡克萊兒伸出來的手"
+        }
+      ],
+      "wrong": [
+        "她坐在副駕駛座",
+        "她那天坐在副駕駛座"
+      ]
+    },
+    {
+      "id": "registration-date",
+      "subject": "登記結婚的日期",
+      "value": "十月十四日白天，來源 canon/timeline.md；第 23 章寫成十月四日，需人工修改",
+      "evidence": [
+        {
+          "chapter": "49",
+          "quote": "是十月十四日，是真正的十月十四日"
+        }
+      ]
+    }
+  ]
+}
