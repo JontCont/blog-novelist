@@ -2907,22 +2907,22 @@
             "name": "Silent",
             "role": "匿名聯絡人",
             "avatar": "images/characters/mirage-silent.jpg",
-            "description": "只在回溯裂縫中透過黑色終端機現身的神秘觀測者，向伊森揭露維生艙真相並指引他打破十日循環。",
+            "description": "終端機上沒有署名的字。總在伊森最狼狽的時候出現，警告他、催促他，卻從不說自己是誰。",
             "i18n": {
               "zh-Hans": {
                 "name": "Silent",
                 "role": "匿名联络人",
-                "description": "只在回溯裂缝中透过黑色终端机现身的神秘观测者，向伊森揭露维生舱真相并指引他打破十日循环。"
+                "description": "终端机上没有署名的字。总在伊森最狼狈的时候出现，警告他、催促他，却从不说自己是谁。"
               },
               "en": {
                 "name": "Silent",
                 "role": "Anonymous Contact",
-                "description": "A mysterious observer who appears only through a black terminal inside rewind cracks, revealing the truth of the life-support pods to Ethan and guiding him to break the ten-day loop."
+                "description": "Unsigned words on a terminal screen. They surface when Ethan is most cornered, warning and urging him on, never saying who is behind them."
               },
               "ja": {
                 "name": "Silent",
                 "role": "匿名連絡者",
-                "description": "巻き戻りの裂け目のなかで黒いターミナル画面を通してのみ現れる謎の観測者。イーサンに生命維持カプセルの真相を明かし、十日間のループを打破するよう導く。"
+                "description": "ターミナルに現れる署名のない文字。イーサンが最も追い詰められたときに現れ、警告し、急かすが、自分が誰なのかは決して明かさない。"
               }
             }
           }
@@ -3289,7 +3289,7 @@
         },
         {
           "number": 51,
-          "title": "爆炸的起點",
+          "title": "巷子裡的人",
           "source": "../novels/mirage/chapters/drafts/51.md"
         },
         {
@@ -3309,23 +3309,13 @@
         },
         {
           "number": 55,
-          "title": "白光",
+          "title": "病房",
           "source": "../novels/mirage/chapters/drafts/55.md"
         },
         {
           "number": 56,
-          "title": "醒來",
-          "source": "../novels/mirage/chapters/drafts/56.md"
-        },
-        {
-          "number": 57,
-          "title": "病房",
-          "source": "../novels/mirage/chapters/drafts/57.md"
-        },
-        {
-          "number": 58,
           "title": "尾聲．橋下",
-          "source": "../novels/mirage/chapters/drafts/58.md"
+          "source": "../novels/mirage/chapters/drafts/56.md"
         }
       ],
       "i18n": {
