@@ -19,7 +19,7 @@
     {
       "id": "ring-origin",
       "subject": "黃銅戒指的來源",
-      "value": "克萊兒用修復剩下的黃銅邊角料親手打的，來源 canon/timeline.md",
+      "value": "克萊兒用修復剩下的黃銅邊角料親手打的，來源 canon/timeline.md；第 31、33 章的市集是假記憶，第 55 章揭曉",
       "evidence": [
         {
           "chapter": "20",
@@ -31,7 +31,13 @@
         "黃銅的，她挑的",
         "她自己挑的",
         "我挑的，戴久了",
-        "你挑的，你說戴久了"
+        "你挑的，你說戴久了",
+        "是他們一起挑的"
+      ],
+      "allow_chapters": [
+        "31",
+        "33",
+        "55"
       ]
     },
     {
@@ -52,11 +58,44 @@
     {
       "id": "registration-date",
       "subject": "登記結婚的日期",
-      "value": "十月十四日白天，來源 canon/timeline.md；第 23 章寫成十月四日，需人工修改",
+      "value": "十月十四日白天，當晚在橋上被撞，來源 canon/timeline.md",
       "evidence": [
         {
           "chapter": "49",
           "quote": "是十月十四日，是真正的十月十四日"
+        },
+        {
+          "chapter": "56",
+          "quote": "日期，十月十四日。"
+        }
+      ],
+      "wrong": [
+        "登記那天之後，還有十天"
+      ]
+    },
+    {
+      "id": "lucas-password",
+      "subject": "盧卡斯的帳號",
+      "value": "盧卡斯沒有交出密碼，是軍方用管理權限重設；第 37 章的自白發生在循環內，是伊森腦中的猜測",
+      "evidence": [
+        {
+          "chapter": "55",
+          "quote": "我沒有給過任何人密碼"
+        },
+        {
+          "chapter": "56",
+          "quote": "他們用管理權限重設了我的密碼"
+        }
+      ]
+    },
+    {
+      "id": "marco-loop-memory",
+      "subject": "馬可是否記得循環",
+      "value": "真實的馬可不記得循環，只有循環裡的馬可記得",
+      "evidence": [
+        {
+          "chapter": "55",
+          "quote": "我沒有藏過人欸"
         }
       ]
     }

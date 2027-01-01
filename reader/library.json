@@ -3309,23 +3309,13 @@
         },
         {
           "number": 55,
-          "title": "白光",
+          "title": "病房",
           "source": "../novels/mirage/chapters/drafts/55.md"
         },
         {
           "number": 56,
-          "title": "醒來",
-          "source": "../novels/mirage/chapters/drafts/56.md"
-        },
-        {
-          "number": 57,
-          "title": "病房",
-          "source": "../novels/mirage/chapters/drafts/57.md"
-        },
-        {
-          "number": 58,
           "title": "尾聲．橋下",
-          "source": "../novels/mirage/chapters/drafts/58.md"
+          "source": "../novels/mirage/chapters/drafts/56.md"
         }
       ],
       "i18n": {
